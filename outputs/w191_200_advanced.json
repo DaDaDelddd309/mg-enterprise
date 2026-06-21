@@ -1,0 +1,91 @@
+{
+  "ts": "2026-06-20T22:19:21.599288+00:00",
+  "w191": {
+    "n_versions": 2,
+    "current": "v1781993958_49aa",
+    "history": [
+      {
+        "version_id": "v1781993958_49aab37f",
+        "rollout_pct": 100.0,
+        "created_at": "2026-06-20T22:19:18.497347+00:00",
+        "n_rules": 1,
+        "is_current": true
+      },
+      {
+        "version_id": "v1781993958_f6cc8371",
+        "rollout_pct": 30.0,
+        "created_at": "2026-06-20T22:19:18.497347+00:00",
+        "n_rules": 1,
+        "is_current": false
+      }
+    ]
+  },
+  "w192": {
+    "comparison": [
+      {
+        "scale": "bfi44",
+        "individual": 3.5,
+        "individual_score": 3.5,
+        "population_mean": 3.0014,
+        "population_std": 0.6016,
+        "z_score": 0.8288,
+        "percentile": 100.0,
+        "interpretation": "高于常模"
+      },
+      {
+        "scale": "phq9",
+        "individual": 8.0,
+        "individual_score": 8.0,
+        "population_mean": 5.009,
+        "population_std": 4.0105,
+        "z_score": 0.7458,
+        "percentile": 100.0,
+        "interpretation": "高于常模"
+      },
+      {
+        "scale": "360",
+        "individual": 4.2,
+        "individual_score": 4.2,
+        "population_mean": 3.5011,
+        "population_std": 0.5013,
+        "z_score": 1.3942,
+        "percentile": 100.0,
+        "interpretation": "高于常模"
+      }
+    ]
+  },
+  "w193": {
+    "chain_valid": true,
+    "n_blocks": 3
+  },
+  "w194": {
+    "heal_ok": true,
+    "attempts": 0
+  },
+  "w195": {
+    "image_ok": true,
+    "size": [
+      100,
+      100
+    ]
+  },
+  "w196": {
+    "n_regions": 4
+  },
+  "w198": {
+    "n_providers": 4,
+    "auth_results": [
+      true,
+      true,
+      true,
+      true
+    ]
+  },
+  "w199": {
+    "total": 2,
+    "approved": 1,
+    "pending": 0,
+    "rejected": 1,
+    "total_downloads": 1
+  }
+}

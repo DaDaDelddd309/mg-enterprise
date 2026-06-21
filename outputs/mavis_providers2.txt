@@ -1,0 +1,38 @@
+﻿============================================================
+MG W62 mavis matrix API 接入演示
+============================================================
+
+[1] MavisLLM (走 mavis web_search):
+  Mavis 搜索 'MG 项目 W62 进度':
+
+1. MG项目管理模板_百度文库
+   首页 文档 视频 音频 文集 文档 公司财报 行业研究 高校与高等教育 语言/资格考试 实用模板 法律 建筑 互联网 行业资料 政务民生 说明书 生活娱乐 搜试试 续费VIP 立即续费VIP 会员中心 VIP福利社 VIP免费专区 VIP专属特权 客户端 
+   https://百度文库/#tencent-e0348730-33ad-4565-819e-8c8c55073435-1
+
+2. “新能源”迈入第二阶段,MG透露下一步产品布局
+   <p>近年来,中国汽车行业进入了一个有些“魔幻”的周期｡</
+
+[2] MavisWebSearch:
+  results: 10
+    - 一文读懂2026年最关键的AGI信号
+    - 【2026奇点大会权威解码】:全球仅37家机构验证的AGI突破性架构首次公开披露?-CSDN博客
+
+[3] MavisTTS:
+  voices: 327
+  first: 青涩青年音色
+
+[4] MavisImageUnderstand:  (需图)
+  MavisImageUnderstand(calls=0)
+
+[5] MavisVideoUnderstand:  (需视频)
+  MavisVideoUnderstand(calls=0)
+
+[6] MavisAudioUnderstand:  (需音频)
+  MavisAudioUnderstand(calls=0)
+
+[7] MavisMusicGen:
+  MavisMusicGen(calls=0)
+
+============================================================
+Summary: 7 mavis providers ready for MG
+============================================================

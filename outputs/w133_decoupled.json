@@ -1,0 +1,24 @@
+{
+  "ts": "2026-06-20T21:46:34.302946+00:00",
+  "decoupling": {
+    "sys_path_insert_in_w133": false,
+    "uses_normal_import": true,
+    "filler_factory": true,
+    "evidence_factory": true,
+    "drift_factory": true,
+    "rules_factory": true,
+    "mock_testable": true
+  },
+  "real_e2e": {
+    "ok": true,
+    "validation_valid": true,
+    "filled_count": 5,
+    "evidence_steps": 15,
+    "evidence_valid": false
+  },
+  "mock_e2e": {
+    "ok": true,
+    "evidence_steps": 15,
+    "evidence_valid": true
+  }
+}

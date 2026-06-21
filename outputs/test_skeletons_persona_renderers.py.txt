@@ -1,0 +1,93 @@
+﻿============================================================
+MG W35: skeletons + persona + renderers 补测 (22 模块)
+============================================================
+python.exe : [06/19/26 01:15:10] INFO     Registered skeleton: novel_outline                
+所在位置 行:30 字符: 5
++     & $py "tests\$t" 2>&1 | Out-File -Encoding utf8 "outputs\${t}.txt ...
++     ~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: ([06/19/26 01:15...               :String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+                             (NovelOutlineSkeleton)                            
+                    INFO     Registered skeleton: short_video_script           
+                             (ShortVideoScriptSkeleton)                        
+                    INFO     Registered skeleton: social_media_post            
+                             (SocialMediaPostSkeleton)                         
+                    INFO     Registered skeleton: wechat_article               
+                             (WechatArticleSkeleton)                           
+                    INFO     Registered skeleton: marketing_copy               
+                             (MarketingCopySkeleton)                           
+                    INFO     Registered skeleton: email (EmailSkeleton)        
+                    INFO     Registered skeleton: resume (ResumeSkeleton)      
+                    INFO     Registered skeleton: speech (SpeechSkeleton)      
+                    INFO     Registered skeleton: announcement                 
+                             (AnnouncementSkeleton)                            
+                    INFO     Registered skeleton: study_plan                   
+                             (StudyPlanSkeleton)                               
+                    INFO     Registered skeleton: book_summary                 
+                             (BookSummarySkeleton)                             
+                    INFO     Registered skeleton: course_notes                 
+                             (CourseNotesSkeleton)                             
+                    INFO     Registered skeleton: language_learning            
+                             (LanguageLearningSkeleton)                        
+                    INFO     Registered skeleton: skill_practice               
+                             (SkillSkeleton)                                   
+                    INFO     Registered skeleton: review_session               
+                             (ReviewSessionSkeleton)                           
+                    INFO     Registered skeleton: concept_card                 
+                             (ConceptCardSkeleton)                             
+                    INFO     Registered skeleton: quick_note                   
+                             (QuickNoteSkeleton)                               
+                    INFO     Registered skeleton: travel_plan_3days            
+                             (TravelPlan3DaysSkeleton)                         
+                    INFO     Registered skeleton: foodie_map                   
+                             (FoodieMapSkeleton)                               
+                    INFO     Registered skeleton: city_guide                   
+                             (CityGuideSkeleton)                               
+                    INFO     Registered skeleton: evening_summary              
+                             (EveningSummarySkeleton)                          
+                    INFO     Registered skeleton: shopping_list                
+                             (ShoppingListSkeleton)                            
+                    INFO     Registered skeleton: gift_recommendation          
+                             (GiftRecommendationSkeleton)                      
+                    INFO     Registered skeleton: health_log                   
+                             (HealthLogSkeleton)                               
+                    INFO     Registered skeleton: diary (DiarySkeleton)        
+                    INFO     Registered skeleton: okr (OKRSkeleton)            
+                    INFO     Registered skeleton: project_proposal             
+                             (ProjectProposalSkeleton)                         
+                    INFO     Registered skeleton: weekly_report                
+                             (WeeklyReportSkeleton)                            
+                    INFO     Registered skeleton: meeting_minutes              
+                             (MeetingMinutesSkeleton)                          
+[06/19/26 01:15:11] INFO     Registered skeleton: code_review                  
+                             (CodeReviewSkeleton)                              
+                    INFO     Registered skeleton: bug_analysis                 
+                             (BugAnalysisSkeleton)                             
+                    INFO     Registered skeleton: tech_research                
+                             (TechResearchSkeleton)                            
+                    INFO     Registered skeleton: ppt_outline                  
+                             (PPTOutlineSkeleton)                              
+  [OK] skeletons base
+  [OK] skeletons engine
+    (0 registered)
+  [OK] skeletons registry
+  [OK] skeletons renderer
+  [OK] skeletons validator
+  [OK] skeletons templates: 5 categories
+  [OK] persona base
+  [OK] persona classic: 10 personas
+  [OK] persona registry
+  [OK] persona renderer
+  [OK] renderers base
+  [OK] renderers dispatcher
+  [OK] renderers html
+  [OK] renderers json
+  [OK] renderers markdown
+  [OK] renderers rich
+  [OK] renderers text
+  [OK] renderers map
+  [OK] 21 skeletons/persona/renderers modules import
+
+Total: 19 tests
+[OK] All W35 skeletons/persona/renderers tests passed

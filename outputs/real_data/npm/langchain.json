@@ -1,0 +1,8 @@
+{
+  "name": "langchain",
+  "version": "1.5.0",
+  "description": "Typescript bindings for langchain",
+  "homepage": "https://github.com/langchain-ai/langchainjs/tree/main/libs/langchain/",
+  "license": "MIT",
+  "deps_count": 4
+}

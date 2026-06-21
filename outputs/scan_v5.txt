@@ -1,0 +1,33 @@
+﻿============================================================
+MG W29 #10 Coverage Scan
+============================================================
+[DEBUG scan] report exit: 0, stderr: 
+  Test files: 91
+  Failed: 63
+    - test_autofix.py exit=1
+    - test_boot.py exit=1
+    - test_ci_infra.py exit=1
+    - test_core.py exit=1
+    - test_critical_files.py exit=1
+    - test_cron_operator.py exit=1
+    - test_daemon.py exit=1
+    - test_dashboard.py exit=1
+    - test_deploy.py exit=1
+    - test_feedback.py exit=1
+    - test_git_operator.py exit=1
+    - test_heal.py exit=1
+    - test_i18n.py exit=1
+    - test_im_discord.py exit=1
+    - test_im_dt_wc.py exit=1
+    - test_im_lark.py exit=1
+    - test_im_slack.py exit=1
+    - test_im_telegram.py exit=1
+    - test_interactive.py exit=1
+    - test_lazy_framework.py exit=1
+    ... and 43 more
+  Covered lines: 4377 / 20503
+  Coverage: 21.35%
+  Elapsed: 51630ms
+  Report: D:\MG_MGX\outputs\qa_r3\coverage_report.txt
+  JSON: D:\MG_MGX\outputs\qa_r3\coverage.json
+  [WARN] < 40% internet baseline

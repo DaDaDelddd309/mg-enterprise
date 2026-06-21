@@ -1,0 +1,8 @@
+{
+  "name": "playwright",
+  "version": "1.60.0",
+  "summary": "A high-level API to automate web browsers",
+  "home_page": null,
+  "license": null,
+  "python_requires": ">=3.9"
+}

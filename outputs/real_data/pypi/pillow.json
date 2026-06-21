@@ -1,0 +1,8 @@
+{
+  "name": "pillow",
+  "version": "12.2.0",
+  "summary": "Python Imaging Library (fork)",
+  "home_page": null,
+  "license": null,
+  "python_requires": ">=3.10"
+}

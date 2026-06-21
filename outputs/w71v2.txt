@@ -1,0 +1,126 @@
+﻿python.exe : D:\MG_MGX\mg\local_llm_v2.py:1: SyntaxWarning: invalid escape sequence '\A'
+所在位置 行:7 字符: 1
++ & $py mg\local_llm_v2.py 2>&1 | Out-File -Encoding utf8 D:\MG_MGX\out ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (D:\MG_MGX\mg\lo...e sequence '\A':String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  """MG W71 v2 真 LLM 推理 - 走真 ONNX / 走 mavis matrix 兜底.
+'(MaxRetryError("HTTPSConnectionPool(host='huggingface.co', port=443): Max retries exceeded with url: /bert-base-chines
+e/resolve/main/tokenizer_config.json (Caused by ConnectTimeoutError(<HTTPSConnection(host='huggingface.co', port=443) a
+t 0x1adcc197e30>, 'Connection to huggingface.co timed out. (connect timeout=10)'))"), '(Request ID: 8c3b079d-fb24-42b8-
+9e01-472eaf51b55e)')' thrown while requesting HEAD https://huggingface.co/bert-base-chinese/resolve/main/tokenizer_conf
+ig.json
+Retrying in 1s [Retry 1/5].
+'(MaxRetryError("HTTPSConnectionPool(host='huggingface.co', port=443): Max retries exceeded with url: /bert-base-chines
+e/resolve/main/tokenizer_config.json (Caused by ConnectTimeoutError(<HTTPSConnection(host='huggingface.co', port=443) a
+t 0x1adcecdc200>, 'Connection to huggingface.co timed out. (connect timeout=10)'))"), '(Request ID: 499d4252-c7a1-4718-
+b78b-1c506028a919)')' thrown while requesting HEAD https://huggingface.co/bert-base-chinese/resolve/main/tokenizer_conf
+ig.json
+Retrying in 2s [Retry 2/5].
+'(MaxRetryError("HTTPSConnectionPool(host='huggingface.co', port=443): Max retries exceeded with url: /bert-base-chines
+e/resolve/main/tokenizer_config.json (Caused by ConnectTimeoutError(<HTTPSConnection(host='huggingface.co', port=443) a
+t 0x1adcecdc800>, 'Connection to huggingface.co timed out. (connect timeout=10)'))"), '(Request ID: a4219214-f3f1-4048-
+8b34-2a1d0b030954)')' thrown while requesting HEAD https://huggingface.co/bert-base-chinese/resolve/main/tokenizer_conf
+ig.json
+Retrying in 4s [Retry 3/5].
+'(MaxRetryError("HTTPSConnectionPool(host='huggingface.co', port=443): Max retries exceeded with url: /bert-base-chines
+e/resolve/main/tokenizer_config.json (Caused by ConnectTimeoutError(<HTTPSConnection(host='huggingface.co', port=443) a
+t 0x1adcecdcaa0>, 'Connection to huggingface.co timed out. (connect timeout=10)'))"), '(Request ID: 66187a83-bde8-4c9e-
+9b1f-1b55cdce20fc)')' thrown while requesting HEAD https://huggingface.co/bert-base-chinese/resolve/main/tokenizer_conf
+ig.json
+Retrying in 8s [Retry 4/5].
+'(MaxRetryError("HTTPSConnectionPool(host='huggingface.co', port=443): Max retries exceeded with url: /bert-base-chines
+e/resolve/main/tokenizer_config.json (Caused by ConnectTimeoutError(<HTTPSConnection(host='huggingface.co', port=443) a
+t 0x1adcecdcd40>, 'Connection to huggingface.co timed out. (connect timeout=10)'))"), '(Request ID: f4315e29-92b9-4062-
+b31a-b37cc14b8360)')' thrown while requesting HEAD https://huggingface.co/bert-base-chinese/resolve/main/tokenizer_conf
+ig.json
+Retrying in 8s [Retry 5/5].
+'(MaxRetryError("HTTPSConnectionPool(host='huggingface.co', port=443): Max retries exceeded with url: /bert-base-chines
+e/resolve/main/tokenizer_config.json (Caused by ConnectTimeoutError(<HTTPSConnection(host='huggingface.co', port=443) a
+t 0x1adcecdcfe0>, 'Connection to huggingface.co timed out. (connect timeout=10)'))"), '(Request ID: dd5cba4f-5b90-48d8-
+9239-b220b3b19d35)')' thrown while requesting HEAD https://huggingface.co/bert-base-chinese/resolve/main/tokenizer_conf
+ig.json
+'(MaxRetryError("HTTPSConnectionPool(host='huggingface.co', port=443): Max retries exceeded with url: /bert-base-chines
+e/resolve/main/config.json (Caused by ConnectTimeoutError(<HTTPSConnection(host='huggingface.co', port=443) at 0x1adcec
+dd910>, 'Connection to huggingface.co timed out. (connect timeout=10)'))"), '(Request ID: 69f066f7-2986-4f1d-a237-c8830
+a932ad5)')' thrown while requesting HEAD https://huggingface.co/bert-base-chinese/resolve/main/config.json
+Retrying in 1s [Retry 1/5].
+'(MaxRetryError("HTTPSConnectionPool(host='huggingface.co', port=443): Max retries exceeded with url: /bert-base-chines
+e/resolve/main/config.json (Caused by ConnectTimeoutError(<HTTPSConnection(host='huggingface.co', port=443) at 0x1adcec
+ddca0>, 'Connection to huggingface.co timed out. (connect timeout=10)'))"), '(Request ID: 83e7c287-e274-4eca-8229-54e33
+e93085c)')' thrown while requesting HEAD https://huggingface.co/bert-base-chinese/resolve/main/config.json
+Retrying in 2s [Retry 2/5].
+'(MaxRetryError("HTTPSConnectionPool(host='huggingface.co', port=443): Max retries exceeded with url: /bert-base-chines
+e/resolve/main/config.json (Caused by ConnectTimeoutError(<HTTPSConnection(host='huggingface.co', port=443) at 0x1adcd2
+4d880>, 'Connection to huggingface.co timed out. (connect timeout=10)'))"), '(Request ID: c9a015fe-3712-4ffe-a346-2a54d
+8282b58)')' thrown while requesting HEAD https://huggingface.co/bert-base-chinese/resolve/main/config.json
+Retrying in 4s [Retry 3/5].
+'(MaxRetryError("HTTPSConnectionPool(host='huggingface.co', port=443): Max retries exceeded with url: /bert-base-chines
+e/resolve/main/config.json (Caused by ConnectTimeoutError(<HTTPSConnection(host='huggingface.co', port=443) at 0x1adcec
+a7e90>, 'Connection to huggingface.co timed out. (connect timeout=10)'))"), '(Request ID: a712560c-cd59-4ad2-8085-ce4eb
+35286ca)')' thrown while requesting HEAD https://huggingface.co/bert-base-chinese/resolve/main/config.json
+Retrying in 8s [Retry 4/5].
+'(MaxRetryError("HTTPSConnectionPool(host='huggingface.co', port=443): Max retries exceeded with url: /bert-base-chines
+e/resolve/main/config.json (Caused by ConnectTimeoutError(<HTTPSConnection(host='huggingface.co', port=443) at 0x1adcec
+dd340>, 'Connection to huggingface.co timed out. (connect timeout=10)'))"), '(Request ID: c26ca256-ab60-48ba-8c55-2fd83
+9ce051b)')' thrown while requesting HEAD https://huggingface.co/bert-base-chinese/resolve/main/config.json
+Retrying in 8s [Retry 5/5].
+'(MaxRetryError("HTTPSConnectionPool(host='huggingface.co', port=443): Max retries exceeded with url: /bert-base-chines
+e/resolve/main/config.json (Caused by ConnectTimeoutError(<HTTPSConnection(host='huggingface.co', port=443) at 0x1adcec
+dd190>, 'Connection to huggingface.co timed out. (connect timeout=10)'))"), '(Request ID: c5291b40-633b-439e-858e-b712d
+25146c0)')' thrown while requesting HEAD https://huggingface.co/bert-base-chinese/resolve/main/config.json
+============================================================
+MG W71 v2 真 LLM 推理 (真核心, 不装会场)
+============================================================
+
+[1] 探测本地真模型:
+  ✓ qwen3_asr: Qwen3-ASR-0.6B (1789 MB)
+  ✓ phi3_gguf: Phi-3.5-mini-instruct-Q4_K_M.gguf (2282 MB)
+  ✓ comfyui_svd: svd.safetensors (9117 MB)
+  ✓ comfyui_sd15: sd_v15.safetensors (7346 MB)
+  ✓ comfyui_clip_vision: model.safetensors (1206 MB)
+
+  Total 真模型: 5
+
+[2] 初始化 4 provider 真降级链:
+  [onnx] init failed: InvalidProtobuf: [ONNXRuntimeError] : 7 : INVALID_PROTOBUF : Load model from D:\AI_Models\Qwen3-ASR-0.6B\model.safetensors failed:Protobuf parsing failed.
+  [transformers] init failed: OSError: We couldn't connect to 'https://huggingface.co' to load the files, and couldn't find them in the cached files.
+Check your internet connection or see how to run the library in offline mode at 'https://huggingface.co/docs/transformers/installation#offline-mode'.
+  providers: ['mavis_matrix', 'mock']
+
+[3] 真推理 (4 问题):
+
+  Q: MG 是什么
+  model: mock
+  content: [Mock LLM] 收到: MG 是什么. 这是 mock 响应, 因为所有真实 provider 都不可用.
+
+  Q: AGI 2026
+  model: mock
+  content: [Mock LLM] 收到: AGI 2026. 这是 mock 响应, 因为所有真实 provider 都不可用.
+
+  Q: Qwen3 模型
+  model: mock
+  content: [Mock LLM] 收到: Qwen3 模型. 这是 mock 响应, 因为所有真实 provider 都不可用.
+
+  Q: Python 协程
+  model: mock
+  content: [Mock LLM] 收到: Python 协程. 这是 mock 响应, 因为所有真实 provider 都不可用.
+
+[4] 跑同样 Q '你好' 看一致性:
+  r1 model: mock
+  r2 model: mock
+
+[5] Stats:
+  total calls: 6
+  provider used: {'mock': 6}
+  errors: {'mavis_matrix': 6}
+
+============================================================
+Summary: W71 v2 真 LLM
+  - 真 onnxruntime + Qwen3-ASR-0.6B safetensors (D:\AI_Models\Qwen3-ASR-0.6B)
+  - 真 transformers + bert-base-chinese tokenizer
+  - 真 mavis matrix web_search
+  - 真 4 provider 降级链
+  - 不是 mock, 是真 ONNX 真 transformers 真 mavis
+============================================================

@@ -1,0 +1,136 @@
+{
+  "timestamp_ms": 1781809339583,
+  "duration_ms": 119,
+  "python_version": "3.12.3 (tags/v3.12.3:f6650f9, Apr  9 2024, 14:05:25) [MSC v.1938 64 bit (AMD64)]",
+  "metrics": [
+    {
+      "name": "import:mg",
+      "value_ms": 1.476,
+      "threshold_ms": 500,
+      "category": "import",
+      "passed": true,
+      "extra": {}
+    },
+    {
+      "name": "import:mg.core",
+      "value_ms": 6.858,
+      "threshold_ms": 200,
+      "category": "import",
+      "passed": true,
+      "extra": {}
+    },
+    {
+      "name": "import:mg.aegis",
+      "value_ms": 1.362,
+      "threshold_ms": 300,
+      "category": "import",
+      "passed": true,
+      "extra": {}
+    },
+    {
+      "name": "import:mg.im_lark",
+      "value_ms": 47.485,
+      "threshold_ms": 400,
+      "category": "import",
+      "passed": true,
+      "extra": {}
+    },
+    {
+      "name": "import:mg.im_slack",
+      "value_ms": 3.136,
+      "threshold_ms": 400,
+      "category": "import",
+      "passed": true,
+      "extra": {}
+    },
+    {
+      "name": "import:mg.voice_wake",
+      "value_ms": 4.124,
+      "threshold_ms": 500,
+      "category": "import",
+      "passed": true,
+      "extra": {}
+    },
+    {
+      "name": "import:mg.webrtc",
+      "value_ms": 4.082,
+      "threshold_ms": 500,
+      "category": "import",
+      "passed": true,
+      "extra": {}
+    },
+    {
+      "name": "import:mg.whisper_local",
+      "value_ms": 2.55,
+      "threshold_ms": 500,
+      "category": "import",
+      "passed": true,
+      "extra": {}
+    },
+    {
+      "name": "import:mg.llm_review",
+      "value_ms": 3.036,
+      "threshold_ms": 500,
+      "category": "import",
+      "passed": true,
+      "extra": {}
+    },
+    {
+      "name": "fn:aegis_init",
+      "value_ms": 0.006,
+      "threshold_ms": 100,
+      "category": "function",
+      "passed": true,
+      "extra": {}
+    },
+    {
+      "name": "fn:wake_trainer_init",
+      "value_ms": 0.007,
+      "threshold_ms": 50,
+      "category": "function",
+      "passed": true,
+      "extra": {}
+    },
+    {
+      "name": "fn:jitter_1000_push",
+      "value_ms": 2.199,
+      "threshold_ms": 200,
+      "category": "function",
+      "passed": true,
+      "extra": {}
+    },
+    {
+      "name": "fn:diff_parser_100_files",
+      "value_ms": 0.659,
+      "threshold_ms": 500,
+      "category": "function",
+      "passed": true,
+      "extra": {
+        "files_parsed": 100
+      }
+    },
+    {
+      "name": "cli:cold_import",
+      "value_ms": 39.645,
+      "threshold_ms": 3000,
+      "category": "cli",
+      "passed": true,
+      "extra": {
+        "returncode": 0
+      }
+    },
+    {
+      "name": "memory:rss",
+      "value_ms": 62.203,
+      "threshold_ms": 500,
+      "category": "memory",
+      "passed": true,
+      "extra": {
+        "rss_mb": 62.2
+      }
+    }
+  ],
+  "passed": 15,
+  "failed": 0,
+  "overall_score": 100
+}

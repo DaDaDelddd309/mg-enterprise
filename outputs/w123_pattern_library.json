@@ -1,0 +1,124 @@
+{
+  "patterns_count": 10,
+  "test_queries": {
+    "我想登录系统": {
+      "pattern": "登录流程",
+      "score": 0.567,
+      "match_type": "keyword",
+      "matched_keywords": [
+        "登录"
+      ],
+      "missing_keywords": [
+        "login",
+        "signin",
+        "账号",
+        "用户名",
+        "密码",
+        "密码登录",
+        "account",
+        "password"
+      ],
+      "extracted_entities": {}
+    },
+    "请个假三天可以吗": {
+      "pattern": "请假申请",
+      "score": 0.9117,
+      "match_type": "keyword",
+      "matched_keywords": [],
+      "missing_keywords": [
+        "请假",
+        "leave",
+        "请假申请",
+        "申请请假",
+        "年假",
+        "事假",
+        "病假"
+      ],
+      "extracted_entities": {}
+    },
+    "查一下快递到哪了": {
+      "pattern": "订单查询",
+      "score": 0.3353,
+      "match_type": "keyword",
+      "matched_keywords": [
+        "快递"
+      ],
+      "missing_keywords": [
+        "订单",
+        "order",
+        "查询",
+        "物流",
+        "发货",
+        "已签收",
+        "订单号"
+      ],
+      "extracted_entities": {}
+    },
+    "报销发票怎么弄": {
+      "pattern": "费用报销",
+      "score": 0.6183,
+      "match_type": "keyword",
+      "matched_keywords": [
+        "报销",
+        "发票"
+      ],
+      "missing_keywords": [
+        "reimburse",
+        "费用",
+        "报销申请",
+        "出差",
+        "差旅"
+      ],
+      "extracted_entities": {}
+    },
+    "我要参加会议": {
+      "pattern": "预约会议",
+      "score": 0.6615,
+      "match_type": "keyword",
+      "matched_keywords": [
+        "会议"
+      ],
+      "missing_keywords": [
+        "meeting",
+        "预约",
+        "日历",
+        "schedule",
+        "参会",
+        "日程",
+        "zoom",
+        "腾讯会议"
+      ],
+      "extracted_entities": {}
+    },
+    "注册一个新账号": {
+      "pattern": "账号注册",
+      "score": 0.8782,
+      "match_type": "keyword",
+      "matched_keywords": [
+        "注册"
+      ],
+      "missing_keywords": [
+        "signup",
+        "join",
+        "新用户",
+        "手机号",
+        "验证码",
+        "注册账号"
+      ],
+      "extracted_entities": {}
+    }
+  },
+  "entity_extraction": {
+    "我想请假3天, 从2024-06-20到2024-06-22": {
+      "date": [
+        "2024-06-20",
+        "2024-06-22"
+      ],
+      "days": [
+        "3"
+      ]
+    },
+    "帮我查一下订单号123456的物流状态": {},
+    "报销5000元, 发票上传": {}
+  }
+}

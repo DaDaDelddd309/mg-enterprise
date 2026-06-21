@@ -1,0 +1,8 @@
+[run]
+branch = False
+source = mg
+omit =
+    mg/__main__.py
+    mg/cli.py
+    mg/gui/*
+    mg/workflows/templates/*

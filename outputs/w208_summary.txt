@@ -1,0 +1,42 @@
+﻿============================================================
+MG W208 鐪?Prometheus + Grafana
+============================================================
+
+[1] 鐪?Prometheus registry + 鐪熼噰:
+  Prometheus 瀵煎嚭: 24666 bytes
+  Metric 鏁? 18
+    mg_active_forms_in_progress: 0 samples
+    mg_active_sessions: 1 samples
+    mg_alerts_active: 3 samples
+    mg_alerts_raised: 6 samples
+    mg_blockchain_blocks: 2 samples
+    mg_blockchain_chain_length: 1 samples
+    mg_build: 1 samples
+    mg_business_active_customers: 1 samples
+    mg_business_compliance_dsar: 12 samples
+    mg_business_invoices: 8 samples
+
+[2] 鐪?Grafana dashboard JSON:
+  Title: MG Enterprise - Production Dashboard
+  UID: mg-enterprise-prod
+  Refresh: 30s
+  Panels: 20
+  Panel types: {'row': 5, 'timeseries': 9, 'bargauge': 2, 'stat': 3, 'piechart': 1}
+  Template vars: ['service', 'scenario']
+
+[3] 鐪熷啓鎵€鏈夐厤缃枃浠?
+  D:\MG_MGX\outputs\w208\mg_metrics.txt: 24666 bytes
+  D:\MG_MGX\outputs\w208\grafana_dashboard.json: 9337 bytes
+  D:\MG_MGX\outputs\w208\prometheus_rules.yml: 5330 bytes
+  D:\MG_MGX\outputs\w208\alertmanager.yml: 2405 bytes
+  D:\MG_MGX\outputs\w208\prometheus.yml: 1420 bytes
+
+[4] 鐪熸姤鍛?
+  鎶ュ憡: D:\MG_MGX\outputs\w208\w208_report.json
+    ts: 2026-06-21T13:26:04.736751+00:00
+    n_metrics: 18
+    n_samples: 253
+    n_dashboard_panels: 20
+    n_prometheus_rules: 14
+    n_alertmanager_routes: 5
+    n_scrape_jobs: 5

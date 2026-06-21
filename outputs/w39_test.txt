@@ -1,0 +1,35 @@
+﻿============================================================
+MG W39: autofix PR + WebRTC + Dockerfile (18)
+============================================================
+python.exe : [06/19/26 01:05:38] INFO     Dockerfile saved:                                 
+所在位置 行:7 字符: 1
++ & $py tests\test_w39_autofix_webrtc_docker.py 2>&1 | Out-File -Encodi ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: ([06/19/26 01:05...               :String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+                             C:\Users\Administrator\.mavis\.opencode\tmp\tmpp57
+                             3xw5y\Dockerfile                                  
+  [OK] autofix.pr module
+  [OK] PRTemplate
+  [OK] PRCreator dry_run
+  [OK] PRResult
+    (skipped: )
+  [OK] Patch to PR
+  [OK] no token safe
+  [OK] ICE servers
+  [OK] ICECandidate
+    push sig: (pkt: 'RTPPacket') -> 'bool'
+  [OK] JitterBuffer
+  [OK] DataChannelMessage
+  [OK] loopback pair
+  [OK] signaling interface
+  [OK] DockerfileGenerator single
+  [OK] DockerfileGenerator multistage
+  [OK] DockerfileGenerator offline
+  [OK] DockerfileGenerator.save
+  [OK] Dockerfile no sudo
+  [OK] Dockerfile non-root user
+
+Total: 18 tests
+[OK] All W39 tests passed

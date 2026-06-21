@@ -1,0 +1,274 @@
+{
+  "snapshots": [
+    {
+      "ts_ms": 1781755080066,
+      "ts_iso": "2026-06-18T11:58:00.066000",
+      "score": 100,
+      "passed": 15,
+      "failed": 0,
+      "duration_ms": 108,
+      "regressions": 0
+    },
+    {
+      "ts_ms": 1781755671388,
+      "ts_iso": "2026-06-18T12:07:51.388000",
+      "score": 100,
+      "passed": 15,
+      "failed": 0,
+      "duration_ms": 111,
+      "regressions": 0
+    },
+    {
+      "ts_ms": 1781755888979,
+      "ts_iso": "2026-06-18T12:11:28.979000",
+      "score": 100,
+      "passed": 15,
+      "failed": 0,
+      "duration_ms": 97,
+      "regressions": 0
+    },
+    {
+      "ts_ms": 1781756031948,
+      "ts_iso": "2026-06-18T12:13:51.948000",
+      "score": 100,
+      "passed": 15,
+      "failed": 0,
+      "duration_ms": 113,
+      "regressions": 0
+    },
+    {
+      "ts_ms": 1781756056769,
+      "ts_iso": "2026-06-18T12:14:16.769000",
+      "score": 100,
+      "passed": 15,
+      "failed": 0,
+      "duration_ms": 116,
+      "regressions": 0
+    },
+    {
+      "ts_ms": 1781756120772,
+      "ts_iso": "2026-06-18T12:15:20.772000",
+      "score": 100,
+      "passed": 15,
+      "failed": 0,
+      "duration_ms": 98,
+      "regressions": 0
+    },
+    {
+      "ts_ms": 1781757670521,
+      "ts_iso": "2026-06-18T12:41:10.521000",
+      "score": 100,
+      "passed": 15,
+      "failed": 0,
+      "duration_ms": 97,
+      "regressions": 0
+    },
+    {
+      "ts_ms": 1781757878569,
+      "ts_iso": "2026-06-18T12:44:38.569000",
+      "score": 100,
+      "passed": 15,
+      "failed": 0,
+      "duration_ms": 100,
+      "regressions": 0
+    },
+    {
+      "ts_ms": 1781758037808,
+      "ts_iso": "2026-06-18T12:47:17.808000",
+      "score": 100,
+      "passed": 15,
+      "failed": 0,
+      "duration_ms": 117,
+      "regressions": 0
+    },
+    {
+      "ts_ms": 1781758239169,
+      "ts_iso": "2026-06-18T12:50:39.169000",
+      "score": 100,
+      "passed": 15,
+      "failed": 0,
+      "duration_ms": 93,
+      "regressions": 0
+    },
+    {
+      "ts_ms": 1781766238151,
+      "ts_iso": "2026-06-18T15:03:58.151000",
+      "score": 100,
+      "passed": 15,
+      "failed": 0,
+      "duration_ms": 87,
+      "regressions": 0
+    },
+    {
+      "ts_ms": 1781766488372,
+      "ts_iso": "2026-06-18T15:08:08.372000",
+      "score": 100,
+      "passed": 15,
+      "failed": 0,
+      "duration_ms": 101,
+      "regressions": 0
+    },
+    {
+      "ts_ms": 1781767453847,
+      "ts_iso": "2026-06-18T15:24:13.847000",
+      "score": 100,
+      "passed": 15,
+      "failed": 0,
+      "duration_ms": 107,
+      "regressions": 0
+    },
+    {
+      "ts_ms": 1781782271157,
+      "ts_iso": "2026-06-18T19:31:11.157000",
+      "score": 100,
+      "passed": 15,
+      "failed": 0,
+      "duration_ms": 98,
+      "regressions": 0
+    },
+    {
+      "ts_ms": 1781790129537,
+      "ts_iso": "2026-06-18T21:42:09.537000",
+      "score": 100,
+      "passed": 15,
+      "failed": 0,
+      "duration_ms": 99,
+      "regressions": 0
+    },
+    {
+      "ts_ms": 1781796404128,
+      "ts_iso": "2026-06-18T23:26:44.128000",
+      "score": 100,
+      "passed": 15,
+      "failed": 0,
+      "duration_ms": 103,
+      "regressions": 0
+    },
+    {
+      "ts_ms": 1781798587786,
+      "ts_iso": "2026-06-19T00:03:07.786000",
+      "score": 100,
+      "passed": 15,
+      "failed": 0,
+      "duration_ms": 97,
+      "regressions": 0
+    },
+    {
+      "ts_ms": 1781798817819,
+      "ts_iso": "2026-06-19T00:06:57.819000",
+      "score": 100,
+      "passed": 15,
+      "failed": 0,
+      "duration_ms": 97,
+      "regressions": 0
+    },
+    {
+      "ts_ms": 1781799072135,
+      "ts_iso": "2026-06-19T00:11:12.135000",
+      "score": 100,
+      "passed": 15,
+      "failed": 0,
+      "duration_ms": 89,
+      "regressions": 0
+    },
+    {
+      "ts_ms": 1781805458054,
+      "ts_iso": "2026-06-19T01:57:38.054000",
+      "score": 100,
+      "passed": 15,
+      "failed": 0,
+      "duration_ms": 101,
+      "regressions": 0
+    },
+    {
+      "ts_ms": 1781808013126,
+      "ts_iso": "2026-06-19T02:40:13.126000",
+      "score": 100,
+      "passed": 15,
+      "failed": 0,
+      "duration_ms": 124,
+      "regressions": 0
+    },
+    {
+      "ts_ms": 1781808341437,
+      "ts_iso": "2026-06-19T02:45:41.437000",
+      "score": 100,
+      "passed": 15,
+      "failed": 0,
+      "duration_ms": 111,
+      "regressions": 0
+    },
+    {
+      "ts_ms": 1781808644551,
+      "ts_iso": "2026-06-19T02:50:44.551000",
+      "score": 100,
+      "passed": 15,
+      "failed": 0,
+      "duration_ms": 119,
+      "regressions": 0
+    },
+    {
+      "ts_ms": 1781808890432,
+      "ts_iso": "2026-06-19T02:54:50.432000",
+      "score": 100,
+      "passed": 15,
+      "failed": 0,
+      "duration_ms": 117,
+      "regressions": 0
+    },
+    {
+      "ts_ms": 1781809339711,
+      "ts_iso": "2026-06-19T03:02:19.711000",
+      "score": 100,
+      "passed": 15,
+      "failed": 0,
+      "duration_ms": 120,
+      "regressions": 0
+    },
+    {
+      "ts_ms": 1781810150724,
+      "ts_iso": "2026-06-19T03:15:50.724000",
+      "score": 100,
+      "passed": 15,
+      "failed": 0,
+      "duration_ms": 124,
+      "regressions": 0
+    },
+    {
+      "ts_ms": 1781810226700,
+      "ts_iso": "2026-06-19T03:17:06.700000",
+      "score": 100,
+      "passed": 15,
+      "failed": 0,
+      "duration_ms": 99,
+      "regressions": 0
+    },
+    {
+      "ts_ms": 1781850469332,
+      "ts_iso": "2026-06-19T14:27:49.332000",
+      "score": 100,
+      "passed": 15,
+      "failed": 0,
+      "duration_ms": 100,
+      "regressions": 0
+    },
+    {
+      "ts_ms": 1781892651981,
+      "ts_iso": "2026-06-20T02:10:51.981000",
+      "score": 100,
+      "passed": 15,
+      "failed": 0,
+      "duration_ms": 112,
+      "regressions": 0
+    },
+    {
+      "ts_ms": 1781892679534,
+      "ts_iso": "2026-06-20T02:11:19.534000",
+      "score": 100,
+      "passed": 15,
+      "failed": 0,
+      "duration_ms": 104,
+      "regressions": 0
+    }
+  ]
+}

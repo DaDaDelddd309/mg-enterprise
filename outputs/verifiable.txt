@@ -1,0 +1,53 @@
+﻿============================================================
+MG W63 Verifiable Compute 演示
+============================================================
+
+[1] 跑 5 step workflow:
+python.exe : Traceback (most recent call last):
+所在位置 行:7 字符: 1
++ & $py mg\verifiable.py 2>&1 | Out-File -Encoding utf8 D:\MG_MGX\outpu ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Traceback (most recent call last)::String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  File "D:\MG_MGX\mg\verifiable.py", line 302, in step
+    s._finish(status="success")
+  File "D:\MG_MGX\mg\verifiable.py", line 351, in _finish
+    self.wf.runner._save_step(rec)
+  File "D:\MG_MGX\mg\verifiable.py", line 168, in _save_step
+    conn.execute("""
+sqlite3.OperationalError: no such table: step_records
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "D:\MG_MGX\mg\verifiable.py", line 161, in run_workflow
+    yield wf
+  File "D:\MG_MGX\mg\verifiable.py", line 452, in demo
+    with wf.step("step_1", "fetch_data") as s:
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python312\Lib\contextlib.py", line 144, in __exit__
+    next(self.gen)
+  File "D:\MG_MGX\mg\verifiable.py", line 304, in step
+    s._finish(status="failed", error=f"{type(e).__name__}: {e}")
+  File "D:\MG_MGX\mg\verifiable.py", line 351, in _finish
+    self.wf.runner._save_step(rec)
+  File "D:\MG_MGX\mg\verifiable.py", line 168, in _save_step
+    conn.execute("""
+sqlite3.OperationalError: no such table: step_records
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "D:\MG_MGX\mg\verifiable.py", line 512, in <module>
+    demo()
+  File "D:\MG_MGX\mg\verifiable.py", line 451, in demo
+    with runner.run_workflow("wf_demo_001") as wf:
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python312\Lib\contextlib.py", line 158, in __exit__
+    self.gen.throw(value)
+  File "D:\MG_MGX\mg\verifiable.py", line 163, in run_workflow
+    wf._finish()
+  File "D:\MG_MGX\mg\verifiable.py", line 293, in _finish
+    self.runner._save_receipt(receipt)
+  File "D:\MG_MGX\mg\verifiable.py", line 183, in _save_receipt
+    conn.execute("""
+sqlite3.OperationalError: no such table: workflow_receipts

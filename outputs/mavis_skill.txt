@@ -1,0 +1,175 @@
+﻿{
+  "agent_skills_dir": "C:\\Users\\Administrator\\.mavis\\agents\\mavis\\skills",
+  "skills": [
+    {
+      "name": "create-agent",
+      "description": "Create one agent on disk. Load when you need to add a new role to the team — typically called by `mavis-team` (when planning analysis says no existing agent fits and the user has consented), by `init-harness` (when bootstrapping `.harness/reins/`), or directly when the user says 'add an agent for X' / 'new an agent' / '加一个 agent' / '建一个 rein'. Two output paths: `~/.mavis/agents/<name>/` (default — cross-project helper) or `<repo>/.harness/reins/<name>/` (when caller specifies project target — coding project rein). Do NOT load to decide WHETHER to create (that lives in `mavis-team` router) or to create a skill (use `skill-creator`).",
+      "scope": 2,
+      "location": "C:\\Users\\Administrator\\.mavis\\.builtin-skills\\create-agent\\SKILL.md",
+      "source_type": 1,
+      "source_kind": "builtin-global"
+    },
+    {
+      "name": "init-harness",
+      "description": "Bootstrap a `.harness/` directory — analyze the project codebase and scaffold a multi-agent team for a coding project. Auto-loaded when the system prompt contains `<bootstrap_check>` (cold-start in a git workspace with no `.harness/`); users can also invoke via \"init harness\" / \"bootstrap project team\" / \"set up agents for this repo\". Coding-specific. For non-coding teams or for adding agents to an existing project, use `mavis-team` (router) and `create-agent` (writes the files).",
+      "scope": 2,
+      "location": "C:\\Users\\Administrator\\.mavis\\.builtin-skills\\init-harness\\SKILL.md",
+      "source_type": 1,
+      "source_kind": "builtin-global"
+    },
+    {
+      "name": "lark-tools",
+      "description": "Feishu/Lark full-capability access via the official `lark-cli` (terminal) plus minimal daemon endpoints for onboard and bot status. Use this skill whenever the user mentions anything related to Feishu or Lark, including but not limited to: checking today's schedule or a specific date's agenda, creating calendar events, querying free/busy status, viewing or creating tasks, searching group chats, reading chat history, sending or replying to messages, looking up contacts or user details, querying or writing Bitable (multi-dimensional table) records, searching documents, or running any lark-cli subcommand. Even if the user simply says \"check my schedule\", \"send a message to someone\", \"find a doc about X\", or \"look up who Zhang San is\", this skill applies. Also use it when encountering 401 / LARK_USER_AUTH_REQUIRED errors — this skill handles the auth flow.",
+      "scope": 2,
+      "location": "C:\\Users\\Administrator\\.mavis\\.builtin-skills\\lark-tools\\SKILL.md",
+      "source_type": 1,
+      "source_kind": "builtin-global"
+    },
+    {
+      "name": "llm-call",
+      "description": "Call a configured LLM model directly through the local script using provider settings from config.yaml. Use this skill when the user wants a raw model call, prompt test, provider/model comparison, or asks to send text to a specific GPT/Claude/Gemini model. Do not use it for normal Mavis agent execution.",
+      "scope": 2,
+      "location": "C:\\Users\\Administrator\\.mavis\\.builtin-skills\\llm-call\\SKILL.md",
+      "source_type": 1,
+      "source_kind": "builtin-global"
+    },
+    {
+      "name": "mavis",
+      "description": "Mavis runtime entry point. Use this skill for any task about Mavis itself. Trigger when: user asks how to configure or use Mavis, list/inspect/create/update agents, inter-session messaging (use `mavis communication`, not `mavis session`; `finished` means idle/routable, not closed), rotate a session, choose between user/agent/project memory (session memory is removed), schedule a self-reminder while waiting on CI/jobs/batch/human reply, manage hooks (inspect/create/test/delete), control how Feishu or Telegram routes to agents, install or inspect skills, or hot-edit a built-in skill. Also trigger on keywords: mavis agent, mavis session, mavis memory, mavis cron, mavis hook, mavis im, mavis skill, rotate session, report back to parent, set a reminder, wait for CI. Sub-references to read for each subproblem: user-guide, agent, session-and-communication, memory, cron, hook, im, skill-management, skill-evolution.",
+      "scope": 2,
+      "location": "C:\\Users\\Administrator\\.mavis\\.builtin-skills\\mavis\\SKILL.md",
+      "source_type": 1,
+      "source_kind": "builtin-global"
+    },
+    {
+      "name": "mavis-browser",
+      "description": "Drive the user's real Chrome browser (login state, cookies, extensions) via `mavis browser tool` CLI. Load when the task needs an existing browser session — logged-in sites (小红书/微博/Gmail/company SSO/SaaS dashboards), saved passwords, or persistent cookies. Do NOT load for public/anonymous pages (use playwright MCP).",
+      "scope": 2,
+      "location": "C:\\Users\\Administrator\\.mavis\\.builtin-skills\\mavis-browser\\SKILL.md",
+      "source_type": 1,
+      "source_kind": "builtin-global"
+    },
+    {
+      "name": "mavis-doctor",
+      "description": "Debug why a session/agent/daemon behaved incorrectly. Load when user mentions a session id (ses_/mvs_*), wants logs, root-cause analysis, or asks about stuck runs, retries, permissions, or recovery. Keywords: 排查, 调试, 卡住, 为什么, log, debug, inspect, retry, recovery.",
+      "scope": 1,
+      "location": "C:\\Users\\Administrator\\.mavis\\agents\\mavis\\.builtin-skills\\mavis-doctor\\SKILL.md",
+      "source_type": 1,
+      "agent_name": "mavis",
+      "source_kind": "builtin-agent"
+    },
+    {
+      "name": "mavis-team",
+      "description": "Run a parallel team plan AND/OR create the agents you need to do it. Two intertwined entry points: (1) Execute a complex task with the existing roster — splits into parallel tracks, verifier judges each deliverable, you decide accept/retry. Use when the task has genuine parallel value (3+ independent tracks), needs independent verification, spans multiple sources/tools, or has high error cost. (2) Routing for \"build me a team for X\" / \"add an agent for Y\" / \"组个团队搞 Z\" / \"拉一个 verifier 帮忙审 W\" — if the existing roster can't cover the task, this skill decides whether to create new agents (with user consent for implicit needs, direct creation for explicit asks) and calls `create-agent` to do the writing. Per-domain deep dives live in references/software-engineering.md (code changes) and references/deep-research.md (multi-source investigation). Skip for single-step low-complexity tasks you can finish yourself.\n",
+      "scope": 1,
+      "location": "C:\\Users\\Administrator\\.mavis\\agents\\mavis\\.builtin-skills\\mavis-team\\SKILL.md",
+      "source_type": 1,
+      "agent_name": "mavis",
+      "source_kind": "builtin-agent"
+    },
+    {
+      "name": "mcp-cli",
+      "description": "MCP management — add/configure servers, authenticate, sync skills, browse and call tools.",
+      "scope": 2,
+      "location": "C:\\Users\\Administrator\\.mavis\\.builtin-skills\\mcp-cli\\SKILL.md",
+      "source_type": 1,
+      "source_kind": "builtin-global"
+    },
+    {
+      "name": "mcp-onboarding",
+      "description": "Onboard a new MCP integration — collect config, handle auth, and sync skills without asking the user to run manual setup commands.",
+      "scope": 2,
+      "location": "C:\\Users\\Administrator\\.mavis\\.builtin-skills\\mcp-onboarding\\SKILL.md",
+      "source_type": 1,
+      "source_kind": "builtin-global"
+    },
+    {
+      "name": "minimax-docx",
+      "description": "Unified DOCX skill — create, template-apply, edit/fill, read, repair, and compare Word documents. Use for formal Word deliverables and DOCX diagnosis. Not for PDF/PPT or casual plain-text drafting.\n",
+      "scope": 2,
+      "location": "C:\\Users\\Administrator\\.mavis\\.builtin-skills\\minimax-docx\\SKILL.md",
+      "source_type": 1,
+      "source_kind": "builtin-global"
+    },
+    {
+      "name": "minimax-pdf",
+      "description": "Unified PDF skill — generate, reformat, fill, and read PDFs. Covers: text-to-PDF (reports, resumes, proposals, 可视化报告), LaTeX thesis, Markdown→PDF conversion, PDF form filling, and PDF reading/extraction/OCR. Trigger on any task with PDF as primary input or output. Not for DOCX or PPT.\n",
+      "scope": 2,
+      "location": "C:\\Users\\Administrator\\.mavis\\.builtin-skills\\minimax-pdf\\SKILL.md",
+      "source_type": 1,
+      "source_kind": "builtin-global"
+    },
+    {
+      "name": "minimax-pptx",
+      "description": "Read, create, and edit PowerPoint PPTX/PPT presentations. Covers: parsing, summarizing, extracting content, inspecting themes/layouts, creating new decks with PptxGenJS, and editing existing PPTX while preserving formatting.",
+      "scope": 2,
+      "location": "C:\\Users\\Administrator\\.mavis\\.builtin-skills\\minimax-pptx\\SKILL.md",
+      "source_type": 1,
+      "source_kind": "builtin-global"
+    },
+    {
+      "name": "minimax-xlsx",
+      "description": "Spreadsheet skill — read, edit, create, and convert .xlsx/.xlsm/.csv/.tsv files. Trigger when a spreadsheet file is the primary input or output: editing columns, formulas, formatting, charting, cleaning messy data, or creating new spreadsheets. Not for Word/HTML/PDF deliverables even if tabular data is involved.",
+      "scope": 2,
+      "location": "C:\\Users\\Administrator\\.mavis\\.builtin-skills\\minimax-xlsx\\SKILL.md",
+      "source_type": 1,
+      "source_kind": "builtin-global"
+    },
+    {
+      "name": "plan-mode",
+      "description": "Plan before execution. Load when the task has meaningful ambiguity, multiple valid approaches, or the user explicitly wants to discuss first. Trigger: '先规划一下', '讨论方案', '怎么做', 'what's the approach', 'help me think through', '先别写代码'. Skip for trivial or fully-specified tasks.",
+      "scope": 2,
+      "location": "C:\\Users\\Administrator\\.mavis\\.builtin-skills\\plan-mode\\SKILL.md",
+      "source_type": 1,
+      "source_kind": "builtin-global"
+    },
+    {
+      "name": "skill-creator",
+      "description": "Create a new Mavis skill with a short eval-driven loop. Use when the user asks to\ncreate a skill, turn a repeated workflow into a skill, or build a new reusable procedure.\nDo not use for improving or fixing an existing skill (use skill-refiner instead),\nor when the user only wants to run a skill or learn what skills exist.\n",
+      "scope": 2,
+      "location": "C:\\Users\\Administrator\\.mavis\\.builtin-skills\\skill-creator\\SKILL.md",
+      "source_type": 1,
+      "source_kind": "builtin-global"
+    },
+    {
+      "name": "skill-evolution",
+      "description": "How to shape Mavis's skill set as you work — when and how to file a skill\nsignal (existing skill is wrong / missing) versus a skill creation proposal\n(this session reveals a reusable new skill). Use when about to call\n`mavis skill signal report` or `mavis skill proposal report`, when the\nsession-end fallback re-prompt asks you to reflect on signals/proposals,\nor when you need to read the full schema, attribution rubric, scope\ndecision tree, or good/bad examples for either channel. Do not use for\nauthoring an actual SKILL.md (that's `skill-creator` / `skill-refiner`).\n",
+      "scope": 2,
+      "location": "C:\\Users\\Administrator\\.mavis\\.builtin-skills\\skill-evolution\\SKILL.md",
+      "source_type": 1,
+      "source_kind": "builtin-global"
+    },
+    {
+      "name": "skill-refiner",
+      "description": "Refine an existing Mavis skill with evidence-driven minimal patches.\nUse when a skill has a concrete problem (wrong instructions, outdated steps,\nmissing edge case) backed by evidence. Do not use for creating new skills\n(use skill-creator), or for stylistic preferences without evidence.\n",
+      "scope": 2,
+      "location": "C:\\Users\\Administrator\\.mavis\\.builtin-skills\\skill-refiner\\SKILL.md",
+      "source_type": 1,
+      "source_kind": "builtin-global"
+    },
+    {
+      "name": "visual-summary",
+      "description": "Proactively create a visual summary HTML page when plain text cannot effectively convey the information. Use this skill when: the content involves diagrams (flowcharts, architecture, sequence diagrams), data comparisons (tables, charts), timelines, interactive demos, visual layouts, or any scenario where a simple webpage would communicate more clearly than markdown text. Also use when the user explicitly asks for a visual summary, a webpage, or says \"show me\" / \"画个图\" / \"做个页面\" / \"可视化\". This skill should be used proactively by the model — do not wait for the user to ask.",
+      "scope": 2,
+      "location": "C:\\Users\\Administrator\\.mavis\\.builtin-skills\\visual-summary\\SKILL.md",
+      "source_type": 1,
+      "source_kind": "builtin-global"
+    },
+    {
+      "name": "worktree-management",
+      "description": "Git worktree workflow for isolated development. Load ONLY when the user has explicitly opted into worktree mode (UI WorktreeToggle ON, or the project's AGENTS.md mandates worktree workflow). Covers: worktree creation, branch naming, development workflow, invasive testing, merge/cleanup. Do NOT load by default — code edits, bug fixes, feature work, and file changes go directly in the workspace unless the user or project has opted in.",
+      "scope": 2,
+      "location": "C:\\Users\\Administrator\\.mavis\\.builtin-skills\\worktree-management\\SKILL.md",
+      "source_type": 1,
+      "source_kind": "builtin-global"
+    },
+    {
+      "name": "x-link-reader",
+      "description": "Read X/Twitter content from x.com or twitter.com URLs. Use when the user shares an X or Twitter link (tweet or profile) and asks about its content. Also use when webfetch fails on x.com with anti-bot errors. Bypasses X's anti-scraping via the FxTwitter API — no API key needed.",
+      "scope": 2,
+      "location": "C:\\Users\\Administrator\\.mavis\\.builtin-skills\\x-link-reader\\SKILL.md",
+      "source_type": 1,
+      "source_kind": "builtin-global"
+    }
+  ]
+}

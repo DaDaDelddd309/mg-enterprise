@@ -1,0 +1,8 @@
+{
+  "name": "httpx",
+  "version": "0.28.1",
+  "summary": "The next generation HTTP client.",
+  "home_page": null,
+  "license": "BSD-3-Clause",
+  "python_requires": ">=3.8"
+}

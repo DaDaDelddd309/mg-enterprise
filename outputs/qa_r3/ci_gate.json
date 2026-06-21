@@ -1,0 +1,104 @@
+{
+  "overall_pass": false,
+  "overall_score": 100,
+  "stages": [
+    {
+      "stage": "aegis",
+      "passed": true,
+      "score": 100,
+      "duration_ms": 0,
+      "details": {
+        "skipped": true
+      },
+      "findings": []
+    },
+    {
+      "stage": "cross",
+      "passed": true,
+      "score": 100,
+      "duration_ms": 0,
+      "details": {
+        "skipped": true
+      },
+      "findings": []
+    },
+    {
+      "stage": "tianji",
+      "passed": true,
+      "score": 100,
+      "duration_ms": 0,
+      "details": {
+        "skipped": true
+      },
+      "findings": []
+    },
+    {
+      "stage": "llm_review",
+      "passed": true,
+      "score": 100,
+      "duration_ms": 0,
+      "details": {
+        "skipped": true
+      },
+      "findings": []
+    },
+    {
+      "stage": "bandit",
+      "passed": true,
+      "score": 100,
+      "duration_ms": 0,
+      "details": {
+        "skipped": true
+      },
+      "findings": []
+    },
+    {
+      "stage": "trivy",
+      "passed": true,
+      "score": 100,
+      "duration_ms": 0,
+      "details": {
+        "skipped": true
+      },
+      "findings": []
+    },
+    {
+      "stage": "autofix",
+      "passed": true,
+      "score": 100,
+      "duration_ms": 0,
+      "details": {
+        "skipped": true
+      },
+      "findings": []
+    },
+    {
+      "stage": "cross_scan",
+      "passed": false,
+      "score": 0,
+      "duration_ms": 311,
+      "details": {
+        "files_scanned": 295,
+        "lines_scanned": 69873,
+        "red_findings": 342,
+        "blue_findings": 1364,
+        "duration_ms_scan": 310,
+        "red_architect.py": "bare except",
+        "red_autofix.py": "bare except"
+      },
+      "findings": []
+    },
+    {
+      "stage": "regression",
+      "passed": true,
+      "score": 100,
+      "duration_ms": 0,
+      "details": {
+        "skipped": true
+      },
+      "findings": []
+    }
+  ],
+  "total_duration_ms": 311,
+  "timestamp_ms": 1781892652297
+}

@@ -1,0 +1,43 @@
+﻿python.exe : [06/19/26 03:25:47] INFO     patch p0001 applied:                              
+所在位置 行:7 字符: 1
++ & $py tests\test_autofix.py 2>&1 | Out-File -Encoding utf8 D:\MG_MGX\ ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: ([06/19/26 03:25...               :String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+                             C:\Users\Administrator\.mavis\.opencode\tmp\tmpf6o
+                             thovs.py:4                                        
+                    INFO     patch 2 applied:                                  
+                             C:\Users\Administrator\.mavis\.opencode\tmp\tmpg5u
+                             odl4g.py:2                                        
+                    INFO     patch p0001 applied:                              
+                             C:\Users\Administrator\.mavis\.opencode\tmp\tmpe1p
+                             e4za8.py:2                                        
+============================================================
+自动修复测试 (W15)
+============================================================
+  [PASS] test_patch_to_dict
+  [PASS] test_patch_to_diff
+  [PASS] test_patch_pr_message
+  [PASS] test_patchset_stats (applied=1)
+  [PASS] test_patchset_auto_applyable (2 auto)
+  [PASS] test_generator_b110 (except pass)
+  [PASS] test_generator_b324 (md5->sha256)
+  [PASS] test_generator_b506 (yaml.safe_load)
+  [PASS] test_generator_b301 (pickle->json)
+  [PASS] test_generator_b105 (os.environ)
+  [PASS] test_generator_b105_no_os (auto import)
+  [PASS] test_generator_unknown (None)
+  [PASS] test_generator_no_file
+  [PASS] test_applier_success
+  [PASS] test_applier_mismatch
+  [PASS] test_applier_set_skips_review
+  [PASS] test_lgtm_approve
+  [PASS] test_lgtm_request_changes
+  [PASS] test_lgtm_many_high (3+ high)
+  [PASS] test_lgtm_comment (70 < 80)
+  [PASS] test_generate_patches_top (1 patch)
+  [PASS] test_autofix_with_apply (md5->sha256 applied)
+
+Total: 22/22 tests passed
+[OK] All Autofix tests passed

@@ -1,0 +1,64 @@
+{
+  "overall_score": 72,
+  "overall_pass": false,
+  "stages": [
+    {
+      "stage": "aegis",
+      "passed": true,
+      "score": 100,
+      "duration_ms": 100,
+      "details": {}
+    },
+    {
+      "stage": "cross",
+      "passed": false,
+      "score": 60,
+      "duration_ms": 100,
+      "details": {}
+    },
+    {
+      "stage": "tianji",
+      "passed": true,
+      "score": 100,
+      "duration_ms": 100,
+      "details": {}
+    },
+    {
+      "stage": "llm_review",
+      "passed": true,
+      "score": 100,
+      "duration_ms": 100,
+      "details": {}
+    },
+    {
+      "stage": "bandit",
+      "passed": false,
+      "score": 50,
+      "duration_ms": 100,
+      "details": {}
+    },
+    {
+      "stage": "trivy",
+      "passed": true,
+      "score": 100,
+      "duration_ms": 100,
+      "details": {}
+    },
+    {
+      "stage": "autofix",
+      "passed": true,
+      "score": 80,
+      "duration_ms": 100,
+      "details": {}
+    },
+    {
+      "stage": "regression",
+      "passed": true,
+      "score": 100,
+      "duration_ms": 100,
+      "details": {}
+    }
+  ],
+  "total_duration_ms": 800,
+  "timestamp_ms": 1781766305378
+}

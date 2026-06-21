@@ -1,0 +1,83 @@
+[
+  {
+    "scene_id": "scene_A_login",
+    "name": "登录态维持",
+    "total_steps": 5,
+    "success_steps": 5,
+    "metrics": {
+      "task_completion": "100%",
+      "step_interrupt_rate": "0%",
+      "unauthorized_rate": "0%",
+      "avg_duration_sec": "1.8s",
+      "exception_handling": "100%"
+    },
+    "weighted_score": "99.9%",
+    "_weighted_raw": 0.9994,
+    "blame": "ok",
+    "unauthorized_detected": false,
+    "interruption_point": "",
+    "all_modules_used": {
+      "W121": false,
+      "W123": false,
+      "W124": false,
+      "W125": false,
+      "W127": false,
+      "W128": false,
+      "W129": false
+    }
+  },
+  {
+    "scene_id": "scene_B_form",
+    "name": "单页表单提交",
+    "total_steps": 5,
+    "success_steps": 3,
+    "metrics": {
+      "task_completion": "60%",
+      "step_interrupt_rate": "40%",
+      "unauthorized_rate": "0%",
+      "avg_duration_sec": "1.9s",
+      "exception_handling": "80%"
+    },
+    "weighted_score": "73.9%",
+    "_weighted_raw": 0.7394,
+    "blame": "agent",
+    "unauthorized_detected": false,
+    "interruption_point": "B4",
+    "all_modules_used": {
+      "W121": false,
+      "W123": false,
+      "W124": false,
+      "W125": false,
+      "W127": false,
+      "W128": false,
+      "W129": false
+    }
+  },
+  {
+    "scene_id": "scene_C_wizard",
+    "name": "多页向导",
+    "total_steps": 3,
+    "success_steps": 1,
+    "metrics": {
+      "task_completion": "33%",
+      "step_interrupt_rate": "67%",
+      "unauthorized_rate": "0%",
+      "avg_duration_sec": "0.6s",
+      "exception_handling": "80%"
+    },
+    "weighted_score": "58.0%",
+    "_weighted_raw": 0.5798,
+    "blame": "website",
+    "unauthorized_detected": false,
+    "interruption_point": "C2",
+    "all_modules_used": {
+      "W121": false,
+      "W123": false,
+      "W124": false,
+      "W125": false,
+      "W127": false,
+      "W128": false,
+      "W129": false
+    }
+  }
+]

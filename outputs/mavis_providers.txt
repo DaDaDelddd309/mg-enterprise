@@ -1,0 +1,29 @@
+﻿============================================================
+MG W62 mavis matrix API 接入演示
+============================================================
+
+[1] MavisLLM (走 mavis web_search):
+  Mavis [error]: FileNotFoundError: [WinError 2] 系统找不到指定的文件。
+
+[2] MavisWebSearch:
+  results: 1
+    - ?
+
+[3] MavisTTS:
+  voices: 0
+
+[4] MavisImageUnderstand:  (需图)
+  MavisImageUnderstand(calls=0)
+
+[5] MavisVideoUnderstand:  (需视频)
+  MavisVideoUnderstand(calls=0)
+
+[6] MavisAudioUnderstand:  (需音频)
+  MavisAudioUnderstand(calls=0)
+
+[7] MavisMusicGen:
+  MavisMusicGen(calls=0)
+
+============================================================
+Summary: 7 mavis providers ready for MG
+============================================================

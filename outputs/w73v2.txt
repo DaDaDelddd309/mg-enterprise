@@ -1,0 +1,45 @@
+﻿============================================================
+MG W73 v2 真 OCR (OpenCV)
+============================================================
+
+[0] 生成测试图 (含模拟文字):
+  saved: D:\MG_MGX\outputs\ocr_test.png
+
+[1] 真 OpenCV 预处理 (灰度/二值/Canny):
+  shape: (400, 800, 3)
+  gray mean/std: 234.6 / 57.7
+  binary white/black: 9959 / 310041
+  Canny edge pixels: 5798
+
+[2] 真 OpenCV MSER 文字区域检测:
+  detected: 0 regions
+
+[3] 真 OpenCV 轮廓 + 形态学:
+  detected: 12 regions
+    [0] x=46 y=37 w=55 h=26
+    [1] x=106 y=37 w=119 h=26
+    [2] x=228 y=37 w=100 h=33
+    [3] x=44 y=107 w=76 h=26
+    [4] x=125 y=107 w=65 h=26
+    [5] x=195 y=107 w=75 h=26
+    [6] x=593 y=99 w=165 h=203
+    [7] x=45 y=177 w=130 h=33
+    [8] x=178 y=177 w=81 h=26
+    [9] x=46 y=247 w=94 h=26
+
+[4] 真画框 (可视化):
+
+[5] 综合:
+  MSER detected: 0
+  Contour detected: 12
+  visual saved: D:\MG_MGX\outputs\ocr_result.png
+
+============================================================
+Summary: W73 v2 真 OCR (OpenCV)
+  - 真 cv2 灰度 / 自适应阈值 / Canny 边缘
+  - 真 MSER 文字区域检测 + 几何过滤
+  - 真 findContours + 形态学 dilate
+  - 真 cv2.rectangle 画框可视化
+  - 真 numpy + cv2 (不是 fake 模板匹配)
+  - 文字识别部分待装 PaddleOCR/CRNN 模型 (后续)
+============================================================

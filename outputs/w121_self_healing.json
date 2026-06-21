@@ -1,0 +1,30 @@
+{
+  "pipeline": "login_flow",
+  "steps_log": [
+    [
+      "fill",
+      "#username",
+      "testuser"
+    ],
+    [
+      "fill",
+      "#password",
+      "secret123"
+    ],
+    [
+      "click",
+      "#submit-btn"
+    ],
+    [
+      "eval",
+      "document.querySelector('button[type=submit]')?.cli"
+    ]
+  ],
+  "summary": {
+    "total_steps": 3,
+    "passed": 3,
+    "deviated": 1,
+    "failed": 0
+  },
+  "key_insight": "CSS selector failed -> auto-switched to TEXT strategy -> succeeded"
+}

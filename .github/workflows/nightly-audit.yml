@@ -1,0 +1,59 @@
+# GitHub Actions workflow for nightly MG audit
+# File: .github/workflows/nightly-audit.yml
+
+name: MG Nightly Audit
+
+on:
+  schedule:
+    # 每天 UTC 19:00 (北京时间凌晨 3:00)
+    - cron: "0 19 * * *"
+  workflow_dispatch:
+
+jobs:
+  audit:
+    name: Nightly Full Audit
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: 'pip'
+
+      - name: Install deps
+        run: |
+          pip install --upgrade pip
+          pip install pytest httpx
+
+      - name: Run cron audit
+        env:
+          MG_SLACK_WEBHOOK_URL: ${{ secrets.MG_SLACK_WEBHOOK_URL }}
+          MG_DINGTALK_WEBHOOK_URL: ${{ secrets.MG_DINGTALK_WEBHOOK_URL }}
+        run: |
+          python scripts/cron_audit.py || echo "audit had warnings"
+
+      - name: Generate dashboard
+        run: python scripts/render_dashboard.py
+
+      - name: Upload snapshot
+        uses: actions/upload-artifact@v4
+        with:
+          name: nightly-audit-${{ github.run_number }}
+          path: |
+            outputs/qa_r3/history/
+            outputs/qa_r3/dashboard.html
+            outputs/qa_r3/ci_gate.json
+          retention-days: 90
+
+      - name: Commit trend
+        continue-on-error: true
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add outputs/qa_r3/history/trend.json
+          git diff --staged --quiet || git commit -m "ci: nightly audit trend ${{ github.run_number }}"
+          git push

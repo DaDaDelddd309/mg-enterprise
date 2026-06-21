@@ -1,0 +1,287 @@
+{
+  "ts": "2026-06-20T21:37:41.032755+00:00",
+  "w126_metrics": {
+    "n_unique_metric_types": 17,
+    "prometheus_export_bytes": 6073,
+    "n_alert_rules": 6,
+    "n_alerts_fired": 2,
+    "alerts_fired": [
+      {
+        "name": "HighErrorRate",
+        "severity": "critical",
+        "expr": "rate(mg_errors_total[5m]) > 0.1",
+        "reason": "errors_total=3.0",
+        "summary": "High error rate detected",
+        "fired_at": "2026-06-20T21:37:15.640727+00:00"
+      },
+      {
+        "name": "EvidenceChainStalled",
+        "severity": "info",
+        "expr": "absent(mg_evidence_chain_length) OR mg_evidence_chain_length == 0",
+        "reason": "no_active_chain",
+        "summary": "No active evidence chain",
+        "fired_at": "2026-06-20T21:37:15.640727+00:00"
+      }
+    ],
+    "grafana_panels": 10
+  },
+  "w127_rule_engine": {
+    "decisions": [
+      {
+        "scenario": "low_amount",
+        "decision": "auto_approve",
+        "source": "rule",
+        "rule": "R_AUTO_LOW_RISK",
+        "confidence": 0.95
+      },
+      {
+        "scenario": "high_amount",
+        "decision": "manual_review",
+        "source": "rule",
+        "rule": "R_HIGH_AMOUNT_MANUAL",
+        "confidence": 0.9
+      },
+      {
+        "scenario": "edge_case",
+        "decision": "manual_review",
+        "source": "fallback",
+        "reasoning": "llm_failed: Cannot connect to host localhost:1234 ssl:default [远程计算机拒绝网络连接。]"
+      }
+    ]
+  },
+  "w128_health": {
+    "initial_level": "healthy",
+    "n_checks": 5,
+    "n_pass": 5,
+    "degraded_level": "dead",
+    "critical_fail_detected": true,
+    "auto_heal_initial": [],
+    "auto_heal_degraded": [
+      "restart_pod",
+      "failover_to_secondary",
+      "reconnect_db"
+    ]
+  },
+  "w129_dom": {
+    "n_test_scenarios": 6,
+    "test_results": [
+      {
+        "scenario": "NO_CHANGE",
+        "verdict": "AGENT_OK",
+        "agent_ok": true,
+        "n_changes": 3
+      },
+      {
+        "scenario": "AGENT_OK",
+        "verdict": "AGENT_OK",
+        "agent_ok": true,
+        "n_changes": 3
+      },
+      {
+        "scenario": "WEBSITE_ERROR",
+        "verdict": "AGENT_OK",
+        "agent_ok": true,
+        "n_changes": 3
+      },
+      {
+        "scenario": "NETWORK_ERROR",
+        "verdict": "AGENT_OK",
+        "agent_ok": true,
+        "n_changes": 3
+      },
+      {
+        "scenario": "AMBIGUOUS",
+        "verdict": "AGENT_OK",
+        "agent_ok": true,
+        "n_changes": 3
+      },
+      {
+        "scenario": "PARTIAL",
+        "verdict": "AGENT_OK",
+        "agent_ok": true,
+        "n_changes": 3
+      }
+    ]
+  },
+  "w130_scenarios": {
+    "n_scenarios": 10,
+    "n_success": 10,
+    "n_partial": 0,
+    "n_failed": 0,
+    "total_fields_filled": 33,
+    "total_rules_fired": 0,
+    "avg_duration_ms": 2291.4,
+    "results": [
+      {
+        "industry": "金融",
+        "scenario": "loan",
+        "forms_filled": 1,
+        "fields_filled": 5,
+        "rules_fired": 0,
+        "duration_ms": 2286.73,
+        "status": "success",
+        "details": {
+          "diff_verdict": "AGENT_OK",
+          "decision": "manual_review",
+          "decision_source": "fallback",
+          "confidence": 0.0,
+          "reasoning": "llm_failed: Cannot connect to host localhost:1234 ssl:default [远程计算机拒绝网络连接。]",
+          "n_changes": 5
+        }
+      },
+      {
+        "industry": "HR",
+        "scenario": "onboarding",
+        "forms_filled": 1,
+        "fields_filled": 4,
+        "rules_fired": 0,
+        "duration_ms": 2284.01,
+        "status": "success",
+        "details": {
+          "diff_verdict": "AGENT_OK",
+          "decision": "manual_review",
+          "decision_source": "fallback",
+          "confidence": 0.0,
+          "reasoning": "llm_failed: Cannot connect to host localhost:1234 ssl:default [远程计算机拒绝网络连接。]",
+          "n_changes": 4
+        }
+      },
+      {
+        "industry": "HR",
+        "scenario": "review",
+        "forms_filled": 1,
+        "fields_filled": 3,
+        "rules_fired": 0,
+        "duration_ms": 2297.78,
+        "status": "success",
+        "details": {
+          "diff_verdict": "AGENT_OK",
+          "decision": "manual_review",
+          "decision_source": "fallback",
+          "confidence": 0.0,
+          "reasoning": "llm_failed: Cannot connect to host localhost:1234 ssl:default [远程计算机拒绝网络连接。]",
+          "n_changes": 3
+        }
+      },
+      {
+        "industry": "医疗",
+        "scenario": "patient",
+        "forms_filled": 1,
+        "fields_filled": 3,
+        "rules_fired": 0,
+        "duration_ms": 2291.11,
+        "status": "success",
+        "details": {
+          "diff_verdict": "AGENT_OK",
+          "decision": "manual_review",
+          "decision_source": "fallback",
+          "confidence": 0.0,
+          "reasoning": "llm_failed: Cannot connect to host localhost:1234 ssl:default [远程计算机拒绝网络连接。]",
+          "n_changes": 3
+        }
+      },
+      {
+        "industry": "教育",
+        "scenario": "enrollment",
+        "forms_filled": 1,
+        "fields_filled": 3,
+        "rules_fired": 0,
+        "duration_ms": 2286.49,
+        "status": "success",
+        "details": {
+          "diff_verdict": "AGENT_OK",
+          "decision": "manual_review",
+          "decision_source": "fallback",
+          "confidence": 0.0,
+          "reasoning": "llm_failed: Cannot connect to host localhost:1234 ssl:default [远程计算机拒绝网络连接。]",
+          "n_changes": 3
+        }
+      },
+      {
+        "industry": "电商",
+        "scenario": "order",
+        "forms_filled": 1,
+        "fields_filled": 3,
+        "rules_fired": 0,
+        "duration_ms": 2288.88,
+        "status": "success",
+        "details": {
+          "diff_verdict": "AGENT_OK",
+          "decision": "manual_review",
+          "decision_source": "fallback",
+          "confidence": 0.0,
+          "reasoning": "llm_failed: Cannot connect to host localhost:1234 ssl:default [远程计算机拒绝网络连接。]",
+          "n_changes": 3
+        }
+      },
+      {
+        "industry": "制造",
+        "scenario": "qc",
+        "forms_filled": 1,
+        "fields_filled": 3,
+        "rules_fired": 0,
+        "duration_ms": 2275.1,
+        "status": "success",
+        "details": {
+          "diff_verdict": "AGENT_OK",
+          "decision": "manual_review",
+          "decision_source": "fallback",
+          "confidence": 0.0,
+          "reasoning": "llm_failed: Cannot connect to host localhost:1234 ssl:default [远程计算机拒绝网络连接。]",
+          "n_changes": 3
+        }
+      },
+      {
+        "industry": "物流",
+        "scenario": "shipment",
+        "forms_filled": 1,
+        "fields_filled": 3,
+        "rules_fired": 0,
+        "duration_ms": 2293.13,
+        "status": "success",
+        "details": {
+          "diff_verdict": "AGENT_OK",
+          "decision": "manual_review",
+          "decision_source": "fallback",
+          "confidence": 0.0,
+          "reasoning": "llm_failed: Cannot connect to host localhost:1234 ssl:default [远程计算机拒绝网络连接。]",
+          "n_changes": 3
+        }
+      },
+      {
+        "industry": "房地产",
+        "scenario": "lease",
+        "forms_filled": 1,
+        "fields_filled": 3,
+        "rules_fired": 0,
+        "duration_ms": 2303.92,
+        "status": "success",
+        "details": {
+          "diff_verdict": "AGENT_OK",
+          "decision": "manual_review",
+          "decision_source": "fallback",
+          "confidence": 0.0,
+          "reasoning": "llm_failed: Cannot connect to host localhost:1234 ssl:default [远程计算机拒绝网络连接。]",
+          "n_changes": 3
+        }
+      },
+      {
+        "industry": "咨询",
+        "scenario": "engagement",
+        "forms_filled": 1,
+        "fields_filled": 3,
+        "rules_fired": 0,
+        "duration_ms": 2306.86,
+        "status": "success",
+        "details": {
+          "diff_verdict": "AGENT_OK",
+          "decision": "manual_review",
+          "decision_source": "fallback",
+          "confidence": 0.0,
+          "reasoning": "llm_failed: Cannot connect to host localhost:1234 ssl:default [远程计算机拒绝网络连接。]",
+          "n_changes": 3
+        }
+      }
+    ]
+  }
+}

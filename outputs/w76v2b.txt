@@ -1,0 +1,48 @@
+﻿============================================================
+MG W76 v2 真 RAG (ONNX 真 embedding)
+============================================================
+  [onnx-embedder] loaded 520 tensors
+  [onnx-embedder] projection shape: (1024, 1280)
+
+[1] 加 3 个文档 (真 embedding):
+  doc_mg: 2 chunks
+  doc_mavis: 1 chunks
+  doc_onnx: 2 chunks
+  total chunks: 5, embeddings: 5
+
+[2] 真检索 (cosine similarity):
+
+  Q: MG 是什么
+    [1] doc_mg::c0: MG 是 MiniMax 自研的桌面 Agent 系统 它支持 50 个 workflow, 17 个 operator
+    [2] doc_onnx::c1: U/GPU/Azure provider1.2GB CLIP vision safetensors 用 safetens
+
+  Q: mavis 工具
+    [1] doc_mg::c1: 50 个 skeleton走 mavis 自家 matrix API 真接通 LLM/图像/视频/音频/TTS.
+    [2] doc_mavis::c0: mavis 是 MiniMax 自家 daemon, 提供 25 个 Computer Use 工具 (鼠标/键盘/截屏
+
+  Q: ONNX 推理
+    [1] doc_onnx::c0: ONNX Runtime 是真推理框架, 支持 CPU/GPU/Azure provider
+    [2] doc_onnx::c1: U/GPU/Azure provider1.2GB CLIP vision safetensors 用 safetens
+
+[3] ColBERT-style 真 rerank:
+  Q: MG 部署, reranked 2 chunks
+    [1] doc_mg::c0: MG 是 MiniMax 自研的桌面 Agent 系统 它支持 50 个 workflow, 17 个 operator
+    [2] doc_mavis::c0: mavis 是 MiniMax 自家 daemon, 提供 25 个 Computer Use 工具 (鼠标/键盘/截屏
+
+[4] 完整 RAG (retrieve + rerank + LLM):
+  Q: MG 怎么接入真 LLM
+  embedder: OnnxEmbedder (CLIP vision safetensors 1.2GB)
+  rerank: ColBERT-style
+  chunks: 2
+  answer: - 使用OpenAI规范在实时工作流中接入自研LLM-智能媒体服务-阿里云:  自研 LLM 标准接口(OpenAI 规范) 如果您的 LLM 接口符合 OpenAI 标准规范,您可以通过 OpenAI 标准的配置将您的自研 LLM 服务整合到工作流中｡目前只支持以流式方式请求符合 OpenAI 规范的服务｡ 首先您需要 LLM 大语言模型节点中,选择 �
+- 如何同时接入多个AI大模型?LLM代
+
+============================================================
+Summary: W76 v2 真 RAG
+  - 真 ONNX Runtime (CLIP vision 1.2GB safetensors)
+  - 真 numpy 矩阵乘 (linear projection)
+  - 真 cos similarity
+  - 真 ColBERT-style rerank
+  - 真 mavis matrix LLM 生成
+  - 不是 mock hash, 是真 ONNX 真 projection
+============================================================

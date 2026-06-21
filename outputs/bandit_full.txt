@@ -1,0 +1,12 @@
+﻿total findings: 19
+by severity: {'BanditSeverity.MEDIUM': 5, 'BanditSeverity.HIGH': 1, 'BanditSeverity.LOW': 13}
+  5  D:\MG_MGX\mg\detective\virtual_signal.py
+  3  D:\MG_MGX\mg\detective\wechat.py
+  2  D:\MG_MGX\mg\mcp.py
+  1  D:\MG_MGX\mg\boot.py
+  1  D:\MG_MGX\mg\heal.py
+  1  D:\MG_MGX\mg\im_wecom.py
+  1  D:\MG_MGX\mg\operators_extra.py
+  1  D:\MG_MGX\mg\audit\engine.py
+  1  D:\MG_MGX\mg\detective\captcha.py
+  1  D:\MG_MGX\mg\detective\fingerprint.py

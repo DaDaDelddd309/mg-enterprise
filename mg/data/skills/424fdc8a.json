@@ -1,0 +1,18 @@
+{
+  "id": "424fdc8a",
+  "name": "test-py-a7895c8d",
+  "description": "test",
+  "skill_type": "python",
+  "triggers": [],
+  "enabled": true,
+  "source": "user",
+  "author": "user",
+  "version": "1.0.0",
+  "tags": [],
+  "created_at": "2026-06-19T00:01:23.036901",
+  "run_count": 1,
+  "last_run": "2026-06-19T00:01:23.038887",
+  "body": "output = input.get('x', 0) * 2",
+  "input_schema": {},
+  "output_schema": {}
+}

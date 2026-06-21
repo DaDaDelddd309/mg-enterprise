@@ -1,0 +1,9 @@
+﻿python.exe : Traceback (most recent call last):
+所在位置 行:6 字符: 1
++ & $py -c "from llama_cpp import Llama; print('llama-cpp-python ok')"  ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Traceback (most recent call last)::String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  File "<string>", line 1, in <module>
+ModuleNotFoundError: No module named 'llama_cpp'

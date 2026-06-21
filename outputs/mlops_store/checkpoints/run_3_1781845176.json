@@ -1,0 +1,17 @@
+{
+  "state": {
+    "weights": [
+      0.1,
+      0.2,
+      0.3
+    ]
+  },
+  "metrics": {
+    "final_loss": 0.05
+  },
+  "metadata": {
+    "epoch": 100
+  },
+  "run_id": "run_3",
+  "ts": 1781845176.7280524
+}

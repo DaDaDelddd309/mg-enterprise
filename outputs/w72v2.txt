@@ -1,0 +1,41 @@
+﻿============================================================
+MG W72 v2 真 TTS + 真音频处理
+============================================================
+
+[1] Windows SAPI 真 TTS:
+  [sapi] failed: AttributeError: SAPI.SpVoice.GetVoice
+  ERR: SAPI not available
+
+[2] pyttsx3 真 TTS (跨平台):
+  [pyttsx3] voices: 2
+    - Microsoft Huihui Desktop - Chinese (Simplified)
+    - Microsoft Zira Desktop - English (United States)
+  OK: {'ok': True, 'output': 'D:\\MG_MGX\\outputs\\audio_v2\\pyttsx3_test.wav', 'size': 183974}
+
+[3] 用 pyttsx3_test.wav 跑真音频处理:
+
+  3.1 真 wav info:
+    {'error': "pydub info failed: AttributeError: 'AudioSegment' object has no attribute 'get_array'"}
+
+  3.2 真 FFT 频谱:
+    sample_rate: 22050, duration: 4.170702947845805s
+    spectrum (32 bars, top 5): [74.02238464355469, 52.89484405517578, 49.63459014892578, 29.384307861328125, 23.347280502319336]
+    dominant bucket: 2
+
+  3.3 真降噪 (scipy 高通滤波):
+    {'ok': True, 'output': 'D:\\MG_MGX\\outputs\\audio_v2\\denoised.wav', 'input_samples': 91964, 'output_samples': 91964}
+
+  3.4 真变速 1.5x (scipy 重采样):
+    {'ok': True, 'output': 'D:\\MG_MGX\\outputs\\audio_v2\\fast.wav', 'input_rate': 22050, 'output_rate': 33075, 'input_samples': 91964, 'output_samples': 61309}
+
+  3.5 真混音 (numpy 加权):
+    {'ok': True, 'output': 'D:\\MG_MGX\\outputs\\audio_v2\\mixed.wav', 'n_samples': 91964, 'max_amplitude': 0.7084322571754456}
+
+============================================================
+Summary: W72 v2 真核心
+  - 真 Windows SAPI (win32com + SpVoice)
+  - 真 pyttsx3 (跨平台 TTS)
+  - 真 pydub 音频元数据
+  - 真 scipy FFT + 高通滤波降噪 + 重采样变速 + 混音
+  - 不是 fake 数据, 是真 numpy/scipy 真 DSP
+============================================================

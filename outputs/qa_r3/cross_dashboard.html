@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<title>MG 跨项目 CI Dashboard</title>
+<style>
+* { box-sizing: border-box; }
+body { font-family: -apple-system, "Segoe UI", "PingFang SC", sans-serif;
+       margin: 0; background: #f8fafc; color: #0f172a; }
+header { background: linear-gradient(135deg, #1e293b, #0f172a); color: white;
+          padding: 20px 32px; }
+header h1 { margin: 0 0 4px 0; font-size: 20px; }
+header .meta { font-size: 12px; color: #94a3b8; }
+.summary { display: grid; grid-template-columns: repeat(5, 1fr); gap: 12px;
+           padding: 16px 32px; background: white; border-bottom: 1px solid #e2e8f0; }
+.card { padding: 12px 16px; border-radius: 8px; background: #f1f5f9; }
+.card .label { font-size: 11px; color: #64748b; text-transform: uppercase; letter-spacing: 0.05em; }
+.card .value { font-size: 24px; font-weight: 600; margin-top: 4px; }
+.card.green .value { color: #10b981; }
+.card.yellow .value { color: #f59e0b; }
+.card.red .value { color: #ef4444; }
+.charts { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; padding: 16px 32px; }
+.panel { background: white; border-radius: 8px; padding: 16px;
+          box-shadow: 0 1px 3px rgba(0,0,0,0.05); }
+.panel h2 { margin: 0 0 12px 0; font-size: 14px; color: #475569; }
+table { width: 100%; border-collapse: collapse; }
+th, td { padding: 8px 10px; text-align: left; border-bottom: 1px solid #e2e8f0; font-size: 13px; }
+th { background: #f1f5f9; font-weight: 600; color: #475569; font-size: 11px;
+      text-transform: uppercase; }
+.dot { display: inline-block; width: 10px; height: 10px; border-radius: 50%;
+        margin-right: 6px; vertical-align: middle; }
+.num { font-variant-numeric: tabular-nums; font-weight: 600; }
+.stages { display: flex; flex-wrap: wrap; gap: 4px; }
+.stage { display: inline-block; padding: 2px 6px; border: 1px solid;
+          border-radius: 4px; font-size: 10px; font-weight: 500; }
+.err { color: #ef4444; font-size: 11px; }
+</style>
+</head>
+<body>
+<header>
+  <h1>MG 跨项目 CI Dashboard</h1>
+  <div class="meta">Generated: 2026-06-18 15:05:09 UTC+8</div>
+</header>
+<div class="summary">
+  <div class="card"><div class="label">Total Projects</div><div class="value">4</div></div>
+  <div class="card green"><div class="label">Green</div><div class="value">2</div></div>
+  <div class="card yellow"><div class="label">Yellow</div><div class="value">1</div></div>
+  <div class="card red"><div class="label">Red</div><div class="value">1</div></div>
+  <div class="card"><div class="label">Avg Score</div><div class="value">86.8</div></div>
+</div>
+<div class="charts">
+  <div class="panel">
+    <h2>Score Distribution</h2>
+    <svg viewBox="0 0 600 200" width="100%" height="200">
+      <line x1="40" y1="20" x2="40" y2="180" stroke="#cbd5e1"/><text x="34" y="24" text-anchor="end" font-size="10" fill="#94a3b8">100</text><text x="34" y="94.0" text-anchor="end" font-size="10" fill="#94a3b8">50</text><text x="34" y="184" text-anchor="end" font-size="10" fill="#94a3b8">0</text>
+      <rect x="40" y="28.0" width="40" height="152.0" fill="#10b981" rx="3"/><text x="60.0" y="24.0" text-anchor="middle" font-size="11" fill="#0f172a">95</text><text x="60.0" y="196" text-anchor="middle" font-size="10" fill="#475569">alpha</text>
+<rect x="100" y="39.19999999999999" width="40" height="140.8" fill="#f59e0b" rx="3"/><text x="120.0" y="35.19999999999999" text-anchor="middle" font-size="11" fill="#0f172a">88</text><text x="120.0" y="196" text-anchor="middle" font-size="10" fill="#475569">beta</text>
+<rect x="160" y="32.79999999999998" width="40" height="147.20000000000002" fill="#10b981" rx="3"/><text x="180.0" y="28.799999999999983" text-anchor="middle" font-size="11" fill="#0f172a">92</text><text x="180.0" y="196" text-anchor="middle" font-size="10" fill="#475569">delta</text>
+<rect x="220" y="64.80000000000001" width="40" height="115.19999999999999" fill="#ef4444" rx="3"/><text x="240.0" y="60.80000000000001" text-anchor="middle" font-size="11" fill="#0f172a">72</text><text x="240.0" y="196" text-anchor="middle" font-size="10" fill="#475569">gamma</text>
+      <line x1="40" y1="52.0" x2="580" y2="52.0" stroke="#ef4444" stroke-dasharray="4,4" opacity="0.5"/><text x="576" y="50.0" text-anchor="end" font-size="9" fill="#ef4444">80 threshold</text>
+    </svg>
+  </div>
+  <div class="panel">
+    <h2>Project Status</h2>
+    <table>
+      <thead><tr>
+        <th>Project</th><th>Score</th><th>Pass</th><th>Stages</th>
+        <th>Stage Details</th><th>Error</th>
+      </tr></thead>
+      <tbody>
+        <tr><td><span class="dot" style="background:#10b981"></span>alpha</td><td class="num">95</td><td>PASS</td><td>8</td><td class="stages"><span class="stage" style="background:#10b98120;border-color:#10b981;color:#10b981" title="aegis">aegis 100</span><span class="stage" style="background:#10b98120;border-color:#10b981;color:#10b981" title="cross">cross 92</span><span class="stage" style="background:#10b98120;border-color:#10b981;color:#10b981" title="tianji">tianji 100</span><span class="stage" style="background:#10b98120;border-color:#10b981;color:#10b981" title="llm_review">llm_re 100</span><span class="stage" style="background:#10b98120;border-color:#10b981;color:#10b981" title="bandit">bandit 85</span><span class="stage" style="background:#10b98120;border-color:#10b981;color:#10b981" title="trivy">trivy 100</span><span class="stage" style="background:#10b98120;border-color:#10b981;color:#10b981" title="autofix">autofi 100</span><span class="stage" style="background:#10b98120;border-color:#10b981;color:#10b981" title="regression">regres 100</span></td><td></td></tr>
+<tr><td><span class="dot" style="background:#f59e0b"></span>beta</td><td class="num">88</td><td>PASS</td><td>8</td><td class="stages"><span class="stage" style="background:#10b98120;border-color:#10b981;color:#10b981" title="aegis">aegis 95</span><span class="stage" style="background:#10b98120;border-color:#10b981;color:#10b981" title="cross">cross 78</span><span class="stage" style="background:#10b98120;border-color:#10b981;color:#10b981" title="tianji">tianji 100</span><span class="stage" style="background:#10b98120;border-color:#10b981;color:#10b981" title="llm_review">llm_re 90</span><span class="stage" style="background:#10b98120;border-color:#10b981;color:#10b981" title="bandit">bandit 79</span><span class="stage" style="background:#10b98120;border-color:#10b981;color:#10b981" title="trivy">trivy 100</span><span class="stage" style="background:#10b98120;border-color:#10b981;color:#10b981" title="autofix">autofi 100</span><span class="stage" style="background:#10b98120;border-color:#10b981;color:#10b981" title="regression">regres 100</span></td><td></td></tr>
+<tr><td><span class="dot" style="background:#10b981"></span>delta</td><td class="num">92</td><td>PASS</td><td>8</td><td class="stages"><span class="stage" style="background:#10b98120;border-color:#10b981;color:#10b981" title="aegis">aegis 100</span><span class="stage" style="background:#10b98120;border-color:#10b981;color:#10b981" title="cross">cross 88</span><span class="stage" style="background:#10b98120;border-color:#10b981;color:#10b981" title="tianji">tianji 100</span><span class="stage" style="background:#10b98120;border-color:#10b981;color:#10b981" title="llm_review">llm_re 95</span><span class="stage" style="background:#10b98120;border-color:#10b981;color:#10b981" title="bandit">bandit 89</span><span class="stage" style="background:#10b98120;border-color:#10b981;color:#10b981" title="trivy">trivy 100</span><span class="stage" style="background:#10b98120;border-color:#10b981;color:#10b981" title="autofix">autofi 100</span><span class="stage" style="background:#10b98120;border-color:#10b981;color:#10b981" title="regression">regres 100</span></td><td></td></tr>
+<tr><td><span class="dot" style="background:#ef4444"></span>gamma</td><td class="num">72</td><td>FAIL</td><td>8</td><td class="stages"><span class="stage" style="background:#10b98120;border-color:#10b981;color:#10b981" title="aegis">aegis 100</span><span class="stage" style="background:#ef444420;border-color:#ef4444;color:#ef4444" title="cross">cross 60</span><span class="stage" style="background:#10b98120;border-color:#10b981;color:#10b981" title="tianji">tianji 100</span><span class="stage" style="background:#10b98120;border-color:#10b981;color:#10b981" title="llm_review">llm_re 100</span><span class="stage" style="background:#ef444420;border-color:#ef4444;color:#ef4444" title="bandit">bandit 50</span><span class="stage" style="background:#10b98120;border-color:#10b981;color:#10b981" title="trivy">trivy 100</span><span class="stage" style="background:#10b98120;border-color:#10b981;color:#10b981" title="autofix">autofi 80</span><span class="stage" style="background:#10b98120;border-color:#10b981;color:#10b981" title="regression">regres 100</span></td><td></td></tr>
+      </tbody>
+    </table>
+  </div>
+</div>
+</body>
+</html>

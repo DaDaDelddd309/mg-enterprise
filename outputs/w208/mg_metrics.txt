@@ -1,0 +1,309 @@
+# HELP mg_http_requests_total Total HTTP requests
+# TYPE mg_http_requests_total counter
+mg_http_requests_total{endpoint="/api/v1/forms/fill",method="GET",service="mg-api",status="200"} 1380.0
+mg_http_requests_total{endpoint="/api/v1/forms/fill",method="GET",service="mg-api",status="401"} 45.0
+mg_http_requests_total{endpoint="/api/v1/forms/fill",method="GET",service="mg-api",status="403"} 45.0
+mg_http_requests_total{endpoint="/api/v1/forms/fill",method="GET",service="mg-api",status="500"} 30.0
+mg_http_requests_total{endpoint="/api/v1/rules/evaluate",method="GET",service="mg-api",status="200"} 184.0
+mg_http_requests_total{endpoint="/api/v1/rules/evaluate",method="GET",service="mg-api",status="401"} 6.0
+mg_http_requests_total{endpoint="/api/v1/rules/evaluate",method="GET",service="mg-api",status="403"} 6.0
+mg_http_requests_total{endpoint="/api/v1/rules/evaluate",method="GET",service="mg-api",status="500"} 4.0
+mg_http_requests_total{endpoint="/api/v1/evidence/verify",method="GET",service="mg-api",status="200"} 73.0
+mg_http_requests_total{endpoint="/api/v1/evidence/verify",method="GET",service="mg-api",status="401"} 2.0
+mg_http_requests_total{endpoint="/api/v1/evidence/verify",method="GET",service="mg-api",status="403"} 2.0
+mg_http_requests_total{endpoint="/api/v1/evidence/verify",method="GET",service="mg-api",status="500"} 1.0
+mg_http_requests_total{endpoint="/api/v1/business/flows/start",method="GET",service="mg-api",status="200"} 46.0
+mg_http_requests_total{endpoint="/api/v1/business/flows/start",method="GET",service="mg-api",status="401"} 1.0
+mg_http_requests_total{endpoint="/api/v1/business/flows/start",method="GET",service="mg-api",status="403"} 1.0
+mg_http_requests_total{endpoint="/api/v1/business/flows/start",method="GET",service="mg-api",status="500"} 1.0
+mg_http_requests_total{endpoint="/api/v1/business/invoices/generate",method="GET",service="mg-api",status="200"} 27.0
+mg_http_requests_total{endpoint="/api/v1/business/invoices/generate",method="GET",service="mg-api",status="401"} 0.0
+mg_http_requests_total{endpoint="/api/v1/business/invoices/generate",method="GET",service="mg-api",status="403"} 0.0
+mg_http_requests_total{endpoint="/api/v1/business/invoices/generate",method="GET",service="mg-api",status="500"} 0.0
+mg_http_requests_total{endpoint="/api/v1/admin/users",method="GET",service="mg-api",status="200"} 92.0
+mg_http_requests_total{endpoint="/api/v1/admin/users",method="GET",service="mg-api",status="401"} 3.0
+mg_http_requests_total{endpoint="/api/v1/admin/users",method="GET",service="mg-api",status="403"} 3.0
+mg_http_requests_total{endpoint="/api/v1/admin/users",method="GET",service="mg-api",status="500"} 2.0
+mg_http_requests_total{endpoint="/health",method="GET",service="mg-api",status="200"} 4600.0
+mg_http_requests_total{endpoint="/health",method="GET",service="mg-api",status="401"} 150.0
+mg_http_requests_total{endpoint="/health",method="GET",service="mg-api",status="403"} 150.0
+mg_http_requests_total{endpoint="/health",method="GET",service="mg-api",status="500"} 100.0
+# HELP mg_http_requests_created Total HTTP requests
+# TYPE mg_http_requests_created gauge
+mg_http_requests_created{endpoint="/api/v1/forms/fill",method="GET",service="mg-api",status="200"} 1.7820483647297509e+09
+mg_http_requests_created{endpoint="/api/v1/forms/fill",method="GET",service="mg-api",status="401"} 1.7820483647297509e+09
+mg_http_requests_created{endpoint="/api/v1/forms/fill",method="GET",service="mg-api",status="403"} 1.7820483647297509e+09
+mg_http_requests_created{endpoint="/api/v1/forms/fill",method="GET",service="mg-api",status="500"} 1.7820483647297509e+09
+mg_http_requests_created{endpoint="/api/v1/rules/evaluate",method="GET",service="mg-api",status="200"} 1.7820483647297509e+09
+mg_http_requests_created{endpoint="/api/v1/rules/evaluate",method="GET",service="mg-api",status="401"} 1.7820483647297509e+09
+mg_http_requests_created{endpoint="/api/v1/rules/evaluate",method="GET",service="mg-api",status="403"} 1.7820483647297509e+09
+mg_http_requests_created{endpoint="/api/v1/rules/evaluate",method="GET",service="mg-api",status="500"} 1.7820483647297509e+09
+mg_http_requests_created{endpoint="/api/v1/evidence/verify",method="GET",service="mg-api",status="200"} 1.7820483647297509e+09
+mg_http_requests_created{endpoint="/api/v1/evidence/verify",method="GET",service="mg-api",status="401"} 1.7820483647297509e+09
+mg_http_requests_created{endpoint="/api/v1/evidence/verify",method="GET",service="mg-api",status="403"} 1.7820483647297509e+09
+mg_http_requests_created{endpoint="/api/v1/evidence/verify",method="GET",service="mg-api",status="500"} 1.7820483647297509e+09
+mg_http_requests_created{endpoint="/api/v1/business/flows/start",method="GET",service="mg-api",status="200"} 1.7820483647297509e+09
+mg_http_requests_created{endpoint="/api/v1/business/flows/start",method="GET",service="mg-api",status="401"} 1.7820483647297509e+09
+mg_http_requests_created{endpoint="/api/v1/business/flows/start",method="GET",service="mg-api",status="403"} 1.7820483647297509e+09
+mg_http_requests_created{endpoint="/api/v1/business/flows/start",method="GET",service="mg-api",status="500"} 1.7820483647297509e+09
+mg_http_requests_created{endpoint="/api/v1/business/invoices/generate",method="GET",service="mg-api",status="200"} 1.7820483647297509e+09
+mg_http_requests_created{endpoint="/api/v1/business/invoices/generate",method="GET",service="mg-api",status="401"} 1.7820483647297509e+09
+mg_http_requests_created{endpoint="/api/v1/business/invoices/generate",method="GET",service="mg-api",status="403"} 1.7820483647297509e+09
+mg_http_requests_created{endpoint="/api/v1/business/invoices/generate",method="GET",service="mg-api",status="500"} 1.7820483647297509e+09
+mg_http_requests_created{endpoint="/api/v1/admin/users",method="GET",service="mg-api",status="200"} 1.7820483647297509e+09
+mg_http_requests_created{endpoint="/api/v1/admin/users",method="GET",service="mg-api",status="401"} 1.7820483647297509e+09
+mg_http_requests_created{endpoint="/api/v1/admin/users",method="GET",service="mg-api",status="403"} 1.7820483647297509e+09
+mg_http_requests_created{endpoint="/api/v1/admin/users",method="GET",service="mg-api",status="500"} 1.7820483647297509e+09
+mg_http_requests_created{endpoint="/health",method="GET",service="mg-api",status="200"} 1.7820483647297509e+09
+mg_http_requests_created{endpoint="/health",method="GET",service="mg-api",status="401"} 1.7820483647297509e+09
+mg_http_requests_created{endpoint="/health",method="GET",service="mg-api",status="403"} 1.7820483647297509e+09
+mg_http_requests_created{endpoint="/health",method="GET",service="mg-api",status="500"} 1.7820483647297509e+09
+# HELP mg_http_request_duration_seconds HTTP request duration
+# TYPE mg_http_request_duration_seconds histogram
+mg_http_request_duration_seconds_bucket{endpoint="/api/v1/forms/fill",le="0.005",service="mg-api"} 0.0
+mg_http_request_duration_seconds_bucket{endpoint="/api/v1/forms/fill",le="0.01",service="mg-api"} 100.0
+mg_http_request_duration_seconds_bucket{endpoint="/api/v1/forms/fill",le="0.025",service="mg-api"} 100.0
+mg_http_request_duration_seconds_bucket{endpoint="/api/v1/forms/fill",le="0.05",service="mg-api"} 100.0
+mg_http_request_duration_seconds_bucket{endpoint="/api/v1/forms/fill",le="0.1",service="mg-api"} 100.0
+mg_http_request_duration_seconds_bucket{endpoint="/api/v1/forms/fill",le="0.25",service="mg-api"} 100.0
+mg_http_request_duration_seconds_bucket{endpoint="/api/v1/forms/fill",le="0.5",service="mg-api"} 100.0
+mg_http_request_duration_seconds_bucket{endpoint="/api/v1/forms/fill",le="1.0",service="mg-api"} 100.0
+mg_http_request_duration_seconds_bucket{endpoint="/api/v1/forms/fill",le="2.5",service="mg-api"} 100.0
+mg_http_request_duration_seconds_bucket{endpoint="/api/v1/forms/fill",le="5.0",service="mg-api"} 100.0
+mg_http_request_duration_seconds_bucket{endpoint="/api/v1/forms/fill",le="10.0",service="mg-api"} 100.0
+mg_http_request_duration_seconds_bucket{endpoint="/api/v1/forms/fill",le="+Inf",service="mg-api"} 100.0
+mg_http_request_duration_seconds_count{endpoint="/api/v1/forms/fill",service="mg-api"} 100.0
+mg_http_request_duration_seconds_sum{endpoint="/api/v1/forms/fill",service="mg-api"} 1.0000000000000007
+mg_http_request_duration_seconds_bucket{endpoint="/api/v1/rules/evaluate",le="0.005",service="mg-api"} 0.0
+mg_http_request_duration_seconds_bucket{endpoint="/api/v1/rules/evaluate",le="0.01",service="mg-api"} 0.0
+mg_http_request_duration_seconds_bucket{endpoint="/api/v1/rules/evaluate",le="0.025",service="mg-api"} 0.0
+mg_http_request_duration_seconds_bucket{endpoint="/api/v1/rules/evaluate",le="0.05",service="mg-api"} 0.0
+mg_http_request_duration_seconds_bucket{endpoint="/api/v1/rules/evaluate",le="0.1",service="mg-api"} 100.0
+mg_http_request_duration_seconds_bucket{endpoint="/api/v1/rules/evaluate",le="0.25",service="mg-api"} 100.0
+mg_http_request_duration_seconds_bucket{endpoint="/api/v1/rules/evaluate",le="0.5",service="mg-api"} 100.0
+mg_http_request_duration_seconds_bucket{endpoint="/api/v1/rules/evaluate",le="1.0",service="mg-api"} 100.0
+mg_http_request_duration_seconds_bucket{endpoint="/api/v1/rules/evaluate",le="2.5",service="mg-api"} 100.0
+mg_http_request_duration_seconds_bucket{endpoint="/api/v1/rules/evaluate",le="5.0",service="mg-api"} 100.0
+mg_http_request_duration_seconds_bucket{endpoint="/api/v1/rules/evaluate",le="10.0",service="mg-api"} 100.0
+mg_http_request_duration_seconds_bucket{endpoint="/api/v1/rules/evaluate",le="+Inf",service="mg-api"} 100.0
+mg_http_request_duration_seconds_count{endpoint="/api/v1/rules/evaluate",service="mg-api"} 100.0
+mg_http_request_duration_seconds_sum{endpoint="/api/v1/rules/evaluate",service="mg-api"} 7.8000000000000105
+mg_http_request_duration_seconds_bucket{endpoint="/health",le="0.005",service="mg-api"} 0.0
+mg_http_request_duration_seconds_bucket{endpoint="/health",le="0.01",service="mg-api"} 0.0
+mg_http_request_duration_seconds_bucket{endpoint="/health",le="0.025",service="mg-api"} 0.0
+mg_http_request_duration_seconds_bucket{endpoint="/health",le="0.05",service="mg-api"} 0.0
+mg_http_request_duration_seconds_bucket{endpoint="/health",le="0.1",service="mg-api"} 100.0
+mg_http_request_duration_seconds_bucket{endpoint="/health",le="0.25",service="mg-api"} 100.0
+mg_http_request_duration_seconds_bucket{endpoint="/health",le="0.5",service="mg-api"} 100.0
+mg_http_request_duration_seconds_bucket{endpoint="/health",le="1.0",service="mg-api"} 100.0
+mg_http_request_duration_seconds_bucket{endpoint="/health",le="2.5",service="mg-api"} 100.0
+mg_http_request_duration_seconds_bucket{endpoint="/health",le="5.0",service="mg-api"} 100.0
+mg_http_request_duration_seconds_bucket{endpoint="/health",le="10.0",service="mg-api"} 100.0
+mg_http_request_duration_seconds_bucket{endpoint="/health",le="+Inf",service="mg-api"} 100.0
+mg_http_request_duration_seconds_count{endpoint="/health",service="mg-api"} 100.0
+mg_http_request_duration_seconds_sum{endpoint="/health",service="mg-api"} 9.400000000000002
+# HELP mg_http_request_duration_seconds_created HTTP request duration
+# TYPE mg_http_request_duration_seconds_created gauge
+mg_http_request_duration_seconds_created{endpoint="/api/v1/forms/fill",service="mg-api"} 1.7820483647297509e+09
+mg_http_request_duration_seconds_created{endpoint="/api/v1/rules/evaluate",service="mg-api"} 1.7820483647297509e+09
+mg_http_request_duration_seconds_created{endpoint="/health",service="mg-api"} 1.7820483647297509e+09
+# HELP mg_forms_filled_total Total forms filled
+# TYPE mg_forms_filled_total counter
+mg_forms_filled_total{scenario="loan",status="success"} 4.0
+mg_forms_filled_total{scenario="loan",status="failed"} 1.0
+mg_forms_filled_total{scenario="onboarding",status="success"} 4.0
+mg_forms_filled_total{scenario="onboarding",status="failed"} 1.0
+mg_forms_filled_total{scenario="review",status="success"} 4.0
+mg_forms_filled_total{scenario="review",status="failed"} 1.0
+mg_forms_filled_total{scenario="patient",status="success"} 4.0
+mg_forms_filled_total{scenario="patient",status="failed"} 1.0
+mg_forms_filled_total{scenario="enrollment",status="success"} 4.0
+mg_forms_filled_total{scenario="enrollment",status="failed"} 1.0
+mg_forms_filled_total{scenario="order",status="success"} 4.0
+mg_forms_filled_total{scenario="order",status="failed"} 1.0
+mg_forms_filled_total{scenario="qc",status="success"} 4.0
+mg_forms_filled_total{scenario="qc",status="failed"} 1.0
+mg_forms_filled_total{scenario="shipment",status="success"} 4.0
+mg_forms_filled_total{scenario="shipment",status="failed"} 1.0
+mg_forms_filled_total{scenario="lease",status="success"} 4.0
+mg_forms_filled_total{scenario="lease",status="failed"} 1.0
+mg_forms_filled_total{scenario="engagement",status="success"} 4.0
+mg_forms_filled_total{scenario="engagement",status="failed"} 1.0
+# HELP mg_forms_filled_created Total forms filled
+# TYPE mg_forms_filled_created gauge
+mg_forms_filled_created{scenario="loan",status="success"} 1.7820483647297509e+09
+mg_forms_filled_created{scenario="loan",status="failed"} 1.7820483647297509e+09
+mg_forms_filled_created{scenario="onboarding",status="success"} 1.7820483647297509e+09
+mg_forms_filled_created{scenario="onboarding",status="failed"} 1.7820483647297509e+09
+mg_forms_filled_created{scenario="review",status="success"} 1.7820483647297509e+09
+mg_forms_filled_created{scenario="review",status="failed"} 1.7820483647297509e+09
+mg_forms_filled_created{scenario="patient",status="success"} 1.7820483647297509e+09
+mg_forms_filled_created{scenario="patient",status="failed"} 1.7820483647297509e+09
+mg_forms_filled_created{scenario="enrollment",status="success"} 1.7820483647297509e+09
+mg_forms_filled_created{scenario="enrollment",status="failed"} 1.7820483647297509e+09
+mg_forms_filled_created{scenario="order",status="success"} 1.7820483647297509e+09
+mg_forms_filled_created{scenario="order",status="failed"} 1.7820483647297509e+09
+mg_forms_filled_created{scenario="qc",status="success"} 1.7820483647297509e+09
+mg_forms_filled_created{scenario="qc",status="failed"} 1.7820483647297509e+09
+mg_forms_filled_created{scenario="shipment",status="success"} 1.7820483647297509e+09
+mg_forms_filled_created{scenario="shipment",status="failed"} 1.7820483647297509e+09
+mg_forms_filled_created{scenario="lease",status="success"} 1.7820483647297509e+09
+mg_forms_filled_created{scenario="lease",status="failed"} 1.7820483647297509e+09
+mg_forms_filled_created{scenario="engagement",status="success"} 1.7820483647297509e+09
+mg_forms_filled_created{scenario="engagement",status="failed"} 1.7820483647297509e+09
+# HELP mg_workflow_executions_total Total workflow executions
+# TYPE mg_workflow_executions_total counter
+mg_workflow_executions_total{status="success",workflow="wf_onboard"} 2.0
+mg_workflow_executions_total{status="failed",workflow="wf_onboard"} 1.0
+mg_workflow_executions_total{status="success",workflow="wf_loan"} 2.0
+mg_workflow_executions_total{status="failed",workflow="wf_loan"} 1.0
+mg_workflow_executions_total{status="success",workflow="wf_review"} 2.0
+mg_workflow_executions_total{status="failed",workflow="wf_review"} 1.0
+mg_workflow_executions_total{status="success",workflow="wf_drift"} 2.0
+mg_workflow_executions_total{status="failed",workflow="wf_drift"} 1.0
+# HELP mg_workflow_executions_created Total workflow executions
+# TYPE mg_workflow_executions_created gauge
+mg_workflow_executions_created{status="success",workflow="wf_onboard"} 1.7820483647297509e+09
+mg_workflow_executions_created{status="failed",workflow="wf_onboard"} 1.7820483647297509e+09
+mg_workflow_executions_created{status="success",workflow="wf_loan"} 1.7820483647297509e+09
+mg_workflow_executions_created{status="failed",workflow="wf_loan"} 1.7820483647297509e+09
+mg_workflow_executions_created{status="success",workflow="wf_review"} 1.7820483647297509e+09
+mg_workflow_executions_created{status="failed",workflow="wf_review"} 1.7820483647297509e+09
+mg_workflow_executions_created{status="success",workflow="wf_drift"} 1.7820483647297509e+09
+mg_workflow_executions_created{status="failed",workflow="wf_drift"} 1.7820483647297509e+09
+# HELP mg_business_rules_fired_total Total business rules fired
+# TYPE mg_business_rules_fired_total counter
+mg_business_rules_fired_total{decision="auto_approve",rule_id="R1"} 1.0
+mg_business_rules_fired_total{decision="manual_review",rule_id="R1"} 1.0
+mg_business_rules_fired_total{decision="auto_reject",rule_id="R1"} 1.0
+mg_business_rules_fired_total{decision="auto_approve",rule_id="R2"} 1.0
+mg_business_rules_fired_total{decision="manual_review",rule_id="R2"} 1.0
+mg_business_rules_fired_total{decision="auto_reject",rule_id="R2"} 1.0
+mg_business_rules_fired_total{decision="auto_approve",rule_id="R3"} 1.0
+mg_business_rules_fired_total{decision="manual_review",rule_id="R3"} 1.0
+mg_business_rules_fired_total{decision="auto_reject",rule_id="R3"} 1.0
+mg_business_rules_fired_total{decision="auto_approve",rule_id="R4"} 1.0
+mg_business_rules_fired_total{decision="manual_review",rule_id="R4"} 1.0
+mg_business_rules_fired_total{decision="auto_reject",rule_id="R4"} 1.0
+mg_business_rules_fired_total{decision="auto_approve",rule_id="R5"} 1.0
+mg_business_rules_fired_total{decision="manual_review",rule_id="R5"} 1.0
+mg_business_rules_fired_total{decision="auto_reject",rule_id="R5"} 1.0
+# HELP mg_business_rules_fired_created Total business rules fired
+# TYPE mg_business_rules_fired_created gauge
+mg_business_rules_fired_created{decision="auto_approve",rule_id="R1"} 1.7820483647297509e+09
+mg_business_rules_fired_created{decision="manual_review",rule_id="R1"} 1.7820483647297509e+09
+mg_business_rules_fired_created{decision="auto_reject",rule_id="R1"} 1.7820483647297509e+09
+mg_business_rules_fired_created{decision="auto_approve",rule_id="R2"} 1.7820483647307534e+09
+mg_business_rules_fired_created{decision="manual_review",rule_id="R2"} 1.7820483647307534e+09
+mg_business_rules_fired_created{decision="auto_reject",rule_id="R2"} 1.7820483647307534e+09
+mg_business_rules_fired_created{decision="auto_approve",rule_id="R3"} 1.7820483647307534e+09
+mg_business_rules_fired_created{decision="manual_review",rule_id="R3"} 1.7820483647307534e+09
+mg_business_rules_fired_created{decision="auto_reject",rule_id="R3"} 1.7820483647307534e+09
+mg_business_rules_fired_created{decision="auto_approve",rule_id="R4"} 1.7820483647307534e+09
+mg_business_rules_fired_created{decision="manual_review",rule_id="R4"} 1.7820483647307534e+09
+mg_business_rules_fired_created{decision="auto_reject",rule_id="R4"} 1.7820483647307534e+09
+mg_business_rules_fired_created{decision="auto_approve",rule_id="R5"} 1.7820483647307534e+09
+mg_business_rules_fired_created{decision="manual_review",rule_id="R5"} 1.7820483647307534e+09
+mg_business_rules_fired_created{decision="auto_reject",rule_id="R5"} 1.7820483647307534e+09
+# HELP mg_active_sessions Active user sessions
+# TYPE mg_active_sessions gauge
+mg_active_sessions 42.0
+# HELP mg_active_forms_in_progress Forms in progress
+# TYPE mg_active_forms_in_progress gauge
+# HELP mg_queue_depth Queue depth
+# TYPE mg_queue_depth gauge
+mg_queue_depth{queue_name="audit_queue"} 15.0
+mg_queue_depth{queue_name="form_queue"} 8.0
+mg_queue_depth{queue_name="evidence_queue"} 3.0
+# HELP mg_errors_total Total errors
+# TYPE mg_errors_total counter
+mg_errors_total{component="forms",error_type="timeout"} 1.0
+mg_errors_total{component="rules",error_type="timeout"} 1.0
+mg_errors_total{component="evidence",error_type="timeout"} 1.0
+mg_errors_total{component="forms",error_type="selector_not_found"} 1.0
+mg_errors_total{component="rules",error_type="selector_not_found"} 1.0
+mg_errors_total{component="evidence",error_type="selector_not_found"} 1.0
+mg_errors_total{component="forms",error_type="validation"} 1.0
+mg_errors_total{component="rules",error_type="validation"} 1.0
+mg_errors_total{component="evidence",error_type="validation"} 1.0
+# HELP mg_errors_created Total errors
+# TYPE mg_errors_created gauge
+mg_errors_created{component="forms",error_type="timeout"} 1.7820483647307534e+09
+mg_errors_created{component="rules",error_type="timeout"} 1.7820483647307534e+09
+mg_errors_created{component="evidence",error_type="timeout"} 1.7820483647307534e+09
+mg_errors_created{component="forms",error_type="selector_not_found"} 1.7820483647307534e+09
+mg_errors_created{component="rules",error_type="selector_not_found"} 1.7820483647307534e+09
+mg_errors_created{component="evidence",error_type="selector_not_found"} 1.7820483647317486e+09
+mg_errors_created{component="forms",error_type="validation"} 1.7820483647317486e+09
+mg_errors_created{component="rules",error_type="validation"} 1.7820483647317486e+09
+mg_errors_created{component="evidence",error_type="validation"} 1.7820483647317486e+09
+# HELP mg_build_info MG build information
+# TYPE mg_build_info gauge
+mg_build_info{commit="main",env="production",version="1.0.0"} 1.0
+# HELP mg_evidence_chain_length Evidence chain length
+# TYPE mg_evidence_chain_length gauge
+mg_evidence_chain_length{run_id="run_000"} 15.0
+mg_evidence_chain_length{run_id="run_001"} 15.0
+mg_evidence_chain_length{run_id="run_002"} 15.0
+mg_evidence_chain_length{run_id="run_003"} 15.0
+mg_evidence_chain_length{run_id="run_004"} 15.0
+mg_evidence_chain_length{run_id="run_005"} 15.0
+mg_evidence_chain_length{run_id="run_006"} 15.0
+mg_evidence_chain_length{run_id="run_007"} 15.0
+mg_evidence_chain_length{run_id="run_008"} 15.0
+mg_evidence_chain_length{run_id="run_009"} 15.0
+# HELP mg_business_invoices_total Total invoices generated
+# TYPE mg_business_invoices_total counter
+mg_business_invoices_total{plan="free",status="paid"} 5.0
+mg_business_invoices_total{plan="starter",status="paid"} 5.0
+mg_business_invoices_total{plan="pro",status="paid"} 5.0
+mg_business_invoices_total{plan="enterprise",status="paid"} 5.0
+# HELP mg_business_invoices_created Total invoices generated
+# TYPE mg_business_invoices_created gauge
+mg_business_invoices_created{plan="free",status="paid"} 1.7820483647317486e+09
+mg_business_invoices_created{plan="starter",status="paid"} 1.7820483647317486e+09
+mg_business_invoices_created{plan="pro",status="paid"} 1.7820483647317486e+09
+mg_business_invoices_created{plan="enterprise",status="paid"} 1.7820483647317486e+09
+# HELP mg_business_active_customers Active customers
+# TYPE mg_business_active_customers gauge
+mg_business_active_customers 20.0
+# HELP mg_business_compliance_dsar_total DSAR requests (GDPR/CCPA)
+# TYPE mg_business_compliance_dsar_total counter
+mg_business_compliance_dsar_total{jurisdiction="GDPR",request_type="access"} 1.0
+mg_business_compliance_dsar_total{jurisdiction="CCPA",request_type="access"} 1.0
+mg_business_compliance_dsar_total{jurisdiction="GDPR",request_type="erasure"} 1.0
+mg_business_compliance_dsar_total{jurisdiction="CCPA",request_type="erasure"} 1.0
+mg_business_compliance_dsar_total{jurisdiction="GDPR",request_type="delete"} 1.0
+mg_business_compliance_dsar_total{jurisdiction="CCPA",request_type="delete"} 1.0
+# HELP mg_business_compliance_dsar_created DSAR requests (GDPR/CCPA)
+# TYPE mg_business_compliance_dsar_created gauge
+mg_business_compliance_dsar_created{jurisdiction="GDPR",request_type="access"} 1.7820483647317486e+09
+mg_business_compliance_dsar_created{jurisdiction="CCPA",request_type="access"} 1.7820483647317486e+09
+mg_business_compliance_dsar_created{jurisdiction="GDPR",request_type="erasure"} 1.7820483647317486e+09
+mg_business_compliance_dsar_created{jurisdiction="CCPA",request_type="erasure"} 1.7820483647317486e+09
+mg_business_compliance_dsar_created{jurisdiction="GDPR",request_type="delete"} 1.7820483647317486e+09
+mg_business_compliance_dsar_created{jurisdiction="CCPA",request_type="delete"} 1.7820483647317486e+09
+# HELP mg_alerts_raised_total Alerts raised
+# TYPE mg_alerts_raised_total counter
+mg_alerts_raised_total{severity="info"} 2.0
+mg_alerts_raised_total{severity="warning"} 2.0
+mg_alerts_raised_total{severity="critical"} 2.0
+# HELP mg_alerts_raised_created Alerts raised
+# TYPE mg_alerts_raised_created gauge
+mg_alerts_raised_created{severity="info"} 1.7820483647317486e+09
+mg_alerts_raised_created{severity="warning"} 1.7820483647317486e+09
+mg_alerts_raised_created{severity="critical"} 1.7820483647317486e+09
+# HELP mg_alerts_active Active alerts by severity
+# TYPE mg_alerts_active gauge
+mg_alerts_active{severity="info"} 1.0
+mg_alerts_active{severity="warning"} 1.0
+mg_alerts_active{severity="critical"} 2.0
+# HELP mg_blockchain_blocks_total Blockchain blocks
+# TYPE mg_blockchain_blocks_total counter
+mg_blockchain_blocks_total 50.0
+# HELP mg_blockchain_blocks_created Blockchain blocks
+# TYPE mg_blockchain_blocks_created gauge
+mg_blockchain_blocks_created 1.7820483643917482e+09
+# HELP mg_blockchain_chain_length Blockchain chain length
+# TYPE mg_blockchain_chain_length gauge
+mg_blockchain_chain_length 50.0

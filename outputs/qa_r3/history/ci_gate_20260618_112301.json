@@ -1,0 +1,80 @@
+{
+  "overall_pass": false,
+  "overall_score": 89,
+  "stages": [
+    {
+      "stage": "aegis",
+      "passed": true,
+      "score": 100,
+      "duration_ms": 25,
+      "details": {
+        "red": 0,
+        "blue": 4,
+        "raw_score": 100,
+        "grade": "[OK] 安全状态优秀, 可发布"
+      },
+      "findings": []
+    },
+    {
+      "stage": "cross",
+      "passed": false,
+      "score": 71,
+      "duration_ms": 1230,
+      "details": {
+        "total": 50,
+        "by_severity": {
+          "critical": 0,
+          "high": 1,
+          "medium": 3,
+          "low": 10,
+          "info": 36
+        }
+      },
+      "findings": [
+        {
+          "severity": "high",
+          "category": "swallow_exception",
+          "file": "D:\\MG_MGX\\scripts\\install_hooks.py",
+          "line": 31,
+          "title": "except Exception: pass 吞掉所有异常"
+        }
+      ]
+    },
+    {
+      "stage": "tianji",
+      "passed": true,
+      "score": 100,
+      "duration_ms": 1,
+      "details": {
+        "dispatched": 8,
+        "axes": 9,
+        "weights": {
+          "C": 5.0,
+          "N": 9.0,
+          "NE": 0.0,
+          "E": 0.0,
+          "SE": 0.0,
+          "S": 0.0,
+          "SW": 0.0,
+          "W": 0.0,
+          "NW": 36.0
+        }
+      },
+      "findings": []
+    },
+    {
+      "stage": "regression",
+      "passed": true,
+      "score": 100,
+      "duration_ms": 76939,
+      "details": {
+        "passed": 535,
+        "total": 535,
+        "failed_files": []
+      },
+      "findings": []
+    }
+  ],
+  "total_duration_ms": 78198,
+  "timestamp_ms": 1781752981222
+}

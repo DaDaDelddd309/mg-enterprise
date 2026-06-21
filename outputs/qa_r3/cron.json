@@ -1,0 +1,1 @@
+{"name": "test_task", "command": "echo hello", "schedule": "0 9 * * *"}

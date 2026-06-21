@@ -1,0 +1,20 @@
+﻿============================================================
+DingTalk + WeCom 集成测试 (W5 D4+D5)
+============================================================
+  [PASS] test_dt_not_configured
+  [PASS] test_dt_sign (ts=1781810692457, sign=Le54iIoA3W...)
+  [PASS] test_dt_send_text (with @ mobile)
+  [PASS] test_dt_send_markdown
+  [PASS] test_dt_send_action_card
+  [PASS] test_dt_send_link
+  [PASS] test_dt_api_error (310000)
+  [PASS] test_wc_not_configured
+  [PASS] test_wc_sign (sign len=55)
+  [PASS] test_wc_send_text (with @all)
+  [PASS] test_wc_send_markdown
+  [PASS] test_wc_send_news
+  [PASS] test_wc_send_template_card
+  [PASS] test_wc_api_error (40001)
+
+Total: 14/14 tests passed
+[OK] All IM tests passed

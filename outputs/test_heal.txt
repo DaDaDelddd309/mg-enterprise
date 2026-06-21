@@ -1,0 +1,20 @@
+﻿============================================================
+MG W20 Self-Healing Tests
+============================================================
+  [PASS] test_heal_status_enum
+  [PASS] test_heal_config_defaults
+  [PASS] test_parse_ci_score_pass
+  [PASS] test_parse_ci_score_fail
+  [PASS] test_parse_ci_score_not_found
+  [PASS] test_parse_ci_score_corrupted
+  [PASS] test_collect_findings_ok
+  [PASS] test_collect_findings_empty
+  [PASS] test_heal_round_dataclass
+  [PASS] test_heal_result_to_dict
+  [PASS] test_healer_already_passing
+  [PASS] test_healer_no_ci_json
+  [PASS] test_healer_max_rounds
+  [PASS] test_healer_with_findings_to_unchanged
+
+Total: 14 tests
+[OK] All Self-Healing tests passed

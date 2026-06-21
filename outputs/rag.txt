@@ -1,0 +1,48 @@
+﻿============================================================
+MG W76 RAG 演示
+============================================================
+
+[1] 加 3 个文档:
+  added 3 chunks (BM25)
+
+[2] 分块策略对比:
+  paragraphs: 1 chunks
+  sentences: 8 chunks
+  sliding: 3 chunks
+
+[3] 检索测试:
+
+  Q: MG 是什么
+    [1] doc_python: Python 3.12 是 MG 的运行时 协程 (async/await) 用于 I/O 密集型任务 subprocess 用于跑外部命令 sqlite3 用...
+    [2] doc_mg: MG 是 MiniMax 自研的桌面 Agent 系统 它支持 50 个 workflow, 17 个 operator,
+        50 个 skele...
+
+  Q: mavis 工具
+    [1] doc_mavis: mavis 是 MiniMax 自家 daemon, 提供 25 个 Computer Use 工具 (鼠标/键盘/截屏)
+        和 matrix 1...
+    [2] doc_mg: MG 是 MiniMax 自研的桌面 Agent 系统 它支持 50 个 workflow, 17 个 operator,
+        50 个 skele...
+
+  Q: Python 协程
+    [1] doc_python: Python 3.12 是 MG 的运行时 协程 (async/await) 用于 I/O 密集型任务 subprocess 用于跑外部命令 sqlite3 用...
+
+[4] 完整 RAG (走 mavis LLM):
+  Q: MG 怎么部署
+  retrieved: 2 chunks
+    [1] doc_mg::w0: MG 是 MiniMax 自研的桌面 Agent 系统 它支持 50 个 workflow, 17 个 operator
+    [2] doc_python::w0: Python 3.12 是 MG 的运行时 协程 (async/await) 用于 I/O 密集型任务 subproce
+  answer (LLM): - 随笔档案「2023年4月14日」:Mac OS M1芯片安装tensorflow ... - rm-rf* - 博客园: : 1.确认把系统更新到12以后 2.安装miniforge3 下载安装脚本 添加执行权限:chmod +x ~/Downloads/Miniforge3-MacOSX-arm64.sh 执行安装:sh ~/Downloads/Miniforge3-MacOSX-arm64
+
+[5] BM25 vs TFIDF 对比:
+  Q: mavis 工具
+  BM25 top: ['doc_mavis::w0', 'doc_mg::w0']
+  TFIDF top: ['doc_mavis::w0', 'doc_mg::w0']
+
+============================================================
+Summary: RAG
+  - 分块 (段落/句间/滑动窗口)
+  - BM25 + TFIDF 双索引
+  - MMR 重排 (避免重复)
+  - 完整 RAG (检索 + mavis LLM)
+  - 中文 2-gram 分词
+============================================================

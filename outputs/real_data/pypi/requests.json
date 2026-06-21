@@ -1,0 +1,8 @@
+{
+  "name": "requests",
+  "version": "2.34.2",
+  "summary": "Python HTTP for Humans.",
+  "home_page": null,
+  "license": "Apache-2.0",
+  "python_requires": ">=3.10"
+}

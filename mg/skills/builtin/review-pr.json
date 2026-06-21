@@ -1,0 +1,12 @@
+{
+  "name": "review-pr",
+  "description": "代码审查: 检查代码风格、潜在 bug、安全问题, 输出审查报告",
+  "skill_type": "workflow",
+  "triggers": ["review", "pr", "pull request", "审查", "代码审查"],
+  "tags": ["git", "quality", "security"],
+  "author": "MG-MGX",
+  "version": "1.0.0",
+  "body": "[{\"operator\": \"git\", \"args\": {\"action\": \"diff\", \"ref_a\": \"HEAD~1\", \"ref_b\": \"HEAD\"}}]",
+  "input_schema": {"repo_path": "string", "base_ref": "string"},
+  "output_schema": {"report": "string", "issues": "list"}
+}

@@ -1,0 +1,452 @@
+{
+  "files_scanned": 232,
+  "total_issues": 52,
+  "by_severity": {
+    "info": 36,
+    "medium": 4,
+    "low": 12
+  },
+  "by_category": {
+    "async_no_await": 36,
+    "long_function": 3,
+    "print_debug": 10,
+    "hardcoded_path": 1,
+    "missing_export": 2
+  },
+  "top_files": {
+    "D:\\MG_MGX\\mg\\daemon.py": 16,
+    "D:\\MG_MGX\\mg\\voice_wake.py": 7,
+    "D:\\MG_MGX\\mg\\mcp.py": 5,
+    "D:\\MG_MGX\\mg\\sse.py": 5,
+    "D:\\MG_MGX\\mg\\llm_providers\\__init__.py": 4,
+    "D:\\MG_MGX\\mg\\webrtc.py": 3,
+    "D:\\MG_MGX\\mg\\i18n.py": 2,
+    "D:\\MG_MGX\\mg\\llm_providers\\registry.py": 2,
+    "D:\\MG_MGX\\mg\\video_factory.py": 1,
+    "D:\\MG_MGX\\mg\\config\\settings.py": 1,
+    "D:\\MG_MGX\\mg\\core\\llm_provider.py": 1,
+    "D:\\MG_MGX\\scripts\\qa_find_missing_schema.py": 1,
+    "D:\\MG_MGX\\scripts\\qa_r3_workflow_run3.py": 1,
+    "D:\\MG_MGX\\scripts\\w9_cross_audit.py": 1,
+    "D:\\MG_MGX\\scripts\\_debug_pyproject.py": 1,
+    "D:\\MG_MGX\\scripts\\_debug_xml.py": 1
+  },
+  "issues": [
+    {
+      "severity": "info",
+      "category": "async_no_await",
+      "file": "D:\\MG_MGX\\mg\\daemon.py",
+      "line": 84,
+      "title": "async def require_auth() 没有 await (可能不需要 async)",
+      "detail": ""
+    },
+    {
+      "severity": "info",
+      "category": "async_no_await",
+      "file": "D:\\MG_MGX\\mg\\daemon.py",
+      "line": 191,
+      "title": "async def lifespan() 没有 await (可能不需要 async)",
+      "detail": ""
+    },
+    {
+      "severity": "info",
+      "category": "async_no_await",
+      "file": "D:\\MG_MGX\\mg\\daemon.py",
+      "line": 234,
+      "title": "async def health() 没有 await (可能不需要 async)",
+      "detail": ""
+    },
+    {
+      "severity": "info",
+      "category": "async_no_await",
+      "file": "D:\\MG_MGX\\mg\\daemon.py",
+      "line": 243,
+      "title": "async def metrics() 没有 await (可能不需要 async)",
+      "detail": ""
+    },
+    {
+      "severity": "info",
+      "category": "async_no_await",
+      "file": "D:\\MG_MGX\\mg\\daemon.py",
+      "line": 259,
+      "title": "async def server_info() 没有 await (可能不需要 async)",
+      "detail": ""
+    },
+    {
+      "severity": "info",
+      "category": "async_no_await",
+      "file": "D:\\MG_MGX\\mg\\daemon.py",
+      "line": 271,
+      "title": "async def list_operators() 没有 await (可能不需要 async)",
+      "detail": ""
+    },
+    {
+      "severity": "info",
+      "category": "async_no_await",
+      "file": "D:\\MG_MGX\\mg\\daemon.py",
+      "line": 326,
+      "title": "async def operator_schema() 没有 await (可能不需要 async)",
+      "detail": ""
+    },
+    {
+      "severity": "info",
+      "category": "async_no_await",
+      "file": "D:\\MG_MGX\\mg\\daemon.py",
+      "line": 339,
+      "title": "async def list_skills() 没有 await (可能不需要 async)",
+      "detail": ""
+    },
+    {
+      "severity": "info",
+      "category": "async_no_await",
+      "file": "D:\\MG_MGX\\mg\\daemon.py",
+      "line": 345,
+      "title": "async def run_skill() 没有 await (可能不需要 async)",
+      "detail": ""
+    },
+    {
+      "severity": "info",
+      "category": "async_no_await",
+      "file": "D:\\MG_MGX\\mg\\daemon.py",
+      "line": 354,
+      "title": "async def submit_feedback() 没有 await (可能不需要 async)",
+      "detail": ""
+    },
+    {
+      "severity": "info",
+      "category": "async_no_await",
+      "file": "D:\\MG_MGX\\mg\\daemon.py",
+      "line": 368,
+      "title": "async def feedback_stats() 没有 await (可能不需要 async)",
+      "detail": ""
+    },
+    {
+      "severity": "info",
+      "category": "async_no_await",
+      "file": "D:\\MG_MGX\\mg\\daemon.py",
+      "line": 373,
+      "title": "async def pair_init() 没有 await (可能不需要 async)",
+      "detail": ""
+    },
+    {
+      "severity": "info",
+      "category": "async_no_await",
+      "file": "D:\\MG_MGX\\mg\\daemon.py",
+      "line": 379,
+      "title": "async def pair_claim() 没有 await (可能不需要 async)",
+      "detail": ""
+    },
+    {
+      "severity": "info",
+      "category": "async_no_await",
+      "file": "D:\\MG_MGX\\mg\\daemon.py",
+      "line": 400,
+      "title": "async def list_devices() 没有 await (可能不需要 async)",
+      "detail": ""
+    },
+    {
+      "severity": "info",
+      "category": "async_no_await",
+      "file": "D:\\MG_MGX\\mg\\daemon.py",
+      "line": 406,
+      "title": "async def revoke_device() 没有 await (可能不需要 async)",
+      "detail": ""
+    },
+    {
+      "severity": "medium",
+      "category": "long_function",
+      "file": "D:\\MG_MGX\\mg\\daemon.py",
+      "line": 209,
+      "title": "create_app() 261 行 (建议 < 100)",
+      "detail": ""
+    },
+    {
+      "severity": "low",
+      "category": "print_debug",
+      "file": "D:\\MG_MGX\\mg\\i18n.py",
+      "line": 14,
+      "title": "print() 残留 (应换 log): print(_(\"hello\"))  # 你好",
+      "detail": ""
+    },
+    {
+      "severity": "low",
+      "category": "print_debug",
+      "file": "D:\\MG_MGX\\mg\\i18n.py",
+      "line": 15,
+      "title": "print() 残留 (应换 log): print(t(\"welcome\", name=\"何总\"))  # 欢迎, 何总",
+      "detail": ""
+    },
+    {
+      "severity": "info",
+      "category": "async_no_await",
+      "file": "D:\\MG_MGX\\mg\\mcp.py",
+      "line": 126,
+      "title": "async def send() 没有 await (可能不需要 async)",
+      "detail": ""
+    },
+    {
+      "severity": "info",
+      "category": "async_no_await",
+      "file": "D:\\MG_MGX\\mg\\mcp.py",
+      "line": 127,
+      "title": "async def recv() 没有 await (可能不需要 async)",
+      "detail": ""
+    },
+    {
+      "severity": "info",
+      "category": "async_no_await",
+      "file": "D:\\MG_MGX\\mg\\mcp.py",
+      "line": 128,
+      "title": "async def close() 没有 await (可能不需要 async)",
+      "detail": ""
+    },
+    {
+      "severity": "info",
+      "category": "async_no_await",
+      "file": "D:\\MG_MGX\\mg\\mcp.py",
+      "line": 234,
+      "title": "async def close() 没有 await (可能不需要 async)",
+      "detail": ""
+    },
+    {
+      "severity": "info",
+      "category": "async_no_await",
+      "file": "D:\\MG_MGX\\mg\\mcp.py",
+      "line": 443,
+      "title": "async def call() 没有 await (可能不需要 async)",
+      "detail": ""
+    },
+    {
+      "severity": "info",
+      "category": "async_no_await",
+      "file": "D:\\MG_MGX\\mg\\sse.py",
+      "line": 120,
+      "title": "async def subscribe() 没有 await (可能不需要 async)",
+      "detail": ""
+    },
+    {
+      "severity": "info",
+      "category": "async_no_await",
+      "file": "D:\\MG_MGX\\mg\\sse.py",
+      "line": 346,
+      "title": "async def stream_run_operator() 没有 await (可能不需要 async)",
+      "detail": ""
+    },
+    {
+      "severity": "info",
+      "category": "async_no_await",
+      "file": "D:\\MG_MGX\\mg\\sse.py",
+      "line": 367,
+      "title": "async def stream_events() 没有 await (可能不需要 async)",
+      "detail": ""
+    },
+    {
+      "severity": "info",
+      "category": "async_no_await",
+      "file": "D:\\MG_MGX\\mg\\sse.py",
+      "line": 383,
+      "title": "async def stream_health() 没有 await (可能不需要 async)",
+      "detail": ""
+    },
+    {
+      "severity": "info",
+      "category": "async_no_await",
+      "file": "D:\\MG_MGX\\mg\\sse.py",
+      "line": 353,
+      "title": "async def event_gen() 没有 await (可能不需要 async)",
+      "detail": ""
+    },
+    {
+      "severity": "low",
+      "category": "print_debug",
+      "file": "D:\\MG_MGX\\mg\\video_factory.py",
+      "line": 17,
+      "title": "print() 残留 (应换 log): print(p.to_dict())",
+      "detail": ""
+    },
+    {
+      "severity": "info",
+      "category": "async_no_await",
+      "file": "D:\\MG_MGX\\mg\\voice_wake.py",
+      "line": 227,
+      "title": "async def transcribe() 没有 await (可能不需要 async)",
+      "detail": ""
+    },
+    {
+      "severity": "info",
+      "category": "async_no_await",
+      "file": "D:\\MG_MGX\\mg\\voice_wake.py",
+      "line": 231,
+      "title": "async def stream() 没有 await (可能不需要 async)",
+      "detail": ""
+    },
+    {
+      "severity": "info",
+      "category": "async_no_await",
+      "file": "D:\\MG_MGX\\mg\\voice_wake.py",
+      "line": 244,
+      "title": "async def transcribe() 没有 await (可能不需要 async)",
+      "detail": ""
+    },
+    {
+      "severity": "info",
+      "category": "async_no_await",
+      "file": "D:\\MG_MGX\\mg\\voice_wake.py",
+      "line": 336,
+      "title": "async def synthesize() 没有 await (可能不需要 async)",
+      "detail": ""
+    },
+    {
+      "severity": "info",
+      "category": "async_no_await",
+      "file": "D:\\MG_MGX\\mg\\voice_wake.py",
+      "line": 346,
+      "title": "async def synthesize() 没有 await (可能不需要 async)",
+      "detail": ""
+    },
+    {
+      "severity": "info",
+      "category": "async_no_await",
+      "file": "D:\\MG_MGX\\mg\\voice_wake.py",
+      "line": 365,
+      "title": "async def synthesize() 没有 await (可能不需要 async)",
+      "detail": ""
+    },
+    {
+      "severity": "info",
+      "category": "async_no_await",
+      "file": "D:\\MG_MGX\\mg\\voice_wake.py",
+      "line": 533,
+      "title": "async def _handle_text() 没有 await (可能不需要 async)",
+      "detail": ""
+    },
+    {
+      "severity": "info",
+      "category": "async_no_await",
+      "file": "D:\\MG_MGX\\mg\\webrtc.py",
+      "line": 353,
+      "title": "async def handle_offer() 没有 await (可能不需要 async)",
+      "detail": ""
+    },
+    {
+      "severity": "info",
+      "category": "async_no_await",
+      "file": "D:\\MG_MGX\\mg\\webrtc.py",
+      "line": 363,
+      "title": "async def handle_answer() 没有 await (可能不需要 async)",
+      "detail": ""
+    },
+    {
+      "severity": "info",
+      "category": "async_no_await",
+      "file": "D:\\MG_MGX\\mg\\webrtc.py",
+      "line": 407,
+      "title": "async def _send_offer() 没有 await (可能不需要 async)",
+      "detail": ""
+    },
+    {
+      "severity": "low",
+      "category": "print_debug",
+      "file": "D:\\MG_MGX\\mg\\config\\settings.py",
+      "line": 195,
+      "title": "print() 残留 (应换 log): print(cfg.llm.base_url)",
+      "detail": ""
+    },
+    {
+      "severity": "info",
+      "category": "async_no_await",
+      "file": "D:\\MG_MGX\\mg\\core\\llm_provider.py",
+      "line": 51,
+      "title": "async def achat() 没有 await (可能不需要 async)",
+      "detail": ""
+    },
+    {
+      "severity": "low",
+      "category": "print_debug",
+      "file": "D:\\MG_MGX\\mg\\llm_providers\\registry.py",
+      "line": 24,
+      "title": "print() 残留 (应换 log): print(p.chat([{\"role\": \"user\", \"content\": \"hi\"}]))",
+      "detail": ""
+    },
+    {
+      "severity": "low",
+      "category": "print_debug",
+      "file": "D:\\MG_MGX\\mg\\llm_providers\\registry.py",
+      "line": 96,
+      "title": "print() 残留 (应换 log): print(p.chat([{\"role\": \"user\", \"content\": \"hi\"}]))",
+      "detail": ""
+    },
+    {
+      "severity": "low",
+      "category": "print_debug",
+      "file": "D:\\MG_MGX\\mg\\llm_providers\\__init__.py",
+      "line": 7,
+      "title": "print() 残留 (应换 log): print(list_providers())  # ['litellm', 'mock', 'openai', 'an",
+      "detail": ""
+    },
+    {
+      "severity": "low",
+      "category": "print_debug",
+      "file": "D:\\MG_MGX\\mg\\llm_providers\\__init__.py",
+      "line": 11,
+      "title": "print() 残留 (应换 log): print(p.chat([{\"role\": \"user\", \"content\": \"hi\"}]))",
+      "detail": ""
+    },
+    {
+      "severity": "low",
+      "category": "print_debug",
+      "file": "D:\\MG_MGX\\mg\\llm_providers\\__init__.py",
+      "line": 15,
+      "title": "print() 残留 (应换 log): print(p.chat([{\"role\": \"user\", \"content\": \"hi\"}]))",
+      "detail": ""
+    },
+    {
+      "severity": "low",
+      "category": "print_debug",
+      "file": "D:\\MG_MGX\\mg\\llm_providers\\__init__.py",
+      "line": 20,
+      "title": "print() 残留 (应换 log): print(p.chat([{\"role\": \"user\", \"content\": \"hi\"}]))",
+      "detail": ""
+    },
+    {
+      "severity": "medium",
+      "category": "hardcoded_path",
+      "file": "D:\\MG_MGX\\scripts\\qa_find_missing_schema.py",
+      "line": 0,
+      "title": "硬编码 Windows 盘符 (跨平台不友好)",
+      "detail": ""
+    },
+    {
+      "severity": "medium",
+      "category": "long_function",
+      "file": "D:\\MG_MGX\\scripts\\qa_r3_workflow_run3.py",
+      "line": 159,
+      "title": "construct_required_inputs() 270 行 (建议 < 100)",
+      "detail": ""
+    },
+    {
+      "severity": "medium",
+      "category": "long_function",
+      "file": "D:\\MG_MGX\\scripts\\w9_cross_audit.py",
+      "line": 170,
+      "title": "scan_file() 225 行 (建议 < 100)",
+      "detail": ""
+    },
+    {
+      "severity": "low",
+      "category": "missing_export",
+      "file": "D:\\MG_MGX\\scripts\\_debug_pyproject.py",
+      "line": 1,
+      "title": "from mg.trivy.parse_pyproject import parse_pyproject - 未在 mg.trivy __all__ 找到",
+      "detail": ""
+    },
+    {
+      "severity": "low",
+      "category": "missing_export",
+      "file": "D:\\MG_MGX\\scripts\\_debug_xml.py",
+      "line": 2,
+      "title": "from mg.bandit.check_xml_parse import check_xml_parse - 未在 mg.bandit __all__ 找到",
+      "detail": ""
+    }
+  ]
+}

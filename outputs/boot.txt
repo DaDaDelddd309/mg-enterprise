@@ -1,0 +1,901 @@
+﻿============================================================
+MG W29 Boot Optimization Tests
+============================================================
+  [PASS] test_boot_stage_enum
+  [PASS] test_splash_render
+  [PASS] test_lazy_module_basic
+  [PASS] test_lazy_module_cached
+  [PASS] test_lazy_module_failure_non_critical
+  [PASS] test_lazy_module_failure_critical
+  [PASS] test_lazy_modules_registry (66 modules)
+[96mMG_MGX[0m init           [93m[--------------------]   0.0%[0m  path/version
+[96mMG_MGX[0m init           [92m[####################] 100.0%[0m  path/version OK
+[96mMG_MGX[0m splash         [93m[--------------------]   0.0%[0m  show splash
+[96mMG_MGX[0m splash         [92m[####################] 100.0%[0m  show splash OK
+[96mMG_MGX[0m core           [93m[--------------------]   0.0%[0m  core registry
+[96mMG_MGX[0m core           [92m[####################] 100.0%[0m  core registry OK
+[96mMG_MGX[0m lazy_ready     [93m[--------------------]   0.0%[0m  66 lazy
+[96mMG_MGX[0m lazy_ready     [92m[####################] 100.0%[0m  66 lazy OK
+[96mMG_MGX[0m background     [93m[--------------------]   0.0%[0m  sync load
+python.exe : [06/19/26 03:24:25] INFO     Registered workflow: bilibili_video               
+所在位置 行:7 字符: 1
++ & $py tests\test_boot.py 2>&1 | Out-File -Encoding utf8 D:\MG_MGX\out ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: ([06/19/26 03:24...               :String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+                             (BilibiliVideoWorkflow) v1.0.0                    
+[06/19/26 03:24:25] INFO     Registered workflow: bilibili_video               
+                             (BilibiliVideoWorkflow) v1.0.0                    
+[06/19/26 03:24:25] INFO     Registered workflow: bilibili_video               
+                             (BilibiliVideoWorkflow) v1.0.0                    
+[06/19/26 03:24:25] INFO     Registered workflow: bilibili_video               
+                             (BilibiliVideoWorkflow) v1.0.0                    
+[06/19/26 03:24:25] INFO     Registered workflow: bilibili_video               
+                             (BilibiliVideoWorkflow) v1.0.0                    
+                    INFO     Registered workflow: douban (DoubanWorkflow)      
+                             v1.0.0                                            
+                    INFO     Registered workflow: douban (DoubanWorkflow)      
+                             v1.0.0                                            
+                    INFO     Registered workflow: douban (DoubanWorkflow)      
+                             v1.0.0                                            
+                    INFO     Registered workflow: douban (DoubanWorkflow)      
+                             v1.0.0                                            
+                    INFO     Registered workflow: douban (DoubanWorkflow)      
+                             v1.0.0                                            
+                    INFO     Registered workflow: douyin (DouyinWorkflow)      
+                             v1.0.0                                            
+                    INFO     Registered workflow: douyin (DouyinWorkflow)      
+                             v1.0.0                                            
+                    INFO     Registered workflow: douyin (DouyinWorkflow)      
+                             v1.0.0                                            
+                    INFO     Registered workflow: douyin (DouyinWorkflow)      
+                             v1.0.0                                            
+                    INFO     Registered workflow: douyin (DouyinWorkflow)      
+                             v1.0.0                                            
+                    INFO     Registered workflow: douyin_hot                   
+                             (DouyinHotWorkflow) v1.0.0                        
+                    INFO     Registered workflow: douyin_hot                   
+                             (DouyinHotWorkflow) v1.0.0                        
+                    INFO     Registered workflow: douyin_hot                   
+                             (DouyinHotWorkflow) v1.0.0                        
+                    INFO     Registered workflow: douyin_hot                   
+                             (DouyinHotWorkflow) v1.0.0                        
+                    INFO     Registered workflow: douyin_hot                   
+                             (DouyinHotWorkflow) v1.0.0                        
+                    INFO     Registered workflow: wechat_article               
+                             (WechatArticleWorkflow) v1.0.0                    
+                    INFO     Registered workflow: wechat_article               
+                             (WechatArticleWorkflow) v1.0.0                    
+                    INFO     Registered workflow: wechat_article               
+                             (WechatArticleWorkflow) v1.0.0                    
+                    INFO     Registered workflow: wechat_article               
+                             (WechatArticleWorkflow) v1.0.0                    
+                    INFO     Registered workflow: wechat_article               
+                             (WechatArticleWorkflow) v1.0.0                    
+                    INFO     Registered workflow: wechat_mp_list               
+                             (WechatMpListWorkflow) v1.0.0                     
+                    INFO     Registered workflow: wechat_mp_list               
+                             (WechatMpListWorkflow) v1.0.0                     
+                    INFO     Registered workflow: wechat_mp_list               
+                             (WechatMpListWorkflow) v1.0.0                     
+                    INFO     Registered workflow: wechat_mp_list               
+                             (WechatMpListWorkflow) v1.0.0                     
+                    INFO     Registered workflow: wechat_mp_list               
+                             (WechatMpListWorkflow) v1.0.0                     
+                    INFO     Registered workflow: weibo_hot (WeiboHotWorkflow) 
+                             v1.0.0                                            
+                    INFO     Registered workflow: weibo_hot (WeiboHotWorkflow) 
+                             v1.0.0                                            
+                    INFO     Registered workflow: weibo_hot (WeiboHotWorkflow) 
+                             v1.0.0                                            
+                    INFO     Registered workflow: weibo_hot (WeiboHotWorkflow) 
+                             v1.0.0                                            
+                    INFO     Registered workflow: weibo_hot (WeiboHotWorkflow) 
+                             v1.0.0                                            
+                    INFO     Registered workflow: xiaohongshu                  
+                             (XiaohongshuWorkflow) v1.0.0                      
+                    INFO     Registered workflow: xiaohongshu                  
+                             (XiaohongshuWorkflow) v1.0.0                      
+                    INFO     Registered workflow: xiaohongshu                  
+                             (XiaohongshuWorkflow) v1.0.0                      
+                    INFO     Registered workflow: xiaohongshu                  
+                             (XiaohongshuWorkflow) v1.0.0                      
+                    INFO     Registered workflow: xiaohongshu                  
+                             (XiaohongshuWorkflow) v1.0.0                      
+                    INFO     Registered workflow: youtube_subtitle             
+                             (YouTubeSubtitleWorkflow) v1.0.0                  
+                    INFO     Registered workflow: youtube_subtitle             
+                             (YouTubeSubtitleWorkflow) v1.0.0                  
+                    INFO     Registered workflow: youtube_subtitle             
+                             (YouTubeSubtitleWorkflow) v1.0.0                  
+                    INFO     Registered workflow: youtube_subtitle             
+                             (YouTubeSubtitleWorkflow) v1.0.0                  
+                    INFO     Registered workflow: youtube_subtitle             
+                             (YouTubeSubtitleWorkflow) v1.0.0                  
+                    INFO     Registered workflow: zhihu (ZhihuWorkflow) v1.0.0 
+                    INFO     Registered workflow: zhihu (ZhihuWorkflow) v1.0.0 
+                    INFO     Registered workflow: zhihu (ZhihuWorkflow) v1.0.0 
+                    INFO     Registered workflow: zhihu (ZhihuWorkflow) v1.0.0 
+                    INFO     Registered workflow: zhihu (ZhihuWorkflow) v1.0.0 
+                    INFO     Registered workflow: csv_merge (CSVMergeWorkflow) 
+                             v1.0.0                                            
+                    INFO     Registered workflow: csv_merge (CSVMergeWorkflow) 
+                             v1.0.0                                            
+                    INFO     Registered workflow: csv_merge (CSVMergeWorkflow) 
+                             v1.0.0                                            
+                    INFO     Registered workflow: csv_merge (CSVMergeWorkflow) 
+                             v1.0.0                                            
+                    INFO     Registered workflow: csv_merge (CSVMergeWorkflow) 
+                             v1.0.0                                            
+                    INFO     Registered workflow: csv_stats (CSVStatsWorkflow) 
+                             v1.0.0                                            
+                    INFO     Registered workflow: csv_stats (CSVStatsWorkflow) 
+                             v1.0.0                                            
+                    INFO     Registered workflow: csv_stats (CSVStatsWorkflow) 
+                             v1.0.0                                            
+                    INFO     Registered workflow: csv_stats (CSVStatsWorkflow) 
+                             v1.0.0                                            
+                    INFO     Registered workflow: csv_stats (CSVStatsWorkflow) 
+                             v1.0.0                                            
+                    INFO     Registered workflow: data_viz (DataVizWorkflow)   
+                             v1.0.0                                            
+                    INFO     Registered workflow: data_viz (DataVizWorkflow)   
+                             v1.0.0                                            
+                    INFO     Registered workflow: data_viz (DataVizWorkflow)   
+                             v1.0.0                                            
+                    INFO     Registered workflow: data_viz (DataVizWorkflow)   
+                             v1.0.0                                            
+                    INFO     Registered workflow: data_viz (DataVizWorkflow)   
+                             v1.0.0                                            
+                    INFO     Registered workflow: disk_analyzer                
+                             (DiskAnalyzerWorkflow) v1.0.0                     
+                    INFO     Registered workflow: disk_analyzer                
+                             (DiskAnalyzerWorkflow) v1.0.0                     
+                    INFO     Registered workflow: disk_analyzer                
+                             (DiskAnalyzerWorkflow) v1.0.0                     
+                    INFO     Registered workflow: disk_analyzer                
+                             (DiskAnalyzerWorkflow) v1.0.0                     
+                    INFO     Registered workflow: disk_analyzer                
+                             (DiskAnalyzerWorkflow                   )  v1.0.0INFO                          Registered 
+skeleton: novel_outline                
+
+                             (NovelOutlineSkeleton)                            
+                    INFO     Registered skeleton: novel_outline                
+                             (NovelOutlineSkeleton)                            
+                    INFO                        Registered skeleton: novel_outline                
+                              INFO    (NovelOutlineSkeleton) Registered workflow: duplicate_finder             
+                                                
+         (DuplicateFinderWorkflow) v1.0.0                  
+                    INFO     Registered workflow: duplicate_finder             
+                             (                   DuplicateFinderWorkflow) v1.0.0                   
+INFO     Registered skeleton: novel_outline                
+                             (NovelOutlineSkeleton                   )                             
+INFO     Registered workflow: duplicate_finder             
+                             (DuplicateFinderWorkflow) v1.0.0                  
+                                       INFO     Registered workflow: duplicate_finder             
+                     INFO             ( DuplicateFinderWorkflowRegistered skeleton: novel_outline                
+)                     v1.         0.0(                  
+NovelOutlineSkeleton)                            
+                                        INFO     Registered workflow: duplicate_finder             
+                             (INFO    DuplicateFinderWorkflow Registered skeleton: short_video_script           )
+ v1.                    0.0                  
+         (ShortVideoScriptSkeleton)                        
+                    INFO     Registered skeleton: short_video_script           
+                             (ShortVideoScriptSkeleton)                        
+                    INFO     Registered skeleton: short_video_script           
+                             (ShortVideoScriptSkeleton)                        
+                    INFO     Registered skeleton: short_video_script           
+                             (ShortVideoScriptSkeleton)                        
+                    INFO     Registered workflow: excel_process                
+                             (ExcelProcessWorkflow) v1.0.0                     
+                    INFO     Registered workflow: excel_process                                   
+                     INFO              (Registered skeleton: short_video_script           
+ExcelProcessWorkflow) v1.0.0                                                  
+(ShortVideoScriptSkeleton)                        
+                    INFO     Registered skeleton: social_media_post            
+                             (SocialMediaPostSkeleton)                         
+                                        INFO    INFO     Registered skeleton: social_media_post            
+                             (SocialMediaPostSkeleton)                         
+ Registered workflow: excel_process                
+                             (ExcelProcessWorkflow) v1.0.0                     
+                    INFO     Registered skeleton: social_media_post            
+                             (SocialMediaPostSkeleton)                         
+                    INFO     Registered workflow: excel_process                
+                             (ExcelProcessWorkflow) v1.0.0                     
+                    INFO     Registered skeleton: social_media_post            
+                             (SocialMediaPostSkeleton)                         
+                    INFO     Registered workflow: excel_process                
+                             (ExcelProcessWorkflow) v1.0.0                     
+                    INFO     Registered skeleton: social_media_post            
+                             (SocialMediaPostSkeleton)                         
+                    INFO     Registered skeleton: wechat_article               
+                             (WechatArticleSkeleton)                           
+                                       INFO     Registered workflow: json_to_table                
+ INFO     Registered skeleton: wechat_article                                   
+                             (JSONToTableWorkflow         ) v1.0.0                      
+(WechatArticleSkeleton)                           
+                    INFO                        INFO      Registered skeleton: wechat_article               
+Registered workflow: json_to_table                
+                                                 (         (JSONToTableWorkflowWechatArticleSkeleton)) v1.0.0          
+                 
+                      
+                    INFO     Registered workflow: json_to_table                
+                    INFO     Registered skeleton: wechat_article               
+                                                 (         WechatArticleSkeleton(JSONToTableWorkflow))                 
+           v1.
+0.0                      
+                                        INFO     Registered skeleton: wechat_article               INFO    
+ Registered workflow: json_to_table                
+                                                          ((WechatArticleSkeletonJSONToTableWorkflow)) v1.             
+              
+0.0                      
+                    INFO     Registered skeleton: marketing_copy               
+                             (MarketingCopySkeleton)                           
+                    INFO     Registered skeleton: marketing_copy               
+                                                 (MarketingCopySkeleton)INFO     Registered workflow: json_to_table    
+            
+                                               
+         (JSONToTableWorkflow) v1.0.0                      
+                    INFO     Registered skeleton: marketing_copy               
+                             (MarketingCopySkeleton)                           
+                                       INFO      Registered workflow: large_file_scanner           INFO    
+ Registered skeleton: marketing_copy                                   
+                             (         LargeFileScannerWorkflow(MarketingCopySkeleton))                           
+ v1.0.0                 
+                    INFO     Registered workflow: large_file_scanner           
+                             (LargeFileScannerWorkflow) v1.0.0                 
+                    INFO     Registered workflow: large_file_scanner           
+                                                 (INFO    LargeFileScannerWorkflow Registered skeleton: marketing_copy 
+              
+)                     v1.         (MarketingCopySkeleton0.0                 
+)                           
+                                        INFO     Registered workflow: large_file_scanner           
+INFO     Registered skeleton: email (EmailSkeleton)                            
+                             (INFO     Registered skeleton: email LargeFileScannerWorkflow) v1.0.0                 
+(EmailSkeleton)        
+                    INFO     Registered skeleton: email (EmailSkeleton)                           
+ INFO     Registered workflow: large_file_scanner           
+                             (LargeFileScannerWorkflow) v1.0.0                 
+                    INFO     Registered skeleton: email (EmailSkeleton)        
+                    INFO     Registered workflow: log_analyzer                 
+                                                 (INFO    LogAnalyzerWorkflow) Registered skeleton: email  v1.0.0      
+                
+(                   EmailSkeleton )INFO             
+Registered workflow: log_analyzer                 
+                             (LogAnalyzerWorkflow) v1.0.0                      
+                    INFO                        Registered skeleton: resume  (INFO    ResumeSkeleton Registered workflo
+w: log_analyzer                 )
+                          
+         (LogAnalyzerWorkflow)                    v1.0.0                       
+INFO     Registered skeleton: resume (ResumeSkeleton)      
+                    INFO     Registered skeleton: resume (ResumeSkeleton)      
+                    INFO     Registered workflow: log_analyzer                 
+                             (LogAnalyzerWorkflow) v1.0.0                      
+                    INFO     Registered skeleton: resume (ResumeSkeleton)      
+                    INFO     Registered workflow: log_analyzer                 
+                             (LogAnalyzerWorkflow) v1.0.0                      
+                    INFO     Registered skeleton: resume (ResumeSkeleton)      
+                    INFO     Registered skeleton: speech (SpeechSkeleton)      
+                    INFO     Registered skeleton: speech (SpeechSkeleton)      
+                                       INFO      INFO    Registered workflow: sqlite_query                 
+                              (Registered skeleton: speech SQLiteQueryWorkflow()SpeechSkeleton v1.)0.0      
+                      
+                    INFO     Registered workflow: sqlite_query                 
+                             (SQLiteQueryWorkflow) v1.0.0                      
+                    INFO     Registered skeleton: speech (SpeechSkeleton)                          INFO     Registered 
+workflow: sqlite_query                 
+                             (SQLiteQueryWorkflow) v1.0.0                      
+
+                    INFO     Registered workflow: sqlite_query                 
+                             (SQLiteQueryWorkflow) v1.0.0                      
+                    INFO     Registered skeleton: speech (SpeechSkeleton)      
+                    INFO     Registered workflow: sqlite_query                 
+                             (SQLiteQueryWorkflow)                    v1. INFO     Registered skeleton: announcement   
+              
+0.0                      
+                             (AnnouncementSkeleton)                            
+                    INFO     Registered skeleton: announcement                 
+                             (AnnouncementSkeleton)                            
+                    INFO     Registered skeleton: announcement                 
+                             (AnnouncementSkeleton)                            
+                    INFO     Registered skeleton: announcement                 
+                                                ( AnnouncementSkeletonINFO    )                            
+ Registered workflow: exchange_rate                
+                             (ExchangeRateWorkflow) v1.0.0                     
+                    INFO     Registered workflow: exchange_rate                
+                             (ExchangeRateWorkflow) v1.0.0                     
+                    INFO     Registered skeleton: announcement                 
+                                                ( AnnouncementSkeletonINFO    ) Registered workflow: exchange_rate     
+                                       
+
+                             (ExchangeRateWorkflow) v1.0.0                     
+                    INFO     Registered workflow: exchange_rate                
+                             (ExchangeRateWorkflow) v1.                   0.0                      INFO    
+ Registered skeleton: study_plan                   
+                             (StudyPlanSkeleton)                               
+                    INFO     Registered skeleton: study_plan                   
+                             (StudyPlanSkeleton)                               
+                    INFO     Registered skeleton: study_plan                   
+                             (StudyPlanSkeleton)                               
+                    INFO     Registered workflow: exchange_rate                
+                                                 INFO     Registered skeleton: study_plan                   (
+                             (ExchangeRateWorkflow)StudyPlanSkeleton v1.)                               
+0.0                     
+                    INFO     Registered skeleton: study_plan                   
+                             (StudyPlanSkeleton)                               
+                    INFO     Registered workflow: express_query                
+                             (ExpressQueryWorkflow) v1.0.0                     
+                    INFO     Registered workflow: express_query                                   
+                     INFO              Registered skeleton: book_summary                 (ExpressQueryWorkflow)
+ v1.                             (0.0BookSummarySkeleton                     )
+                             
+                    INFO     Registered skeleton: book_summary                 
+                                                (BookSummarySkeleton )INFO                                 
+ Registered workflow: express_query                
+                             (ExpressQueryWorkflow) v1.0.0                     
+                    INFO     Registered skeleton: book_summary                 
+                             (BookSummarySkeleton)                             
+                    INFO     Registered workflow: express_query                
+                             (ExpressQueryWorkflow) v1.0.0                     
+                    INFO     Registered skeleton: book_summary                 
+                             (BookSummarySkeleton)                             
+                    INFO     Registered workflow: express_query                
+                             (ExpressQueryWorkflow) v1.0.0                     
+                    INFO     Registered skeleton: book_summary                 
+                             (BookSummarySkeleton)                             
+                    INFO     Registered workflow: flight_query                 
+                             (FlightQueryWorkflow) v1.0.0                      
+                                       INFO      Registered workflow: flight_query                 
+                             (INFO    FlightQueryWorkflow )Registered skeleton: course_notes                  v1.
+0.0                                                   
+(CourseNotesSkeleton)                             
+                    INFO     Registered skeleton: course_notes                 
+                             (CourseNotesSkeleton                   ) INFO     Registered workflow: flight_query       
+          
+                             
+                             (FlightQueryWorkflow) v1.0.0                      
+                    INFO     Registered skeleton: course_notes                 
+                             (CourseNotesSkeleton)                             
+                    INFO     Registered workflow: flight_query                 
+                             (FlightQueryWorkflow) v1.0.0                      
+                    INFO     Registered skeleton: course_notes                 
+                             (CourseNotesSkeleton)                             
+                    INFO     Registered workflow: flight_query                 
+                             (FlightQueryWorkflow) v1.0.0                      
+                    INFO     Registered skeleton: course_notes                 
+                             (CourseNotesSkeleton)                             
+                    INFO     Registered skeleton: language_learning            
+                             (LanguageLearningSkeleton)                        
+                                        INFO    INFO     Registered skeleton: language_learning            
+                     Registered workflow: github_repo                  
+                             (         GitHubRepoWorkflow()LanguageLearningSkeleton v1.)0.0                        
+                       
+                    INFO     Registered workflow: github_repo                  
+                             (GitHubRepoWorkflow)                    v1. 0.0INFO                           
+ Registered skeleton: language_learning            
+                             (LanguageLearningSkeleton)                        
+                    INFO     Registered workflow: github_repo                  
+                             (GitHubRepoWorkflow)                    v1. 0.0INFO                           
+ Registered skeleton: language_learning            
+                             (LanguageLearningSkeleton)                        
+                    INFO     Registered workflow: github_repo                  
+                             (GitHubRepoWorkflow) v1.0.0                       
+                    INFO     Registered skeleton: language_learning            
+                             (LanguageLearningSkeleton)                        
+                                        INFO     Registered workflow: github_repo                  
+                             (GitHubRepoWorkflow) v1.INFO    0.0 Registered skeleton: skill_practice               
+                                                    (
+SkillSkeleton)                                   
+                    INFO     Registered skeleton: skill_practice               
+                             (SkillSkeleton)                                   
+                    INFO                        Registered skeleton: skill_practice                
+                             INFO    ( Registered workflow: ip_whois SkillSkeleton()IPWhoisWorkflow                    
+               
+)   
+                             v1.0.0                                            
+                    INFO     Registered workflow: ip_whois (IPWhoisWorkflow)   
+                             v1.0.0                                            
+                    INFO     Registered skeleton: skill_practice               
+                             (SkillSkeleton)                                   
+                    INFO     Registered workflow: ip_whois (IPWhoisWorkflow)   
+                             v1.0.0                                            
+                                       INFO      Registered workflow: ip_whois (IPWhoisWorkflow)   
+INFO                                 v1. 0.0Registered skeleton: skill_practice               
+                             (SkillSkeleton                                            
+)                                   
+[06/19/26 03:24:26] INFO     Registered skeleton: review_session               
+                             (                   ReviewSessionSkeleton)                            INFO     Registered 
+workflow: ip_whois 
+(IPWhoisWorkflow)   
+                    [06/19/26 03:24:26]         v1. 0.0INFO                                                 Registered 
+skeleton: review_session               
+
+                             (ReviewSessionSkeleton)                           
+[06/19/26 03:24:26] INFO     Registered skeleton: review_session               
+                             (ReviewSessionSkeleton)                           
+[06/19/26 03:24:26] INFO     Registered skeleton: review_session               
+                             (ReviewSessionSkeleton)                           
+                    INFO     Registered workflow: news_query                   
+                             (NewsQueryWorkflow) v1.0.0                        
+                    INFO     Registered workflow: news_query                   
+                             (NewsQueryWorkflow) v1.0.0                        
+                    [06/19/26 03:24:26]INFO      Registered workflow: news_query                   
+INFO     Registered skeleton: review_session               
+                                                          ((NewsQueryWorkflow)ReviewSessionSkeleton v1.)0.0            
+            
+                           
+                                       INFO      INFO    Registered skeleton: concept_card                 
+ Registered workflow: news_query                   
+                                                 (         NewsQueryWorkflow()ConceptCardSkeleton)                     
+         v1.
+0.0                        
+                    INFO     Registered skeleton: concept_card                 
+                             (ConceptCardSkeleton)                             
+                    INFO     Registered skeleton: concept_card                 
+                             (ConceptCardSkeleton)                             
+                    INFO     Registered skeleton: concept_card                                    
+                              INFO    ( Registered workflow: news_query                   ConceptCardSkeleton
+)                             
+                             (NewsQueryWorkflow) v1.0.0                        
+                                       INFO     Registered skeleton: concept_card                  
+INFO                         Registered workflow: stock_query                  
+                                      ((ConceptCardSkeletonStockQueryWorkflow))                              v1.
+0.0                       
+                    INFO     Registered workflow: stock_query                  
+                             (StockQueryWorkflow) v1.0.0                       
+                    INFO     Registered skeleton: quick_note                   
+                    INFO     Registered workflow: stock_query                  
+                                                          (QuickNoteSkeleton)(StockQueryWorkflow)                      
+         
+                    INFO     Registered skeleton: quick_note                   
+                             (QuickNoteSkeleton)                               
+ v1.0.0                       
+                    INFO     Registered skeleton: quick_note                   
+                             (QuickNoteSkeleton)                               
+                    INFO     Registered workflow: stock_query                  
+                             (StockQueryWorkflow) v1.0.0                       
+                    INFO     Registered skeleton: quick_note                   
+                             (QuickNoteSkeleton)                               
+                    INFO     Registered workflow: stock_query                  
+                             (StockQueryWorkflow) v1.0.0                       
+                    INFO     Registered skeleton: quick_note                   
+                             (QuickNoteSkeleton)                               
+                    INFO     Registered workflow: weather_query                
+                             (WeatherQueryWorkflow) v1.0.0                     
+                                       INFO      Registered workflow: weather_query                
+INFO                         Registered skeleton: travel_plan_3days            
+                             (         TravelPlan3DaysSkeleton)                         
+(WeatherQueryWorkflow) v1.0.0                     
+                    INFO     Registered skeleton: travel_plan_3days            
+                             (TravelPlan3DaysSkeleton)                         
+                    INFO     Registered workflow: weather_query                
+                             (WeatherQueryWorkflow) v1.0.0                     
+                    INFO     Registered skeleton: travel_plan_3days            
+                             (TravelPlan3DaysSkeleton)                         
+                    INFO     Registered workflow: weather_query                
+                             (WeatherQueryWorkflow) v1.0.0                     
+                    INFO     Registered skeleton: travel_plan_3days            
+                             (TravelPlan3DaysSkeleton)                         
+                    INFO     Registered workflow: weather_query                
+                             (WeatherQueryWorkflow) v1.0.0                     
+                    INFO     Registered skeleton: travel_plan_3days            
+                             (TravelPlan3DaysSkeleton)                         
+                    INFO     Registered skeleton: foodie_map                   
+                             (FoodieMapSkeleton)                               
+                    INFO     Registered skeleton: foodie_map                   
+                             (FoodieMapSkeleton)                               
+                    INFO     Registered skeleton: foodie_map                   
+                             (FoodieMapSkeleton)                               
+                    INFO     Registered skeleton: foodie_map                   
+                                                 INFO    ( Registered workflow: audio_transcribe             
+FoodieMapSkeleton)                                                   
+         (AudioTranscribeWorkflow) v1.0.0                  
+                    INFO     Registered workflow: audio_transcribe             
+                             (AudioTranscribeWorkflow) v1.0.0                  
+                    INFO     Registered workflow: audio_transcribe             
+                             (AudioTranscribeWorkflow) v1.0.0                  
+                    INFO     Registered skeleton: foodie_map                   
+                             (FoodieMapSkeleton)                               
+                    INFO     Registered workflow: audio_transcribe             
+                             (AudioTranscribeWorkflow) v1.0.0                  
+                    INFO     Registered skeleton: city_guide                   
+                             (CityGuideSkeleton)                               
+                    INFO     Registered skeleton: city_guide                   
+                                                 INFO    ( Registered workflow: audio_transcribe             
+CityGuideSkeleton                    )                                        
+(AudioTranscribeWorkflow) v1.0.0                  
+                    INFO     Registered skeleton: city_guide                   
+                             (CityGuideSkeleton)                               
+                    INFO     Registered skeleton: city_guide                                      
+ INFO     Registered workflow: image_ocr (ImageOCRWorkflow                    )          (
+CityGuideSkeleton                    )         v1.0.0                               
+                                            
+                    INFO     Registered workflow: image_ocr (ImageOCRWorkflow) 
+                             v1.0.0                                            
+                    INFO     Registered workflow: image_ocr (ImageOCRWorkflow) 
+                             v1.0.0                                            
+                    INFO     Registered skeleton: city_guide                   
+                             (CityGuideSkeleton)                               
+                    INFO     Registered workflow: image_ocr (ImageOCRWorkflow) 
+                             v1.0.0                                            
+                    INFO     Registered skeleton: evening_summary              
+                             (EveningSummarySkeleton)                          
+                    INFO     Registered skeleton: evening_summary              
+                             (EveningSummarySkeleton)                          
+                    INFO     Registered workflow: image_ocr (ImageOCRWorkflow) 
+                                                 INFO    v1. 0.0Registered skeleton: evening_summary                   
+                                       
+
+                             (EveningSummarySkeleton)                          
+                                        INFO     Registered skeleton: evening_summary              
+                    INFO              Registered workflow: image_unwatermark            
+(                    EveningSummarySkeleton         )(ImageUnwatermarkWorkflow                          
+) v1.0.0                 
+                    INFO     Registered workflow: image_unwatermark            
+                             (ImageUnwatermarkWorkflow) v1.0.0                 
+                    INFO     Registered workflow: image_unwatermark            
+                             (ImageUnwatermarkWorkflow) v1.0.0                 
+                    INFO     Registered skeleton: evening_summary              
+                             (EveningSummarySkeleton)                          
+                    INFO     Registered workflow: image_unwatermark            
+                             (ImageUnwatermarkWorkflow) v1.0.0                 
+                    INFO     Registered skeleton: shopping_list                
+                             (ShoppingListSkeleton)                            
+                    INFO     Registered skeleton: shopping_list                
+                             (ShoppingListSkeleton)                            
+                    INFO     Registered workflow: image_unwatermark            
+                                                 INFO    ( Registered skeleton: shopping_list                
+ImageUnwatermarkWorkflow) v1.                    0.0                          
+(ShoppingListSkeleton)                            
+                    INFO     Registered skeleton: shopping_list                
+                             (ShoppingListSkeleton)                            
+                    INFO     Registered workflow: pdf_merge (PDFMergeWorkflow) 
+                             v1.0.0                                            
+                    INFO     Registered workflow: pdf_merge (PDFMergeWorkflow) 
+                             v1.0.0                                            
+                    INFO     Registered skeleton: shopping_list                
+                             (ShoppingListSkeleton)                            
+                    INFO     Registered workflow: pdf_merge (PDFMergeWorkflow) 
+                             v1.0.0                                            
+                    INFO     Registered skeleton: gift_recommendation          
+                             (GiftRecommendationSkeleton)                      
+                    INFO     Registered skeleton: gift_recommendation          
+                             (                   GiftRecommendationSkeleton )INFO     Registered workflow: pdf_merge   
+                    
+(PDFMergeWorkflow) 
+                             v1.0.0                                            
+                    INFO     Registered skeleton: gift_recommendation          
+                             (GiftRecommendationSkeleton)                      
+                    INFO     Registered skeleton: gift_recommendation          
+                    INFO     Registered workflow: pdf_merge                     (         (PDFMergeWorkflow)GiftRecomme
+ndationSkeleton 
+                             v1.0.0                                            
+)                      
+                    INFO     Registered workflow: pdf_extract                  
+                             (PDFExtractWorkflow) v1.0.0                       
+                    INFO     Registered workflow: pdf_extract                  
+                             (PDFExtractWorkflow) v1.0.0                       
+                    INFO     Registered workflow: pdf_extract                  
+                                                 INFO    ( Registered skeleton: gift_recommendation          
+PDFExtractWorkflow                    ) v1.0.0                                
+(GiftRecommendationSkeleton)                      
+                                        INFO    INFO     Registered workflow: pdf_extract                  
+                     Registered skeleton: health_log                   
+                             (HealthLogSkeleton)                               
+         (PDFExtractWorkflow)                    v1. 0.0INFO                           
+ Registered skeleton: health_log                   
+                             (HealthLogSkeleton)                               
+                    INFO     Registered skeleton: health_log                   
+                             (HealthLogSkeleton)                               
+                    INFO     Registered workflow: pdf_extract                  
+                             (PDFExtractWorkflow) v1.0.0                       
+                    INFO     Registered skeleton: health_log                   
+                             (HealthLogSkeleton)                               
+                    INFO     Registered workflow: ppt_generate                 
+                             (PPTGenerateWorkflow) v1.0.0                      
+                    INFO     Registered workflow: ppt_generate                 
+                             (PPTGenerateWorkflow) v1.0.0                      
+                                        INFO     Registered skeleton: health_log                   
+                    INFO              Registered workflow: ppt_generate                 
+(                    HealthLogSkeleton         )(PPTGenerateWorkflow)                                v1.
+0.0                      
+                    INFO     Registered skeleton: diary (DiarySkeleton)        
+                    INFO     Registered skeleton: diary (DiarySkeleton)        
+                    INFO                        Registered workflow: ppt_generate                 
+ INFO                                  (PPTGenerateWorkflow) v1.Registered skeleton: diary 0.0(                      
+DiarySkeleton)        
+                                        INFO    INFO     Registered skeleton: diary ( Registered workflow: ppt_generate
+                 
+DiarySkeleton                             )(PPTGenerateWorkflow        
+) v1.0.0                      
+                                       INFO      Registered skeleton: diary INFO    ( Registered workflow: text_to_spee
+ch               
+DiarySkeleton                    )         (        
+TextToSpeechWorkflow) v1.0.0                     
+                    INFO     Registered workflow: text_to_speech               
+                             (TextToSpeechWorkflow) v1.0.0                     
+                    INFO     Registered workflow: text_to_speech               
+                             (TextToSpeechWorkflow) v1.0.0                     
+                                        INFO    INFO     Registered skeleton: okr  (Registered workflow: text_to_speech
+               OKRSkeleton
+)                                
+                            ( INFO     TextToSpeechWorkflowRegistered skeleton: okr )( v1.0.0                     
+OKRSkeleton)            
+                    INFO     Registered skeleton: okr (OKRSkeleton)            
+                    INFO     Registered workflow: text_to_speech               
+                             (TextToSpeechWorkflow) v1.0.0                     
+                    INFO     Registered skeleton: okr (OKRSkeleton)            
+                    INFO     Registered skeleton: okr (                   OKRSkeleton INFO     Registered workflow: vid
+eo_to_audio               
+)                                
+         (VideoToAudioWorkflow) v1.0.0                     
+                    INFO     Registered workflow: video_to_audio               
+                             (VideoToAudioWorkflow)                    v1. 0.0INFO                          Registered 
+skeleton: project_proposal             
+                             (
+ProjectProposalSkeleton)                         
+                    INFO     Registered skeleton: project_proposal             
+                             (ProjectProposalSkeleton)                                             
+INFO     Registered workflow: video_to_audio               
+                             (VideoToAudioWorkflow) v1.0.0                     
+                    INFO     Registered skeleton: project_proposal             
+                             (ProjectProposalSkeleton)                         
+                    INFO     Registered workflow: video_to_audio               
+                             (VideoToAudioWorkflow) v1.0.0                     
+                    INFO     Registered skeleton: project_proposal             
+                             (ProjectProposalSkeleton)                         
+                    INFO     Registered workflow: video_to_audio               
+                             (VideoToAudioWorkflow) v1.0.0                     
+                    INFO     Registered skeleton: project_proposal             
+                             (ProjectProposalSkeleton)                         
+                    INFO     Registered skeleton: weekly_report                
+                             (WeeklyReportSkeleton)                            
+                    INFO     Registered skeleton: weekly_report                
+                             (WeeklyReportSkeleton)                            
+                                        INFO    INFO     Registered skeleton: weekly_report                 Registered 
+workflow: video_trim                   
+
+                                                          (VideoTrimWorkflow()WeeklyReportSkeleton v1.)0.0             
+               
+                        
+                    INFO     Registered workflow: video_trim                   
+                             (VideoTrimWorkflow) v1.0.0                        
+                    INFO     Registered workflow: video_trim                   
+                                                ( VideoTrimWorkflowINFO    )  v1.Registered skeleton: weekly_report    
+            0.0
+                        
+                             (WeeklyReportSkeleton)                            
+                    INFO     Registered workflow: video_trim                   
+                             (VideoTrimWorkflow                   )  v1.0.0INFO     Registered skeleton: weekly_report 
+               
+                        
+                             (WeeklyReportSkeleton)                            
+                    INFO     Registered workflow: video_trim                   
+                                        INFO     Registered skeleton: meeting_minutes              
+         (                    VideoTrimWorkflow         )(MeetingMinutesSkeleton)                          
+                    v1. 0.0INFO                             
+Registered skeleton: meeting_minutes              
+                             (MeetingMinutesSkeleton)                          
+                    INFO     Registered skeleton: meeting_minutes              
+                             (MeetingMinutesSkeleton)                          
+                    INFO     Registered workflow: watermark (WatermarkWorkflow)
+                             v1.0.0                                            
+                    INFO     Registered workflow: watermark (WatermarkWorkflow)
+                             v1.                   0.0                                             INFO    
+ Registered skeleton: meeting_minutes              
+                             (MeetingMinutesSkeleton)                          
+                    INFO     Registered workflow: watermark (WatermarkWorkflow)
+                             v1.0.0                                            
+                                        INFO    INFO     Registered workflow: watermark ( WatermarkWorkflowRegistered s
+keleton: meeting_minutes              
+)                    
+                                      v1.(0.0MeetingMinutesSkeleton                                            )
+                          
+                    INFO     Registered skeleton: code_review                  
+                                                 INFO    ( CodeReviewSkeletonRegistered workflow: watermark )          
+                    
+(                   WatermarkWorkflow) 
+INFO                                 v1. Registered skeleton: code_review                  
+0.0                                                                         
+(CodeReviewSkeleton)                              
+                    INFO     Registered skeleton: code_review                  
+                             (CodeReviewSkeleton)                              
+                    INFO     Registered workflow: backup (BackupWorkflow)      
+                             v1.                   0.0                                             INFO     Registered 
+skeleton: code_review                  
+                             (
+CodeReviewSkeleton                   )                              
+ INFO     Registered workflow: backup (BackupWorkflow)      
+                             v1.0.0                                            
+                    INFO     Registered workflow: backup (BackupWorkflow)      
+                             v1.0.0                                            
+                    INFO     Registered skeleton: code_review                  
+                             (CodeReviewSkeleton)                              
+                    INFO     Registered workflow: backup (BackupWorkflow)      
+                             v1.0.0                                            
+                    INFO     Registered skeleton: bug_analysis                 
+                             (BugAnalysisSkeleton)                             
+                    INFO     Registered skeleton: bug_analysis                 
+                             (BugAnalysisSkeleton)                             
+                                       INFO      Registered skeleton: bug_analysis                 INFO    
+                     Registered workflow: backup          ((BugAnalysisSkeleton)BackupWorkflow                         
+    
+)      
+                             v1.0.0                                            
+                    INFO                         Registered skeleton: bug_analysis                 
+                             (BugAnalysisSkeletonINFO    ) Registered workflow: batch_rename                 
+                             
+                             (BatchRenameWorkflow) v1.0.0                      
+                    INFO     Registered workflow: batch_rename                 
+                             (BatchRenameWorkflow) v1.0.0                      
+                    INFO     Registered workflow: batch_rename                 
+                             (BatchRenameWorkflow) v1.0.0                      
+                    INFO     Registered skeleton: bug_analysis                 
+                             (BugAnalysisSkeleton)                             
+                    INFO     Registered workflow: batch_rename                 
+                             (BatchRenameWorkflow) v1.0.0                      
+                    INFO     Registered skeleton: tech_research                
+                             (TechResearchSkeleton)                            
+                    INFO     Registered skeleton: tech_research                
+                             (TechResearchSkeleton)                            
+                    INFO     Registered skeleton: tech_research                
+                             (TechResearchSkeleton)                            
+                    INFO     Registered workflow: batch_rename                 
+                             (BatchRenameWorkflow) v1.0.0                                         
+ INFO     Registered skeleton: tech_research                
+                             (TechResearchSkeleton)                            
+                    INFO     Registered workflow: cron (CronWorkflow) v1.0.0   
+                    INFO     Registered workflow: cron (CronWorkflow) v1.0.0   
+                    INFO     Registered workflow: cron (CronWorkflow) v1.0.0   
+                    INFO     Registered skeleton: tech_research                
+                             (TechResearchSkeleton)                            
+                    INFO     Registered workflow: cron (CronWorkflow) v1.0.0   
+                    INFO     Registered skeleton: ppt_outline                  
+                             (PPTOutlineSkeleton)                              
+                    INFO     Registered skeleton: ppt_outline                  
+                             (PPTOutlineSkeleton)                              
+                                       INFO     INFO     Registered skeleton: ppt_outline                  
+                             (PPTOutlineSkeleton)                              
+ Registered workflow: cron (CronWorkflow) v1.0.0   
+                    INFO     Registered skeleton: ppt_outline                  
+                             (PPTOutlineSkeleton)                              
+                    INFO     Registered workflow: file_organize                
+                             (FileOrganizeWorkflow) v1.0.0                     
+                    INFO     Registered workflow: file_organize                
+                             (FileOrganizeWorkflow) v1.0.0                     
+                    INFO     Registered skeleton: ppt_outline                  
+                             (PPTOutlineSkeleton)                              
+                    INFO     Registered workflow: file_organize                
+                             (FileOrganizeWorkflow) v1.0.0                     
+                    INFO     Registered workflow: file_organize                
+                             (FileOrganizeWorkflow) v1.0.0                     
+                    INFO     Registered workflow: file_organize                
+                             (FileOrganizeWorkflow) v1.0.0                     
+                    INFO     Registered workflow: desktop_organize             
+                             (DesktopOrganizeWorkflow) v1.0.0                  
+                    INFO     Registered workflow: desktop_organize             
+                             (DesktopOrganizeWorkflow) v1.0.0                  
+                    INFO     Registered workflow: desktop_organize             
+                             (DesktopOrganizeWorkflow) v1.0.0                  
+                    INFO     Registered workflow: desktop_organize             
+                             (DesktopOrganizeWorkflow) v1.0.0                  
+                    INFO     Registered workflow: desktop_organize             
+                             (DesktopOrganizeWorkflow) v1.0.0                  
+                    INFO     Registered workflow: email_monitor                
+                             (EmailMonitorWorkflow) v1.0.0                     
+                    INFO     Registered workflow: email_monitor                
+                             (EmailMonitorWorkflow) v1.0.0                     
+                    INFO     Registered workflow: email_monitor                
+                             (EmailMonitorWorkflow) v1.0.0                     
+                    INFO     Registered workflow: email_monitor                
+                             (EmailMonitorWorkflow) v1.0.0                     
+                    INFO     Registered workflow: email_monitor                
+                             (EmailMonitorWorkflow) v1.0.0                     
+                    INFO     Registered workflow: form_fill (FormFillWorkflow) 
+                             v1.0.0                                            
+                    INFO     Registered workflow: form_fill (FormFillWorkflow) 
+                             v1.0.0                                            
+                    INFO     Registered workflow: form_fill (FormFillWorkflow) 
+                             v1.0.0                                            
+                    INFO     Registered workflow: form_fill (FormFillWorkflow) 
+                             v1.0.0                                            
+                    INFO     Registered workflow: form_fill (FormFillWorkflow) 
+                             v1.0.0                                            
+                    INFO     Registered workflow: image_compress               
+                             (ImageCompressWorkflow) v1.0.0                    
+                    INFO     Registered workflow: image_compress               
+                             (ImageCompressWorkflow) v1.0.0                    
+                    INFO     Registered workflow: image_compress               
+                             (ImageCompressWorkflow) v1.0.0                    
+                    INFO     Registered workflow: image_compress               
+                             (ImageCompressWorkflow) v1.0.0                    
+                    INFO     Registered workflow: image_compress               
+                             (ImageCompressWorkflow) v1.0.0                    
+                    INFO     Registered workflow: login (LoginWorkflow) v1.0.0 
+                    INFO     Registered workflow: login (LoginWorkflow) v1.0.0 
+                    INFO     Registered workflow: login (LoginWorkflow) v1.0.0 
+                    INFO     Registered workflow: login (LoginWorkflow) v1.0.0 
+                    INFO     Registered workflow: login (LoginWorkflow) v1.0.0 
+                    INFO     Registered workflow: screenshot_translate         
+                             (ScreenshotTranslateWorkflow) v1.0.0              
+                    INFO     Registered workflow: screenshot_translate         
+                             (ScreenshotTranslateWorkflow) v1.0.0              
+                    INFO     Registered workflow: screenshot_translate         
+                             (ScreenshotTranslateWorkflow) v1.0.0              
+                    INFO     Registered workflow: screenshot_translate         
+                             (ScreenshotTranslateWorkflow) v1.0.0              
+                    INFO     Registered workflow: screenshot_translate         
+                             (ScreenshotTranslateWorkflow) v1.0.0              
+                    INFO     Registered workflow: screen_record_ocr            
+                             (ScreenRecordOCRWorkflow) v1.0.0                  
+                    INFO     Registered workflow: screen_record_ocr            
+                             (ScreenRecordOCRWorkflow) v1.0.0                  
+                    INFO     Registered workflow: screen_record_ocr            
+                             (ScreenRecordOCRWorkflow) v1.0.0                  
+                    INFO     Registered workflow: screen_record_ocr            
+                             (ScreenRecordOCRWorkflow) v1.0.0                  
+                    INFO     Registered workflow: screen_record_ocr            
+                             (ScreenRecordOCRWorkflow) v1.0.0                  
+                    INFO     Registered workflow: web_screenshot               
+                             (WebScreenshotWorkflow) v1.0.0                    
+                    INFO     Registered workflow: web_screenshot               
+                             (WebScreenshotWorkflow) v1.0.0                    
+                    INFO     Registered workflow: web_screenshot               
+                             (WebScreenshotWorkflow) v1.0.0                    
+                    INFO     Registered workflow: web_screenshot               
+                             (WebScreenshotWorkflow) v1.0.0                    
+                    INFO     Registered workflow: web_screenshot               
+                             (WebScreenshotWorkflow) v1.0.0                    
+[96mMG_MGX[0m background     [92m[####################] 100.0%[0m  sync load SLOW(0ms)
+[96mMG_MGX[0m ready          [93m[--------------------]   0.0%[0m  ok
+[96mMG_MGX[0m ready          [92m[####################] 100.0%[0m  ok OK
+  [PASS] test_boot_quick (1337ms, 6 stages)
+[96mMG_MGX[0m init           [93m[--------------------]   0.0%[0m  path/version
+[96mMG_MGX[0m init           [92m[####################] 100.0%[0m  path/version OK
+[96mMG_MGX[0m splash         [93m[--------------------]   0.0%[0m  show splash
+[96mMG_MGX[0m splash         [92m[####################] 100.0%[0m  show splash OK
+[96mMG_MGX[0m core           [93m[--------------------]   0.0%[0m  core registry
+[96mMG_MGX[0m core           [92m[####################] 100.0%[0m  core registry OK
+[96mMG_MGX[0m lazy_ready     [93m[--------------------]   0.0%[0m  66 lazy
+[96mMG_MGX[0m lazy_ready     [92m[####################] 100.0%[0m  66 lazy OK
+[96mMG_MGX[0m background     [93m[--------------------]   0.0%[0m  background load
+[96mMG_MGX[0m background     [92m[####################] 100.0%[0m  background load OK
+[96mMG_MGX[0m ready          [93m[--------------------]   0.0%[0m  ok
+[96mMG_MGX[0m ready          [92m[####################] 100.0%[0m  ok OK
+  [PASS] test_boot_background (3.5049915313720703ms)
+[96mMG_MGX[0m init           [93m[--------------------]   0.0%[0m  path/version
+[96mMG_MGX[0m init           [92m[####################] 100.0%[0m  path/version OK
+[96mMG_MGX[0m splash         [93m[--------------------]   0.0%[0m  show splash
+[96mMG_MGX[0m splash         [92m[####################] 100.0%[0m  show splash OK
+[96mMG_MGX[0m core           [93m[--------------------]   0.0%[0m  core registry
+[96mMG_MGX[0m core           [92m[####################] 100.0%[0m  core registry OK
+[96mMG_MGX[0m lazy_ready     [93m[--------------------]   0.0%[0m  66 lazy
+[96mMG_MGX[0m lazy_ready     [92m[####################] 100.0%[0m  66 lazy OK
+[96mMG_MGX[0m background     [93m[--------------------]   0.0%[0m  sync load
+[96mMG_MGX[0m background     [92m[####################] 100.0%[0m  sync load OK
+[96mMG_MGX[0m ready          [93m[--------------------]   0.0%[0m  ok
+[96mMG_MGX[0m ready          [92m[####################] 100.0%[0m  ok OK
+  [PASS] test_boot_stages
+[96mMG_MGX[0m init           [93m[--------------------]   0.0%[0m  path/version
+[96mMG_MGX[0m init           [92m[####################] 100.0%[0m  path/version OK
+[96mMG_MGX[0m splash         [93m[--------------------]   0.0%[0m  show splash
+[96mMG_MGX[0m splash         [92m[####################] 100.0%[0m  show splash OK
+[96mMG_MGX[0m core           [93m[--------------------]   0.0%[0m  core registry
+[96mMG_MGX[0m core           [92m[####################] 100.0%[0m  core registry OK
+[96mMG_MGX[0m lazy_ready     [93m[--------------------]   0.0%[0m  66 lazy
+[96mMG_MGX[0m lazy_ready     [92m[####################] 100.0%[0m  66 lazy OK
+[96mMG_MGX[0m background     [93m[--------------------]   0.0%[0m  sync load
+[96mMG_MGX[0m background     [92m[####################] 100.0%[0m  sync load OK
+[96mMG_MGX[0m ready          [93m[--------------------]   0.0%[0m  ok
+[96mMG_MGX[0m ready          [92m[####################] 100.0%[0m  ok OK
+  [PASS] test_boot_to_dict
+  [PASS] test_get_lazy
+  [PASS] test_list_lazy_all (66 entries)
+[96mMG_MGX[0m init           [93m[--------------------]   0.0%[0m  test
+[96mMG_MGX[0m init           [92m[####################] 100.0%[0m  test OK
+  [PASS] test_stage_context_manager
+  [PASS] test_critical_module_listed
+
+Total: 15 tests
+[OK] All Boot tests passed

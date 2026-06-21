@@ -1,0 +1,71 @@
+# GitLab CI for MG CI Gateway
+# File: .gitlab-ci.yml
+
+stages:
+  - audit
+  - notify
+
+variables:
+  PYTHONUNBUFFERED: "1"
+  NO_COLOR: "1"
+  PIP_CACHE_DIR: "$CI_PROJECT_DIR/.cache/pip"
+
+cache:
+  paths:
+    - .cache/pip
+
+default:
+  image: python:3.12-slim
+  before_script:
+    - pip install --upgrade pip
+    - pip install pytest httpx faster-whisper || true
+    - pip install pvporcupine || true
+
+mg-ci:
+  stage: audit
+  script:
+    - python scripts/ci_gate.py --min-score ${MIN_SCORE:-80}
+  rules:
+    - if: $CI_PIPELINE_SOURCE == "merge_request_event"
+    - if: $CI_COMMIT_BRANCH == "main"
+    - if: $CI_COMMIT_BRANCH == "develop"
+  artifacts:
+    when: always
+    paths:
+      - outputs/qa_r3/ci_gate.json
+      - outputs/qa_r3/w9_*.json
+    expire_in: 30 days
+  variables:
+    MIN_SCORE: "80"
+
+mg-nightly:
+  stage: audit
+  script:
+    - python scripts/cron_audit.py
+    - python scripts/render_dashboard.py
+  rules:
+    - if: $CI_PIPELINE_SOURCE == "schedule"
+  artifacts:
+    paths:
+      - outputs/qa_r3/history/
+      - outputs/qa_r3/dashboard.html
+    expire_in: 90 days
+
+notify-failure:
+  stage: notify
+  script:
+    - |
+      if [ -f outputs/qa_r3/ci_gate.json ]; then
+        SCORE=$(python -c "import json; r=json.load(open('outputs/qa_r3/ci_gate.json')); print(r['overall_score'])")
+        PASS=$(python -c "import json; r=json.load(open('outputs/qa_r3/ci_gate.json')); print(r['overall_pass'])")
+        if [ "$PASS" = "False" ]; then
+          echo "CI failed with score $SCORE - sending notification"
+          python scripts/notify.py --platform all --score $SCORE --output outputs/qa_r3/ci_gate.json
+        else
+          echo "CI passed with score $SCORE"
+        fi
+      fi
+  rules:
+    - if: $CI_PIPELINE_SOURCE == "merge_request_event"
+    - if: $CI_COMMIT_BRANCH == "main"
+  allow_failure: true

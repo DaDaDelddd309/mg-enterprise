@@ -1,0 +1,28 @@
+﻿============================================================
+MG W76 v2 真 RAG (ONNX 真 embedding)
+============================================================
+  [onnx-embedder] loaded 520 tensors
+  [onnx-embedder] projection shape: (1024, 1280)
+
+[1] 加 3 个文档 (真 embedding):
+python.exe : Traceback (most recent call last):
+所在位置 行:7 字符: 1
++ & $py mg\rag_v2.py 2>&1 | Out-File -Encoding utf8 D:\MG_MGX\outputs\w ...
++ ~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Traceback (most recent call last)::String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  File "D:\MG_MGX\mg\rag_v2.py", line 320, in <module>
+    demo()
+  File "D:\MG_MGX\mg\rag_v2.py", line 282, in demo
+    n = rag.add_document(d["text"], d["id"])
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MG_MGX\mg\rag_v2.py", line 188, in add_document
+    emb = self.embedder.embed_text(chunk.text)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MG_MGX\mg\rag_v2.py", line 94, in embed_text
+    proj = self.proj @ vec[:self.proj.shape[1]] if len(vec) < self.proj.shape[1] else self.proj @ vec[:self.proj.shape[
+1]]
+           ~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~
+ValueError: matmul: Input operand 1 has a mismatch in its core dimension 0, with gufunc signature (n?,k),(k,m?)->(n?,m?
+) (size 1024 is different from 1280)

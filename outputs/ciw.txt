@@ -1,0 +1,42 @@
+﻿python.exe : Traceback (most recent call last):
+所在位置 行:7 字符: 1
++ & $py -c "
++ ~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Traceback (most recent call last)::String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  File "<string>", line 6, in <module>
+  File "D:\MG_MGX\tests\test_ci_infra.py", line 49, in test_ci_gate_score_weights
+    assert r.overall_pass is True
+           ^^^^^^^^^^^^^^^^^^^^^^
+AssertionError
+============================================================
+MG CI 网关 - W15 (8 stage)
+============================================================
+
+[SKIP] aegis
+
+[SKIP] cross
+
+[SKIP] tianji
+
+[SKIP] llm_review
+
+[SKIP] bandit
+
+[SKIP] trivy
+
+[SKIP] autofix
+
+>>> CROSS_SCAN
+  [FAIL] score=0/100, 330ms
+
+[SKIP] regression
+
+============================================================
+OVERALL: 100/100  (FAIL)
+Threshold: 80
+Total: 330ms
+============================================================
+
+Report: D:\MG_MGX\outputs\qa_r3\ci_gate.json

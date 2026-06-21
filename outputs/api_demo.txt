@@ -1,0 +1,48 @@
+﻿============================================================
+MG W204 E2E 绔埌绔?- 閲戣瀺璐锋鍦烘櫙
+============================================================
+
+[Step 1] 鐧诲綍
+  鉁?鐧诲綍: user_id=0e8390a83bfb1815, token=388 chars
+
+[Step 2] 涓氬姟瑙勫垯瀹氫箟 (W127 DSL)
+  鉁?瀹氫箟 3 瑙勫垯
+
+[Step 3] 琛ㄥ崟濉啓 + 涓氬姟璇勪及 (W112 + W116 + W118)
+  鉁?涓氬姟鍐崇瓥: auto_approve (rule=R_VIP)
+  鉁?璇佹嵁閾? 3 steps, valid=True
+
+[Step 4] 缃戠珯婕傜Щ妫€娴?(W153 DOM Tree Diff)
+  鉁?婕傜Щ妫€娴? sim=0.9485, verdict=minor_change
+
+[Step 5] 鎸佷箙鍖?(W134)
+  鉁?鎸佷箙鍖? status=success, fields=6, rules=2
+
+[Step 6] 鐩戞帶 + 鍛婅 (W126 + W182)
+  鉁?Prometheus: 50 璇锋眰宸茶褰?
+  鉁?鍛婅: 1 娲昏穬
+
+[Step 7] 鍘嬫祴 (W205)
+  鉁?1000 璇锋眰: P50=50.0ms, P95=58.0ms, P99=61.2ms
+
+[Step 8] 璇佹嵁閾句笂閾?(W193 PoW)
+  鉁?Block #1: hash=008c64ca033a6358, nonce=82
+
+============================================================
+E2E 鍏ㄩ摼璺湡璺戦€?鉁?
+============================================================
+{
+  "login": "ok",
+  "decision": "auto_approve",
+  "evidence_steps": 3,
+  "evidence_valid": true,
+  "drift_similarity": 0.9485,
+  "prometheus_exported": true,
+  "blockchain_block": 1,
+  "blockchain_chain_valid": true
+}
+
+
+[FastAPI app] 鍚姩鏂瑰紡:
+  uvicorn mg.api.app:app --reload --port 8080
+  OpenAPI 鏂囨。: http://localhost:8080/docs

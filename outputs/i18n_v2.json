@@ -1,0 +1,325 @@
+{
+  "languages": {
+    "zh": {
+      "name": "中文",
+      "native": "中文",
+      "flag": "🇨🇳"
+    },
+    "en": {
+      "name": "English",
+      "native": "English",
+      "flag": "🇺🇸"
+    },
+    "ja": {
+      "name": "Japanese",
+      "native": "日本語",
+      "flag": "🇯🇵"
+    },
+    "ko": {
+      "name": "Korean",
+      "native": "한국어",
+      "flag": "🇰🇷"
+    },
+    "es": {
+      "name": "Spanish",
+      "native": "Español",
+      "flag": "🇪🇸"
+    }
+  },
+  "skeletons": {
+    "trip_plan_3days": {
+      "zh": "3 日游行程规划",
+      "en": "3-Day Trip Plan",
+      "ja": "3日間の旅行プラン",
+      "ko": "3일 여행 계획",
+      "es": "Plan de Viaje de 3 Días"
+    },
+    "wechat_article": {
+      "zh": "微信公众号文章",
+      "en": "WeChat Article",
+      "ja": "WeChat 記事",
+      "ko": "WeChat 기사",
+      "es": "Artículo de WeChat"
+    },
+    "douyin_script": {
+      "zh": "抖音短视频脚本",
+      "en": "Douyin Short Video Script",
+      "ja": "抖音ショートビデオスクリプト",
+      "ko": "抖音 단편 비디오 대본",
+      "es": "Guión de Video Corto Douyin"
+    },
+    "course_outline": {
+      "zh": "课程大纲",
+      "en": "Course Outline",
+      "ja": "コース概要",
+      "ko": "강의 개요",
+      "es": "Esquema del Curso"
+    },
+    "ticket_create": {
+      "zh": "工单创建",
+      "en": "Create Ticket",
+      "ja": "チケット作成",
+      "ko": "티켓 생성",
+      "es": "Crear Ticket"
+    },
+    "menu_recommend": {
+      "zh": "菜单推荐",
+      "en": "Menu Recommendation",
+      "ja": "メニューのおすすめ",
+      "ko": "메뉴 추천",
+      "es": "Recomendación de Menú"
+    },
+    "rag_query": {
+      "zh": "知识库检索",
+      "en": "Knowledge Base Query",
+      "ja": "ナレッジベース検索",
+      "ko": "지식 베이스 검색",
+      "es": "Consulta de Base de Conocimientos"
+    },
+    "data_viz": {
+      "zh": "数据可视化",
+      "en": "Data Visualization",
+      "ja": "データ可視化",
+      "ko": "데이터 시각화",
+      "es": "Visualización de Datos"
+    },
+    "form_fill": {
+      "zh": "表单填写",
+      "en": "Form Fill",
+      "ja": "フォーム入力",
+      "ko": "양식 작성",
+      "es": "Rellenar Formulario"
+    },
+    "notification": {
+      "zh": "通知",
+      "en": "Notification",
+      "ja": "通知",
+      "ko": "알림",
+      "es": "Notificación"
+    },
+    "code_review": {
+      "zh": "代码审查",
+      "en": "Code Review",
+      "ja": "コードレビュー",
+      "ko": "코드 리뷰",
+      "es": "Revisión de Código"
+    },
+    "bug_analysis": {
+      "zh": "Bug 分析",
+      "en": "Bug Analysis",
+      "ja": "バグ分析",
+      "ko": "버그 분석",
+      "es": "Análisis de Bugs"
+    },
+    "tech_research": {
+      "zh": "技术调研",
+      "en": "Tech Research",
+      "ja": "技術調査",
+      "ko": "기술 조사",
+      "es": "Investigación Técnica"
+    },
+    "ppt_outline": {
+      "zh": "PPT 大纲",
+      "en": "PPT Outline",
+      "ja": "PPT 概要",
+      "ko": "PPT 개요",
+      "es": "Esquema PPT"
+    },
+    "novel_outline": {
+      "zh": "小说大纲",
+      "en": "Novel Outline",
+      "ja": "小説概要",
+      "ko": "소설 개요",
+      "es": "Esquema de Novela"
+    },
+    "short_video_script": {
+      "zh": "短视频脚本",
+      "en": "Short Video Script",
+      "ja": "ショートビデオスクリプト",
+      "ko": "단편 비디오 대본",
+      "es": "Guión de Video Corto"
+    },
+    "social_media_post": {
+      "zh": "社交媒体帖子",
+      "en": "Social Media Post",
+      "ja": "ソーシャルメディア投稿",
+      "ko": "소셜 미디어 게시물",
+      "es": "Publicación en Redes Sociales"
+    },
+    "marketing_copy": {
+      "zh": "营销文案",
+      "en": "Marketing Copy",
+      "ja": "マーケティングコピー",
+      "ko": "마케팅 카피",
+      "es": "Copia de Marketing"
+    },
+    "email": {
+      "zh": "邮件",
+      "en": "Email",
+      "ja": "メール",
+      "ko": "이메일",
+      "es": "Correo Electrónico"
+    },
+    "resume": {
+      "zh": "简历",
+      "en": "Resume",
+      "ja": "履歴書",
+      "ko": "이력서",
+      "es": "Currículum"
+    },
+    "speech": {
+      "zh": "演讲稿",
+      "en": "Speech",
+      "ja": "スピーチ",
+      "ko": "연설",
+      "es": "Discurso"
+    },
+    "announcement": {
+      "zh": "公告",
+      "en": "Announcement",
+      "ja": "お知らせ",
+      "ko": "공지",
+      "es": "Anuncio"
+    },
+    "study_plan": {
+      "zh": "学习计划",
+      "en": "Study Plan",
+      "ja": "学習計画",
+      "ko": "학습 계획",
+      "es": "Plan de Estudio"
+    },
+    "book_summary": {
+      "zh": "书籍摘要",
+      "en": "Book Summary",
+      "ja": "書籍要約",
+      "ko": "도서 요약",
+      "es": "Resumen del Libro"
+    },
+    "course_notes": {
+      "zh": "课堂笔记",
+      "en": "Course Notes",
+      "ja": "講義ノート",
+      "ko": "강의 노트",
+      "es": "Notas del Curso"
+    },
+    "language_learning": {
+      "zh": "语言学习",
+      "en": "Language Learning",
+      "ja": "語学学習",
+      "ko": "언어 학습",
+      "es": "Aprendizaje de Idiomas"
+    },
+    "skill_practice": {
+      "zh": "技能练习",
+      "en": "Skill Practice",
+      "ja": "スキル練習",
+      "ko": "기술 연습",
+      "es": "Práctica de Habilidades"
+    },
+    "review_session": {
+      "zh": "复习",
+      "en": "Review Session",
+      "ja": "復習セッション",
+      "ko": "복습 세션",
+      "es": "Sesión de Revisión"
+    },
+    "concept_card": {
+      "zh": "概念卡片",
+      "en": "Concept Card",
+      "ja": "コンセプトカード",
+      "ko": "개념 카드",
+      "es": "Tarjeta de Concepto"
+    },
+    "quick_note": {
+      "zh": "速记",
+      "en": "Quick Note",
+      "ja": "クイックノート",
+      "ko": "빠른 메모",
+      "es": "Nota Rápida"
+    },
+    "travel_plan_3days": {
+      "zh": "3 日游",
+      "en": "3-Day Travel",
+      "ja": "3 日間の旅行",
+      "ko": "3일 여행",
+      "es": "Viaje de 3 Días"
+    },
+    "foodie_map": {
+      "zh": "美食地图",
+      "en": "Foodie Map",
+      "ja": "グルメマップ",
+      "ko": "미식 지도",
+      "es": "Mapa Gastronómico"
+    },
+    "city_guide": {
+      "zh": "城市攻略",
+      "en": "City Guide",
+      "ja": "都市ガイド",
+      "ko": "도시 가이드",
+      "es": "Guía de la Ciudad"
+    },
+    "evening_summary": {
+      "zh": "晚间总结",
+      "en": "Evening Summary",
+      "ja": "夕方のまとめ",
+      "ko": "저녁 요약",
+      "es": "Resumen Nocturno"
+    },
+    "shopping_list": {
+      "zh": "购物清单",
+      "en": "Shopping List",
+      "ja": "買い物リスト",
+      "ko": "쇼핑 목록",
+      "es": "Lista de Compras"
+    },
+    "gift_recommendation": {
+      "zh": "礼物推荐",
+      "en": "Gift Recommendation",
+      "ja": "ギフトおすすめ",
+      "ko": "선물 추천",
+      "es": "Recomendación de Regalos"
+    },
+    "health_log": {
+      "zh": "健康日志",
+      "en": "Health Log",
+      "ja": "健康ログ",
+      "ko": "건강 기록",
+      "es": "Registro de Salud"
+    },
+    "diary": {
+      "zh": "日记",
+      "en": "Diary",
+      "ja": "日記",
+      "ko": "일기",
+      "es": "Diario"
+    },
+    "okr": {
+      "zh": "OKR",
+      "en": "OKR",
+      "ja": "OKR",
+      "ko": "OKR",
+      "es": "OKR"
+    },
+    "project_proposal": {
+      "zh": "项目提案",
+      "en": "Project Proposal",
+      "ja": "プロジェクト提案",
+      "ko": "프로젝트 제안",
+      "es": "Propuesta de Proyecto"
+    },
+    "weekly_report": {
+      "zh": "周报",
+      "en": "Weekly Report",
+      "ja": "週報",
+      "ko": "주간 보고서",
+      "es": "Informe Semanal"
+    },
+    "meeting_minutes": {
+      "zh": "会议纪要",
+      "en": "Meeting Minutes",
+      "ja": "議事録",
+      "ko": "회의록",
+      "es": "Actas de Reunión"
+    }
+  }
+}

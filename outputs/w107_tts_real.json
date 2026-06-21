@@ -1,0 +1,117 @@
+{
+  "ts": 1781854205.5883958,
+  "weights": [
+    {
+      "name": "s1bert25hz-2kh-longer-epoch=68e-step=50232.ckpt",
+      "desc": "SoVITS s1 BERT 25Hz 2kh longer",
+      "expected": "F:\\AI_Voice_Models\\GPT-SoVITS\\GPT-SoVITS-v2pro-20250604\\GPT_SoVITS\\pretrained_models\\s1bert25hz-2kh-longer-epoch=68e-step=50232.ckpt",
+      "exists": true,
+      "size_mb": 147.91,
+      "header_hex": "504b0304000008080000000000000000",
+      "format": "ZIP/pickle (PyTorch .ckpt/.bin)"
+    },
+    {
+      "name": "s1v3.ckpt",
+      "desc": "SoVITS s1 v3",
+      "expected": "F:\\AI_Voice_Models\\GPT-SoVITS\\GPT-SoVITS-v2pro-20250604\\GPT_SoVITS\\pretrained_models\\s1v3.ckpt",
+      "exists": true,
+      "size_mb": 148.09,
+      "header_hex": "504b0304000008080000000000000000",
+      "format": "ZIP/pickle (PyTorch .ckpt/.bin)"
+    },
+    {
+      "name": "chinese-hubert-base/pytorch_model.bin",
+      "desc": "Chinese Hubert base",
+      "expected": "F:\\AI_Voice_Models\\GPT-SoVITS\\GPT-SoVITS-v2pro-20250604\\GPT_SoVITS\\pretrained_models\\chinese-hubert-base\\pytorch_model.bin",
+      "exists": true,
+      "size_mb": 180.06,
+      "header_hex": "504b0304000008080000000000000000",
+      "format": "ZIP/pickle (PyTorch .ckpt/.bin)"
+    },
+    {
+      "name": "chinese-roberta-wwm-ext-large/pytorch_model.bin",
+      "desc": "Chinese RoBERTa wwm ext large",
+      "expected": "F:\\AI_Voice_Models\\GPT-SoVITS\\GPT-SoVITS-v2pro-20250604\\GPT_SoVITS\\pretrained_models\\chinese-roberta-wwm-ext-large\\pytorch_model.bin",
+      "exists": true,
+      "size_mb": 621.06,
+      "header_hex": "504b0304000008080000000000000000",
+      "format": "ZIP/pickle (PyTorch .ckpt/.bin)"
+    },
+    {
+      "name": "fast_langdetect/lid.176.bin",
+      "desc": "Fast language detection 176 langs",
+      "expected": "F:\\AI_Voice_Models\\GPT-SoVITS\\GPT-SoVITS-v2pro-20250604\\GPT_SoVITS\\pretrained_models\\fast_langdetect\\lid.176.bin",
+      "exists": true,
+      "size_mb": 125.19,
+      "header_hex": "ba164f2f0c0000001000000005000000",
+      "format": "unknown (magic: ba164f2f0c000000)"
+    },
+    {
+      "name": "s2D488k.pth",
+      "desc": "SoVITS s2 488k",
+      "expected": "F:\\AI_Voice_Models\\GPT-SoVITS\\GPT-SoVITS-v2pro-20250604\\GPT_SoVITS\\pretrained_models\\s2D488k.pth",
+      "exists": true,
+      "size_mb": 89.2,
+      "header_hex": "504b0304000008080000000000000000",
+      "format": "ZIP/pickle (PyTorch .ckpt/.bin)"
+    },
+    {
+      "name": "VR-DeEchoAggressive.pth",
+      "desc": "UVR5 audio separation",
+      "exists": true,
+      "size_mb": 60.72
+    },
+    {
+      "name": "VR-DeEchoDeReverb.pth",
+      "desc": "UVR5 audio separation",
+      "exists": true,
+      "size_mb": 106.74
+    },
+    {
+      "name": "VR-DeEchoNormal.pth",
+      "desc": "UVR5 audio separation",
+      "exists": true,
+      "size_mb": 60.72
+    },
+    {
+      "name": "onnx_dereverb_By_FoxJoy/vocals.onnx",
+      "desc": "UVR5 audio separation",
+      "exists": true,
+      "size_mb": 63.69
+    }
+  ],
+  "local_module": {
+    "local_path": "D:\\AI_Voice_Clone\\GPT-SoVITS-v3lora-20250228",
+    "subdirs": [
+      "cc_output",
+      "cc_samples",
+      "data",
+      "dataset",
+      "Docker",
+      "docs",
+      "GPT_SoVITS",
+      "GPT_weights",
+      "GPT_weights_v2",
+      "GPT_weights_v3",
+      "logs",
+      "logs_cc_improved",
+      "logs_cc_improved_v2",
+      "logs_s2_v2_lora_8",
+      "output",
+      "runtime",
+      "SoVITS_weights",
+      "SoVITS_weights_v2",
+      "SoVITS_weights_v3",
+      "TEMP",
+      "tools",
+      "__pycache__"
+    ],
+    "GPT_SoVITS_exists": true,
+    "GPT_SoVITS_files": 356,
+    "SoVITS_weights_exists": true,
+    "SoVITS_weights_files": 0,
+    "tools_exists": true,
+    "tools_files": 158
+  },
+  "honest_conclusion": "F 盘真 GPT-SoVITS-v2pro 全套 6 权重 (~6GB total), 真推理需 GPU. W72 v2 pyttsx3 SAPI 是 16GB 物理下的真可用中文 TTS."
+}

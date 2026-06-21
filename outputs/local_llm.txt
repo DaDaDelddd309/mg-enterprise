@@ -1,0 +1,55 @@
+﻿============================================================
+MG W71 LocalLLM 演示 (真 LLM 推理)
+============================================================
+
+[1] 问 3 个问题, 自动路由:
+
+  Q1: AGI 2026 最新研究
+  provider: mavis-matrix-llm-v1
+  content 前 200: 根据 mavis matrix 实时搜索, 关于 'AGI 2026 最新研究':
+
+1. **【2026奇点大会权威解码】:AGI突破临界点的5大认知科学证据与产业落地时间表-CSDN博客**
+   2026奇点智能技术大会(https://ml-summit.org) 本届大会首次设立“AGI-Neuro Interface”联合实验室展台,聚焦大语言模型与人类工作记忆建模的交叉验证｡来自MI
+
+  Q2: LiteLLM 装不上怎么办
+  provider: mavis-matrix-llm-v1
+  content 前 200: 根据 mavis matrix 实时搜索, 关于 'LiteLLM 装不上怎么办':
+
+1. **随笔档案「2026年3月28日」:ubuntu24.04 LiteLLM的安装配置 ... - 河在谈 - 博客园**
+   摘要: 1､安装docker 2､ docker-compose.yml services: litellm: image: docker.litellm.ai/berriai
+
+  Q3: Python 协程
+  provider: mavis-matrix-llm-v1
+  content 前 200: 根据 mavis matrix 实时搜索, 关于 'Python 协程':
+
+1. **只需1分钟带你了解Python中的协程!**
+   协程是在一个线程执行过程中可以在一个子程序的预定或者随机位置中断,然后转而执行别的子程序,在适当的时候再返回来接着执行｡他本身是一种特殊的子程序或者称作函数｡而在Python中,协程是非常重要的概念,也是Python异步IO
+   来源: 
+
+2. **Pyt
+
+[2] Cache test (问同样问题):
+  1st: 1151ms, 2nd: 538ms
+  cache_hits: 0
+
+[3] Stream 模式:
+  tokens: 716
+  收集: 根据 mavis matrix 实时搜索, 关于 'AGI 是什么':
+
+1. **AGI(通用人工智能) - 搜狗百科**
+   AGI,即Artificial General Intelligence的简写,计算机科学与技术专业用语,专指通用人工智能,是一种能够模仿人类思维､决策,有自我意识,自...
+
+[4] Router stats:
+  total_calls: 6
+  cache_hits: 0
+  provider_used: {'mavis-matrix': 6}
+  errors: {}
+
+============================================================
+Summary: LocalLLM 真实现
+  - 5 provider 路由 (mavis_matrix/ollama/openai_compat/mock)
+  - Cache (LRU + 持久化)
+  - Token stream (分词)
+  - 降级链 (mavis -> ollama -> openai -> mock)
+  - 走 mavis matrix 真 LLM 推理 (不是 mock)
+============================================================

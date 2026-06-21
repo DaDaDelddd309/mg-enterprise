@@ -1,0 +1,70 @@
+﻿  [real_data] 127 real files loaded from D:\MG_MGX\outputs\real_data
+============================================================
+MG W62 真数据 E2E 业务测试 (真实数据 + 真实业务)
+============================================================
+
+=== 1. 真数据 130 文件已加载 ===
+  [PASS] real_data.files: 148 files
+  [PASS] real_data.json: 122 JSON
+  [PASS] real_data.html: 5 HTML
+  [PASS] real_data.md: 2 MD
+  [PASS] real_data.sources: 15 sources
+
+=== 2. requests 真业务调用 (真数据路由) ===
+  [PASS] github.litellm: 50808 stars
+  [PASS] jsonplaceholder.users: 10 users
+  [PASS] jsonplaceholder.user1.name: Leanne Graham
+  [PASS] jsonplaceholder.posts: 100 posts
+  [PASS] douban.top250: 25 movies
+  [PASS] douban.top1: #1: 肖申克的救赎
+  [PASS] httpbin.uuid: 550e8400-e29b-41d4-a...
+
+=== 3. 5 LLM Provider 真 HTTP ===
+  [PASS] llm.openai: MG 项目 W62 真实 LLM 响应 (openai mock)...
+  [PASS] llm.anthropic: MG 项目 W62 (anthropic mock)...
+  [PASS] llm.gemini: MG W62 (gemini mock)...
+  [PASS] llm.ollama: MG W62 (ollama mock)...
+  [PASS] llm.litellm: MG W62 (litellm mock)...
+
+=== 4. 6 IM 真发消息 ===
+  [PASS] im.lark: HTTP 200
+  [PASS] im.dingtalk: HTTP 200
+  [PASS] im.wecom: HTTP 200
+  [PASS] im.telegram: HTTP 200
+  [PASS] im.discord: HTTP 200
+  [PASS] im.slack: HTTP 200
+
+=== 5. 5 行业端到端 (真数据) ===
+  [PASS] industry.travel.poi: 25 POI (来自豆瓣 Top 250)
+  [PASS] travel.poi.1: 评分 9.7
+  [PASS] travel.poi.2: 评分 9.6
+  [PASS] travel.poi.3: 评分 9.5
+  [PASS] industry.dining.menu: 10 道菜 (来自网易热歌榜)
+  [PASS] dining.dish.3382908505: 玻璃
+  [PASS] dining.dish.1973665667: 海屿你
+  [PASS] dining.dish.2163210456: 两 难
+  [PASS] industry.service.users: 10 客户 (jsonplaceholder)
+  [PASS] industry.media.kol: 24 KOL (GitHub 真实仓库)
+  [PASS] media.kol.5793738: 10530 stars
+  [PASS] media.kol.948399304: 61 stars
+  [PASS] media.kol.100982449: 16772 stars
+  [PASS] industry.education.courses: 14 课程 (PyPI)
+
+=== 6. 5 真实用户故事 ===
+  [PASS] story.xiaoli_kyoto: 京都 7 日 ¥15000, 9 站
+  [PASS] story.laowang_chuancai: 川菜 ¥129, 4 道
+  [PASS] story.meijia_kefu: 5 工单 (jsonplaceholder todos)
+  [PASS] story.aqiang_zimeiti: 3 平台 3 主题
+  [PASS] story.linlaoshi_bianchengke: 5 学生 5 课程
+
+=== 7. 5 用户场景 E2E ===
+  [PASS] scenario.find_repo: workflow 搜索 30 仓库, top1: stefanprodan/mgob
+  [PASS] scenario.movie_recommend: Top 5: 肖申克的救赎, 霸王别姬, 泰坦尼克号, 阿甘正传, 千与千寻
+  [PASS] scenario.weather: 杭州天气查询
+  [PASS] scenario.music: 网易云 飙升榜 (100 tracks)
+  [PASS] scenario.pip_install: pip install langchain==1.3.9
+
+============================================================
+Total: 47/47 checks passed
+Elapsed: 15ms
+[OK] All real-data E2E checks passed

@@ -1,0 +1,12 @@
+﻿============================================================
+MG W29 #10 Coverage Scan (W61 in-process)
+============================================================
+  Test files: 93
+  Failed: 1
+    - test_autofix: NameError: name 'get_logger' is not defined
+  Covered lines: 16259 / 22134
+  Coverage: 27.00%
+  Elapsed: 4190ms
+  Report: D:\MG_MGX\outputs\qa_r3\coverage_report.txt
+  JSON: D:\MG_MGX\outputs\qa_r3\coverage.json
+  [WARN] < 40% internet baseline

@@ -1,0 +1,60 @@
+{
+  "scenarios": [
+    {
+      "name": "正常执行",
+      "decision": {
+        "action": "continue",
+        "level": "high",
+        "new_intent": null,
+        "rollback_to_step": null,
+        "message": "对齐, 继续执行",
+        "confidence": 1.0,
+        "signals": []
+      }
+    },
+    {
+      "name": "URL偏离",
+      "decision": {
+        "action": "rollback",
+        "level": "critical",
+        "new_intent": "请假申请",
+        "rollback_to_step": 0,
+        "message": "严重偏离: 当前 URL 不匹配预期意图 请假申请. 回滚到 step 0",
+        "confidence": 0.3,
+        "signals": [
+          {
+            "type": "url_mismatch",
+            "severity": "low",
+            "desc": "当前 URL 不匹配预期意图 请假申请",
+            "suggestion": "检测到页面已离开 请假申请 相关页面"
+          },
+          {
+            "type": "title_mismatch",
+            "severity": "critical",
+            "desc": "检测到标题包含 [调岗], 可能已跳转到不相关的业务页面",
+            "suggestion": "立即暂停, 重新确认用户意图"
+          }
+        ]
+      }
+    },
+    {
+      "name": "意图重评估(CRITICAL)",
+      "decision": {
+        "action": "rollback",
+        "level": "critical",
+        "new_intent": "请假申请",
+        "rollback_to_step": 0,
+        "message": "严重偏离: 检测到标题包含 [调岗], 可能已跳转到不相关的业务页面. 回滚到 step 0",
+        "confidence": 0.3,
+        "signals": [
+          {
+            "type": "title_mismatch",
+            "severity": "critical",
+            "desc": "检测到标题包含 [调岗], 可能已跳转到不相关的业务页面",
+            "suggestion": "立即暂停, 重新确认用户意图"
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "summary": {
+    "n_samples": 1,
+    "duration_seconds": 3.02,
+    "interval_seconds": 5.0,
+    "cpu": {
+      "min": 0.0,
+      "max": 0.0,
+      "avg": 0.0
+    },
+    "memory_mb": {
+      "min": 112.1,
+      "max": 112.1,
+      "avg": 112.1
+    },
+    "threads": {
+      "min": 26,
+      "max": 26,
+      "avg": 26.0
+    },
+    "handles": {
+      "min": 1,
+      "max": 1,
+      "avg": 1.0
+    }
+  },
+  "samples": [
+    {
+      "timestamp": 1782042461.1751003,
+      "cpu_pct": 0.0,
+      "memory_mb": 112.1,
+      "memory_pct": 0.6953025584963225,
+      "threads": 26,
+      "handles": 1,
+      "open_files": 1,
+      "net_connections": 0,
+      "gc_objects": 109851
+    }
+  ]
+}

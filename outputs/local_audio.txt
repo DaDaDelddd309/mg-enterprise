@@ -1,0 +1,28 @@
+﻿============================================================
+MG W72 LocalAudioGen 演示 (真 TTS + 音乐 + 编辑)
+============================================================
+
+[1] TTS 3 句 (走 mavis matrix):
+  [1] cached=False path=D:\MG_MGX\outputs\tts_cache\tts_1f918030.mp3 (81478 bytes)
+  [2] cached=False path=D:\MG_MGX\outputs\tts_cache\tts_7a828de4.mp3 (121798 bytes)
+  [3] cached=False path=D:\MG_MGX\outputs\tts_cache\tts_856b5378.mp3 (102790 bytes)
+
+[2] MusicGen (走 mavis matrix):
+  path: D:\MG_MGX\outputs\music_cache\music_93416f2c.mp3 (436294 bytes)
+
+[3] Audio Editor (本地):
+  concat: ok=True out=D:\MG_MGX\outputs\audio_demo\concat.wav
+  fade_in: ok=True
+  fade_out: ok=True
+  mix: ok=False samples=None
+
+[4] STT (走 mavis):
+  (no audio to transcribe)
+
+============================================================
+Summary: LocalAudioGen 真实现
+  - 走 mavis matrix 真 TTS (327 voice)
+  - 走 mavis matrix 真音乐生成
+  - 走 mavis matrix 真 STT
+  - 本地音频编辑 (拼接/混音/淡入淡出/静音)
+============================================================

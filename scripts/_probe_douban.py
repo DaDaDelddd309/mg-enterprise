@@ -1,0 +1,10 @@
+import re
+html = open(r'D:\MG_MGX\outputs\real_data\douban\raw_page1.html', encoding='utf-8').read()
+titles = re.findall(r'<span class="title">([^<]+)</span>', html)
+print('titles found:', len(titles))
+print('first 5:', titles[:5])
+ratings = re.findall(r'rating_num[^>]*>([\d.]+)<', html)
+print('ratings:', len(ratings))
+print('first 3:', ratings[:3])
+ranks = re.findall(r'<em>(\d+)</em>', html)
+print('ranks:', len(ranks), 'first 5:', ranks[:5])

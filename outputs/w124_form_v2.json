@@ -1,0 +1,32 @@
+{
+  "intent_recognition": {
+    "我想请3天假, 从6月20到22号": "请假申请",
+    "报销5000元发票": "费用报销",
+    "登录系统": "登录流程",
+    "查一下快递到哪了": "订单查询",
+    "提交一个客服工单": "客服工单"
+  },
+  "site_a_mapping": {
+    "business_intent": "请假申请",
+    "site_fingerprint": "1f53117391e265ff2e2a902f7d32728a...",
+    "confidence": 0.6667,
+    "mapping_strategy": "label_name_placeholder",
+    "elapsed_ms": 0.5461,
+    "fields_mapped": 0,
+    "fields_total": 4,
+    "unmapped": [
+      "days",
+      "agent"
+    ]
+  },
+  "site_b_mapping": {
+    "business_intent": "请假申请",
+    "site_fingerprint": "2d7fd7190c6a5d02efd0f3568d387e2c...",
+    "confidence": 1.0,
+    "mapping_strategy": "label_name_placeholder",
+    "elapsed_ms": 0.5164,
+    "fields_mapped": 0,
+    "fields_total": 6,
+    "unmapped": []
+  }
+}

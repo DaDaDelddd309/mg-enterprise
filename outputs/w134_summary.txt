@@ -1,0 +1,55 @@
+﻿============================================================
+MG W134 鈥?鐪熸寔涔呭寲灞?(SQLAlchemy 2.0 ORM)
+============================================================
+
+[1] 鐪熻縼绉?(create_all 7 琛?:
+  鍒涘缓琛? ['audit_logs', 'evidence', 'forms', 'rules', 'runs', 'tasks', 'users']
+    audit_logs: 9 鍒?
+    evidence: 10 鍒?
+    forms: 7 鍒?
+    rules: 12 鍒?
+    runs: 13 鍒?
+    tasks: 14 鍒?
+    users: 9 鍒?
+
+[2] 鐪?CRUD User:
+  CREATE: alice id=37b804346da87391, roles=admin
+  CREATE: bob id=4c372b6a67e6ab10, roles=operator
+  READ by id: alice, email=alice@example.com
+  READ by username: bob, roles=operator
+  LIST tenant=acme: 2 users
+  UPDATE: alice roles=admin,operator
+  DELETE: bob deleted=True
+  鍓╀綑: 1 users
+
+[3] 鐪?CRUD Run:
+  CREATE: run_id=run_001, scenario=loan_application, status=running
+  UPDATE: status=success, fields=5, duration=123.45ms, finished_at=2026-06-20 21:47:50.579127
+  LIST status=success: 1 runs
+
+[4] 鐪?CRUD Rule:
+  CREATE R_VIP: priority=100, confidence=0.95
+  CREATE R_HIGH_AMOUNT: priority=90
+  LIST: 2 rules (鎸?priority 闄嶅簭)
+    R_VIP: VIP 鑷姩鎵瑰噯 (priority=100, enabled=True)
+    R_HIGH_AMOUNT: 楂橀闇€鎷呬繚 (priority=90, enabled=True)
+
+[5] 鐪?CRUD Evidence:
+  APPEND: 3 鏉?evidence
+  LIST run_001: 3 鏉?
+    [1] init/step1 hash=20724c50d4a5
+    [2] init/step2 hash=fb5bf0e5713f
+    [3] init/step3 hash=20a653621350
+
+[6] 鐪?CRUD AuditLog:
+  APPEND: 3 鏉?audit, LIST: 3 鏉?
+    [3] alice -> user.create (user:carol)
+    [2] bob -> form.execute (form:e2e_onboarding)
+    [1] alice -> config.update (config:upload_limit)
+  QUERY actor=alice: 2 鏉?
+
+[7] 鎸佷箙鍖栭獙璇?(閲嶅紑 session 鏌?:
+  閲嶅惎鍚庢煡 alice: alice, roles=admin,operator
+
+鎶ュ憡: D:\MG_MGX\outputs\w134_persistence.json
+DB: D:/MG_MGX/outputs/w134_demo.db (163840 bytes)

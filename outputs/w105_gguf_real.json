@@ -1,0 +1,47 @@
+{
+  "ts": 1781852021.011466,
+  "physical_ram_gb": 16,
+  "models_tested": [
+    {
+      "name": "Phi-3.5-mini-Q4_K_M",
+      "path": "D:/models/Phi-3.5-mini-instruct-Q4_K_M.gguf",
+      "size_mb": 2282.4,
+      "ok": false,
+      "returncode": 1,
+      "elapsed_s": 0.12,
+      "output": "Loading model... \nFailed to load the model",
+      "stderr_tail": "ggml_backend_cpu_buffer_type_alloc_buffer: failed to allocate buffer of size 1090162560\nalloc_tensor_range: failed to allocate CPU buffer of size 1090162560\nllama_model_load: error loading model: unable to allocate CPU buffer\nllama_model_load_from_file_impl: failed to load model"
+    },
+    {
+      "name": "Sorah-Llama-3.2-3B-Q4",
+      "path": "F:/LM_Studio_Models/mradermacher/Sorah-Llama-3.2-3B-Instruct-GGUF/Sorah-Llama-3.2-3B-Instruct.Q4_K_S.gguf",
+      "size_mb": 1838.9,
+      "ok": false,
+      "returncode": 1,
+      "elapsed_s": 0.71,
+      "output": "Loading model... \nFailed to load the model",
+      "stderr_tail": "ggml_backend_cpu_buffer_type_alloc_buffer: failed to allocate buffer of size 1535901696\nalloc_tensor_range: failed to allocate CPU_REPACK buffer of size 1535901696\nllama_model_load: error loading model: unable to allocate CPU_REPACK buffer\nllama_model_load_from_file_impl: failed to load model"
+    },
+    {
+      "name": "MiniMax-M2-THRIFT-i1",
+      "path": "F:/LM_Studio_Models/mradermacher/MiniMax-M2-THRIFT-i1-GGUF/MiniMax-M2-THRIFT.imatrix.gguf",
+      "size_mb": 353.3,
+      "ok": false,
+      "returncode": 1,
+      "elapsed_s": 0.06,
+      "output": "Loading model... \nFailed to load the model",
+      "stderr_tail": "llama_model_load: error loading model: error loading model architecture: unknown model architecture: ''\nllama_model_load_from_file_impl: failed to load model\ncommon_fit_params: encountered an error while trying to fit params to free device memory: failed to load model"
+    },
+    {
+      "name": "ZhiXin-0.5B-GGUF",
+      "path": "F:/AI-Models/CC-Voice/models/ZhiXin-0.5B-GGUF.gguf",
+      "size_mb": 468.6,
+      "ok": false,
+      "returncode": 1,
+      "elapsed_s": 0.57,
+      "output": "Loading model... \nFailed to load the model",
+      "stderr_tail": "ggml_backend_cpu_buffer_type_alloc_buffer: failed to allocate buffer of size 456034816\nalloc_tensor_range: failed to allocate CPU buffer of size 456034816\nllama_model_load: error loading model: unable to allocate CPU buffer\nllama_model_load_from_file_impl: failed to load model"
+    }
+  ],
+  "honest_conclusion": "16GB 物理跑 2.28GB+ GGUF 真推理, 内存不够. 小模型 (<500MB) 可以跑, 大模型 (1.8GB+) 真推理失败."
+}

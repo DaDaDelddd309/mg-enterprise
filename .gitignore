@@ -1,0 +1,122 @@
+# ============================================================
+# MG Enterprise - .gitignore
+# ============================================================
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+*.egg
+dist/
+build/
+.eggs/
+*.whl
+
+# Tests / Coverage
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+coverage.xml
+*.cover
+.tox/
+.nox/
+.mypy_cache/
+.ruff_cache/
+.pyright_cache/
+
+# Virtual envs
+venv/
+env/
+.venv/
+ENV/
+.python-version
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*.sublime-project
+*.sublime-workspace
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Environment
+.env
+.env.local
+.envrc
+*.local
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Runtime
+outputs/crash/
+outputs/*.db
+outputs/*.sqlite
+outputs/*.sqlite3
+outputs/api_mq.jsonl
+outputs/w132_logs/
+outputs/w134_demo.db
+outputs/w177_mq_test.jsonl
+outputs/w195_test.png
+
+# Docker
+Dockerfile.*
+docker-compose*.override.yml
+.docker/
+
+# OS
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# Large models
+*.gguf
+*.bin
+*.safetensors
+*.pt
+*.pth
+*.onnx
+*.pkl
+*.h5
+*.hdf5
+*.pbf
+
+# Media
+*.mp4
+*.avi
+*.mov
+*.mp3
+*.wav
+*.flac
+
+# Test artifacts
+playwright-report/
+test-results/
+allure-results/
+.coverage
+
+# Backups
+*.bak
+*.backup
+*.old
+
+# IDE specific
+*.iml
+.idea/workspace.xml
+.vscode/settings.json
+
+# Generated docs
+docs/_build/
+site/

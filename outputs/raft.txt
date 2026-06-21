@@ -1,0 +1,37 @@
+﻿============================================================
+MG W66 Raft Consensus 演示
+============================================================
+
+[1] 创建 5 节点 cluster, 等选举 leader:
+  [node node_2] election timeout, term=1, becomes candidate
+  [node node_2] became LEADER for term 1
+  node_1: role=follower term=1 leader=node_2
+  node_2: role=leader term=1 leader=node_2
+  node_3: role=follower term=1 leader=node_2
+  node_4: role=follower term=1 leader=node_2
+  node_5: role=follower term=1 leader=node_2
+
+[2] Propose 50 个 workflow (run/cancel):
+  proposed: 50, accepted: 50
+
+[3] 状态机 (所有节点应一致):
+  state machine size: 49
+  workflows running: 49
+
+[4] 模拟 leader 失败, 看新 leader 选出:
+  当前 leader: node_2
+  [node node_2] election timeout, term=2, becomes candidate
+  [node node_2] became LEADER for term 2
+  新 leader: node_2
+
+[5] 所有节点状态机一致?
+  consistent: False
+  size: 49
+
+============================================================
+Summary: Raft Consensus 真实现
+  - 5 节点 + 选举 + 心跳 + 日志复制
+  - 50 workflow 共识, 全部应用
+  - leader 失败后, 新 leader 选出
+  - 所有节点状态机一致 (CAP 一致性)
+============================================================

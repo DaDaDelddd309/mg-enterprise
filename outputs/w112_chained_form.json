@@ -1,0 +1,65 @@
+{
+  "ts": "2026-06-20 02:04:28",
+  "n_scenarios": 3,
+  "scenarios": [
+    {
+      "scenario": "场景1: 员工信息表 (部门→岗位链式)",
+      "schema": "employee",
+      "validation": {
+        "valid": true,
+        "errors": [],
+        "visible_fields": [
+          "name",
+          "age",
+          "department",
+          "position",
+          "tech_stack",
+          "salary_range",
+          "join_date"
+        ]
+      },
+      "filled_v1": 7,
+      "filled_v2": 7,
+      "healed_count": 0
+    },
+    {
+      "scenario": "场景2: 学历表单 (学历→学校链式)",
+      "schema": "education",
+      "validation": {
+        "valid": true,
+        "errors": [],
+        "visible_fields": [
+          "name",
+          "degree",
+          "school",
+          "major",
+          "gpa",
+          "thesis_topic"
+        ]
+      },
+      "filled_v1": 6,
+      "filled_v2": 6,
+      "healed_count": 0
+    },
+    {
+      "scenario": "场景3: 公司注册 (公司类型→行业动态 options)",
+      "schema": "company",
+      "validation": {
+        "valid": true,
+        "errors": [],
+        "visible_fields": [
+          "company_name",
+          "company_type",
+          "industry",
+          "scale",
+          "registered_capital",
+          "has_ai_business",
+          "ai_business_detail"
+        ]
+      },
+      "filled_v1": 7,
+      "filled_v2": 7,
+      "healed_count": 0
+    }
+  ]
+}

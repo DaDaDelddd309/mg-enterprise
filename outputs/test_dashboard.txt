@@ -1,0 +1,23 @@
+﻿============================================================
+MG W16 Dashboard Tests
+============================================================
+  [PASS] test_health_status_enum
+  [PASS] test_project_ci_health
+  [PASS] test_load_project_ok
+  [PASS] test_load_project_not_found
+  [PASS] test_load_project_corrupted
+  [PASS] test_dashboard_summary_compute
+  [PASS] test_load_dashboard_explicit
+  [PASS] test_discover_projects
+  [PASS] test_render_html_minimal
+  [PASS] test_render_html_empty
+  [PASS] test_render_html_all_states
+  [PASS] test_render_cross_alert_below_threshold
+  [PASS] test_render_cross_alert_no_alert
+  [PASS] test_render_cross_alert_warning_level
+  [PASS] test_to_dict_roundtrip
+  [PASS] test_render_html_includes_css
+  [PASS] test_render_html_stages_with_fail
+
+Total: 17 tests
+[OK] All Dashboard tests passed

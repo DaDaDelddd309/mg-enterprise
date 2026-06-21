@@ -1,0 +1,30 @@
+﻿============================================================
+MG W61 renderers + persona (23 测试)
+============================================================
+  [OK] renderers.base: Base + Context
+  [OK] renderers.html: HTMLRenderer
+  [OK] renderers.json: JSONRenderer + render
+  [OK] renderers.markdown: MarkdownRenderer
+  [OK] renderers.rich: RichRenderer
+  [OK] renderers.text: TextRenderer
+  [OK] renderers.map: MapRenderer
+  [OK] renderers.dispatcher: render + save
+  [OK] renderer dispatch: render({x:1}, json)
+  [OK] persona.base: Base + Context
+  [OK] persona.classic: 11 personas
+  [OK] persona: WarmSeniorPersona
+  [OK] persona: ProGuidePersona
+  [OK] persona: TechGeekPersona
+  [OK] persona: FoodiePersona
+  [OK] persona: TravelExpertPersona
+  [OK] persona: FitnessCoachPersona
+  [OK] persona: CodeMentorPersona
+  [OK] persona: CreativeWriterPersona
+  [OK] persona: BusinessAnalystPersona
+  [OK] persona: SarcasticDevPersona
+  [OK] persona.registry: PersonaRegistry
+  [OK] persona.renderer: PersonaRenderer
+  [OK] persona: PersonaContext fields=['task_result']
+
+Total: 24 tests
+[OK] All W61 renderers + persona tests passed

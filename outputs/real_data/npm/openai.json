@@ -1,0 +1,8 @@
+{
+  "name": "openai",
+  "version": "6.44.0",
+  "description": "The official TypeScript library for the OpenAI API",
+  "homepage": "https://github.com/openai/openai-node#readme",
+  "license": "Apache-2.0",
+  "deps_count": 0
+}

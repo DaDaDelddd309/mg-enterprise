@@ -1,0 +1,85 @@
+﻿============================================================
+MG W209 鐪熷穿婧冩仮澶嶆紨缁?
+============================================================
+
+[婕旂粌 oom]
+  宕╂簝绫诲瀷: oom
+  鎻忚堪: 鍐呭瓨鑰楀敖
+  閿欒: 鏃犳硶鍒嗛厤 1000MB (妯℃嫙 OOM)
+  鎭㈠:
+    [鉁揮 detect: 妫€娴嬪埌 oom 宕╂簝 (51.0ms)
+    [鉁揮 isolate: 閲婃斁鍐呭瓨, 鎷掔粷鏂颁换鍔?(50.98ms)
+    [鉁揮 restart: 閲嶅惎 oom 鐩稿叧缁勪欢 (100.9ms)
+    [鉁揮 verify: 鏃犳湇鍔¤繍琛?(dev 妯″紡, 閫氳繃) (1108.2ms)
+    [鉁揮 notify: 閫氱煡 oncall (severity: critical) (20.19ms)
+  鎭㈠鎬昏€楁椂: 1331.27ms
+  鍐呭瓨宸? 0.0MB
+
+[婕旂粌 io_error]
+  宕╂簝绫诲瀷: io_error
+  鎻忚堪: 纾佺洏 I/O 閿欒
+  閿欒: [Errno 2] No such file or directory: 'D:/fake/missing'
+  鎭㈠:
+    [鉁揮 detect: 妫€娴嬪埌 io_error 宕╂簝 (51.09ms)
+    [鉁揮 isolate: 鍒囨崲鍒板浠界洏 (50.18ms)
+    [鉁揮 restart: 閲嶅惎 io_error 鐩稿叧缁勪欢 (100.32ms)
+    [鉁揮 verify: 鏃犳湇鍔¤繍琛?(dev 妯″紡, 閫氳繃) (1108.23ms)
+    [鉁揮 notify: 閫氱煡 oncall (severity: warning) (21.18ms)
+  鎭㈠鎬昏€楁椂: 1331.0ms
+  鍐呭瓨宸? 0.26MB
+
+[婕旂粌 timeout]
+  宕╂簝绫诲瀷: timeout
+  鎻忚堪: 澶栭儴鏈嶅姟瓒呮椂
+  閿欒: timed out
+  鎭㈠:
+    [鉁揮 detect: 妫€娴嬪埌 timeout 宕╂簝 (51.02ms)
+    [鉁揮 isolate: 鏂繛澶栭儴鏈嶅姟 (50.97ms)
+    [鉁揮 restart: 閲嶅惎 timeout 鐩稿叧缁勪欢 (100.25ms)
+    [鉁揮 verify: 鏃犳湇鍔¤繍琛?(dev 妯″紡, 閫氳繃) (1115.55ms)
+    [鉁揮 notify: 閫氱煡 oncall (severity: warning) (21.0ms)
+  鎭㈠鎬昏€楁椂: 1338.79ms
+  鍐呭瓨宸? 0.01MB
+
+[婕旂粌 db_lost]
+  宕╂簝绫诲瀷: db_lost
+  鎻忚堪: 鏁版嵁搴撹繛鎺ヤ涪澶?
+  閿欒: unable to open database file
+  鎭㈠:
+    [鉁揮 detect: 妫€娴嬪埌 db_lost 宕╂簝 (51.38ms)
+    [鉁揮 isolate: 鍒囨崲鍒颁粠搴?(50.19ms)
+    [鉁揮 restart: 閲嶅惎 db_lost 鐩稿叧缁勪欢 (100.11ms)
+    [鉁揮 verify: 鏃犳湇鍔¤繍琛?(dev 妯″紡, 閫氳繃) (1116.52ms)
+    [鉁揮 notify: 閫氱煡 oncall (severity: critical) (21.0ms)
+  鎭㈠鎬昏€楁椂: 1339.2ms
+  鍐呭瓨宸? 0.38MB
+
+[婕旂粌 config_corrupt]
+  宕╂簝绫诲瀷: config_corrupt
+  鎻忚堪: 閰嶇疆鏂囦欢鎹熷潖
+  閿欒: 'utf-8' codec can't decode byte 0xff in position 0: invalid start byte
+  鎭㈠:
+    [鉁揮 detect: 妫€娴嬪埌 config_corrupt 宕╂簝 (51.64ms)
+    [鉁揮 isolate: 鍥炴粴鍒颁笂娆″ソ閰嶇疆 (50.91ms)
+    [鉁揮 restart: 閲嶅惎 config_corrupt 鐩稿叧缁勪欢 (100.65ms)
+    [鉁揮 verify: 鏃犳湇鍔¤繍琛?(dev 妯″紡, 閫氳繃) (1114.75ms)
+    [鉁揮 notify: 閫氱煡 oncall (severity: warning) (21.0ms)
+  鎭㈠鎬昏€楁椂: 1338.95ms
+  鍐呭瓨宸? 0.01MB
+
+[婕旂粌 cascading]
+  宕╂簝绫诲瀷: cascading
+  鎻忚堪: 涓嬫父鏈嶅姟鍏ㄩ儴涓嶅彲杈?
+  閿欒: [{'service': 'postgres', 'crash_id': 'inject_timeout_1782048422', 'crash_type': 'timeout', 'description': '澶栭儴鏈嶅姟瓒呮椂', 'error': 'timed out', 'detail': '10.255.255.1:5432 (512ms)', 'injected': True, 'ts': '2026-06-21T13:27:02.235944+00:00'}, {'service': 'redis', 'crash_id': 'inject_timeout_1782048422', 'crash_type': 'timeout', 'description': '澶栭儴鏈嶅姟瓒呮椂', 'error': 'timed out', 'detail': '10.255.255.1:6379 (515ms)', 'injected': True, 'ts': '2026-06-21T13:27:02.750658+00:00'}, {'service': 'lm_studio', 'crash_id': 'inject_timeout_1782048423', 'crash_type': 'timeout', 'description': '澶栭儴鏈嶅姟瓒呮椂', 'error': 'timed out', 'detail': '10.255.255.1:1234 (513ms)', 'injected': True, 'ts': '2026-06-21T13:27:03.264030+00:00'}]
+  涓嬫父鏈嶅姟鎸? 3/3
+  鎭㈠:
+    [鉁揮 detect: 妫€娴嬪埌 cascading 宕╂簝 (51.24ms)
+    [鉁揮 isolate: 鍚姩闅旂妯″紡 (50.36ms)
+    [鉁揮 restart: 閲嶅惎 cascading 鐩稿叧缁勪欢 (100.96ms)
+    [鉁揮 verify: 鏃犳湇鍔¤繍琛?(dev 妯″紡, 閫氳繃) (1106.45ms)
+    [鉁揮 notify: 閫氱煡 oncall (severity: critical) (20.34ms)
+  鎭㈠鎬昏€楁椂: 1329.3500000000001ms
+  鍐呭瓨宸? 0.01MB
+
+鎶ュ憡: D:\MG_MGX\outputs\w209\w209_report.json
+  婕旂粌: 6, 鎴愬姛: 6, 骞冲潎鎭㈠: 1334.76ms

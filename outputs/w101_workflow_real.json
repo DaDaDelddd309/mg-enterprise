@@ -1,0 +1,934 @@
+{
+  "ts": 1781854197.8576128,
+  "n_total": 50,
+  "n_step1_ok": 29,
+  "n_all_ok": 16,
+  "n_partial": 13,
+  "err_types": {
+    "OperatorError": 23,
+    "KeyError": 3,
+    "MemoryError": 1,
+    "InvalidFileException": 1,
+    "JSONDecodeError": 1,
+    "RuntimeError": 1,
+    "error": 2,
+    "PdfStreamError": 1,
+    "AssertionError": 1
+  },
+  "results": [
+    {
+      "name": "bilibili_video",
+      "n_steps": 2,
+      "step_results": [
+        {
+          "name": "fetch_view",
+          "ok": true,
+          "output_type": "dict"
+        },
+        {
+          "name": "format_output",
+          "ok": true,
+          "output_type": "dict"
+        }
+      ],
+      "first_step_ok": true,
+      "all_ok": true
+    },
+    {
+      "name": "douban",
+      "n_steps": 3,
+      "step_results": [
+        {
+          "name": "fetch_item",
+          "ok": true,
+          "output_type": "dict"
+        },
+        {
+          "name": "parse_item",
+          "ok": true,
+          "output_type": "dict"
+        },
+        {
+          "name": "format_output",
+          "ok": true,
+          "output_type": "dict"
+        }
+      ],
+      "first_step_ok": true,
+      "all_ok": true
+    },
+    {
+      "name": "douyin",
+      "n_steps": 3,
+      "step_results": [
+        {
+          "name": "extract_video_id",
+          "ok": true,
+          "output_type": "dict"
+        },
+        {
+          "name": "fetch_video",
+          "ok": false,
+          "error_type": "OperatorError",
+          "error": "[WORKFLOW_INVALID_INPUT(3005)] Douyin requires video_id and login cookie (stealt"
+        }
+      ],
+      "first_step_ok": true,
+      "all_ok": false
+    },
+    {
+      "name": "douyin_hot",
+      "n_steps": 2,
+      "step_results": [
+        {
+          "name": "fetch_hot",
+          "ok": true,
+          "output_type": "dict"
+        },
+        {
+          "name": "format_output",
+          "ok": true,
+          "output_type": "dict"
+        }
+      ],
+      "first_step_ok": true,
+      "all_ok": true
+    },
+    {
+      "name": "wechat_article",
+      "n_steps": 2,
+      "step_results": [
+        {
+          "name": "fetch_article",
+          "ok": false,
+          "error_type": "OperatorError",
+          "error": "[WORKFLOW_INVALID_INPUT(3005)] Invalid WeChat URL: 'https://example.com/test'"
+        }
+      ],
+      "first_step_ok": false,
+      "all_ok": false
+    },
+    {
+      "name": "wechat_mp_list",
+      "n_steps": 3,
+      "step_results": [
+        {
+          "name": "search",
+          "ok": false,
+          "error_type": "KeyError",
+          "error": "'page'"
+        }
+      ],
+      "first_step_ok": false,
+      "all_ok": false
+    },
+    {
+      "name": "weibo_hot",
+      "n_steps": 2,
+      "step_results": [
+        {
+          "name": "fetch_hot",
+          "ok": true,
+          "output_type": "dict"
+        },
+        {
+          "name": "format_output",
+          "ok": true,
+          "output_type": "dict"
+        }
+      ],
+      "first_step_ok": true,
+      "all_ok": true
+    },
+    {
+      "name": "xiaohongshu",
+      "n_steps": 3,
+      "step_results": [
+        {
+          "name": "extract_note_id",
+          "ok": false,
+          "error_type": "OperatorError",
+          "error": "[WORKFLOW_INVALID_INPUT(3005)] Cannot extract note_id from URL: 'https://example"
+        }
+      ],
+      "first_step_ok": false,
+      "all_ok": false
+    },
+    {
+      "name": "youtube_subtitle",
+      "n_steps": 3,
+      "step_results": [
+        {
+          "name": "fetch_meta",
+          "ok": false,
+          "error_type": "OperatorError",
+          "error": "[WORKFLOW_EXECUTION_FAILED(3003)] Fetch YouTube failed: <urlopen error timed out"
+        }
+      ],
+      "first_step_ok": false,
+      "all_ok": false
+    },
+    {
+      "name": "zhihu",
+      "n_steps": 2,
+      "step_results": [
+        {
+          "name": "fetch_content",
+          "ok": false,
+          "error_type": "OperatorError",
+          "error": "[WORKFLOW_INVALID_INPUT(3005)] Unknown type: 'movie'. Use question/answer/articl"
+        }
+      ],
+      "first_step_ok": false,
+      "all_ok": false
+    },
+    {
+      "name": "csv_merge",
+      "n_steps": 4,
+      "step_results": [
+        {
+          "name": "validate",
+          "ok": true,
+          "output_type": "dict"
+        },
+        {
+          "name": "read_all",
+          "ok": true,
+          "output_type": "dict"
+        },
+        {
+          "name": "merge",
+          "ok": true,
+          "output_type": "dict"
+        },
+        {
+          "name": "format_output",
+          "ok": true,
+          "output_type": "dict"
+        }
+      ],
+      "first_step_ok": true,
+      "all_ok": true
+    },
+    {
+      "name": "csv_stats",
+      "n_steps": 3,
+      "step_results": [
+        {
+          "name": "load",
+          "ok": true,
+          "output_type": "dict"
+        },
+        {
+          "name": "summarize",
+          "ok": true,
+          "output_type": "dict"
+        },
+        {
+          "name": "format_output",
+          "ok": true,
+          "output_type": "dict"
+        }
+      ],
+      "first_step_ok": true,
+      "all_ok": true
+    },
+    {
+      "name": "data_viz",
+      "n_steps": 2,
+      "step_results": [
+        {
+          "name": "plot",
+          "ok": false,
+          "error_type": "MemoryError",
+          "error": "bad allocation"
+        }
+      ],
+      "first_step_ok": false,
+      "all_ok": false
+    },
+    {
+      "name": "disk_analyzer",
+      "n_steps": 2,
+      "step_results": [
+        {
+          "name": "analyze",
+          "ok": true,
+          "output_type": "dict"
+        },
+        {
+          "name": "format_output",
+          "ok": true,
+          "output_type": "dict"
+        }
+      ],
+      "first_step_ok": true,
+      "all_ok": true
+    },
+    {
+      "name": "duplicate_finder",
+      "n_steps": 4,
+      "step_results": [
+        {
+          "name": "scan",
+          "ok": true,
+          "output_type": "dict"
+        },
+        {
+          "name": "compute_hashes",
+          "ok": true,
+          "output_type": "dict"
+        },
+        {
+          "name": "build_groups",
+          "ok": true,
+          "output_type": "dict"
+        },
+        {
+          "name": "format_output",
+          "ok": true,
+          "output_type": "dict"
+        }
+      ],
+      "first_step_ok": true,
+      "all_ok": true
+    },
+    {
+      "name": "excel_process",
+      "n_steps": 3,
+      "step_results": [
+        {
+          "name": "load",
+          "ok": false,
+          "error_type": "InvalidFileException",
+          "error": "openpyxl does not support .csv file format, please check you can open it with Ex"
+        }
+      ],
+      "first_step_ok": false,
+      "all_ok": false
+    },
+    {
+      "name": "json_to_table",
+      "n_steps": 3,
+      "step_results": [
+        {
+          "name": "load",
+          "ok": false,
+          "error_type": "JSONDecodeError",
+          "error": "Unexpected UTF-8 BOM (decode using utf-8-sig): line 1 column 1 (char 0)"
+        }
+      ],
+      "first_step_ok": false,
+      "all_ok": false
+    },
+    {
+      "name": "large_file_scanner",
+      "n_steps": 3,
+      "step_results": [
+        {
+          "name": "scan",
+          "ok": true,
+          "output_type": "dict"
+        },
+        {
+          "name": "summarize",
+          "ok": true,
+          "output_type": "dict"
+        },
+        {
+          "name": "format_output",
+          "ok": true,
+          "output_type": "dict"
+        }
+      ],
+      "first_step_ok": true,
+      "all_ok": true
+    },
+    {
+      "name": "log_analyzer",
+      "n_steps": 4,
+      "step_results": [
+        {
+          "name": "load",
+          "ok": true,
+          "output_type": "dict"
+        },
+        {
+          "name": "analyze",
+          "ok": true,
+          "output_type": "dict"
+        },
+        {
+          "name": "llm_summary",
+          "ok": true,
+          "output_type": "dict"
+        },
+        {
+          "name": "format_output",
+          "ok": true,
+          "output_type": "dict"
+        }
+      ],
+      "first_step_ok": true,
+      "all_ok": true
+    },
+    {
+      "name": "sqlite_query",
+      "n_steps": 3,
+      "step_results": [
+        {
+          "name": "execute",
+          "ok": false,
+          "error_type": "OperatorError",
+          "error": "[WORKFLOW_INVALID_INPUT(3005)] DB not found: D:\\MG_MGX\\tests\\data\\sample.db"
+        }
+      ],
+      "first_step_ok": false,
+      "all_ok": false
+    },
+    {
+      "name": "exchange_rate",
+      "n_steps": 3,
+      "step_results": [
+        {
+          "name": "fetch_rates",
+          "ok": true,
+          "output_type": "dict"
+        },
+        {
+          "name": "parse_target",
+          "ok": false,
+          "error_type": "OperatorError",
+          "error": "[WORKFLOW_INVALID_INPUT(3005)] Currency not found: 'USD'. Available: []..."
+        }
+      ],
+      "first_step_ok": true,
+      "all_ok": false
+    },
+    {
+      "name": "express_query",
+      "n_steps": 3,
+      "step_results": [
+        {
+          "name": "detect_company",
+          "ok": true,
+          "output_type": "dict"
+        },
+        {
+          "name": "fetch_traces",
+          "ok": true,
+          "output_type": "dict"
+        },
+        {
+          "name": "format_output",
+          "ok": true,
+          "output_type": "dict"
+        }
+      ],
+      "first_step_ok": true,
+      "all_ok": true
+    },
+    {
+      "name": "flight_query",
+      "n_steps": 3,
+      "step_results": [
+        {
+          "name": "fetch_flights",
+          "ok": false,
+          "error_type": "OperatorError",
+          "error": "[WORKFLOW_EXECUTION_FAILED(3003)] Fetch flight failed: HTTP Error 432: "
+        }
+      ],
+      "first_step_ok": false,
+      "all_ok": false
+    },
+    {
+      "name": "github_repo",
+      "n_steps": 2,
+      "step_results": [
+        {
+          "name": "fetch_repo",
+          "ok": true,
+          "output_type": "dict"
+        },
+        {
+          "name": "format_output",
+          "ok": true,
+          "output_type": "dict"
+        }
+      ],
+      "first_step_ok": true,
+      "all_ok": true
+    },
+    {
+      "name": "ip_whois",
+      "n_steps": 3,
+      "step_results": [
+        {
+          "name": "resolve_ip",
+          "ok": true,
+          "output_type": "dict"
+        },
+        {
+          "name": "query_ip",
+          "ok": true,
+          "output_type": "dict"
+        },
+        {
+          "name": "format_output",
+          "ok": true,
+          "output_type": "dict"
+        }
+      ],
+      "first_step_ok": true,
+      "all_ok": true
+    },
+    {
+      "name": "news_query",
+      "n_steps": 3,
+      "step_results": [
+        {
+          "name": "fetch_rss",
+          "ok": false,
+          "error_type": "OperatorError",
+          "error": "[WORKFLOW_EXECUTION_FAILED(3003)] Fetch news RSS failed: HTTP Error 404: Not Fou"
+        }
+      ],
+      "first_step_ok": false,
+      "all_ok": false
+    },
+    {
+      "name": "stock_query",
+      "n_steps": 3,
+      "step_results": [
+        {
+          "name": "resolve_market",
+          "ok": true,
+          "output_type": "dict"
+        },
+        {
+          "name": "fetch_quote",
+          "ok": false,
+          "error_type": "OperatorError",
+          "error": "[WORKFLOW_EXECUTION_FAILED(3003)] Fetch stock failed: Remote end closed connecti"
+        }
+      ],
+      "first_step_ok": true,
+      "all_ok": false
+    },
+    {
+      "name": "weather_query",
+      "n_steps": 3,
+      "step_results": [
+        {
+          "name": "lookup_city_code",
+          "ok": false,
+          "error_type": "OperatorError",
+          "error": "[WORKFLOW_INVALID_INPUT(3005)] City not found: 'Beijing'. Supported: ['北京', '上海'"
+        }
+      ],
+      "first_step_ok": false,
+      "all_ok": false
+    },
+    {
+      "name": "audio_transcribe",
+      "n_steps": 3,
+      "step_results": [
+        {
+          "name": "detect_engine",
+          "ok": true,
+          "output_type": "dict"
+        },
+        {
+          "name": "transcribe",
+          "ok": false,
+          "error_type": "RuntimeError",
+          "error": "Failed to load audio: ffmpeg version 8.1-full_build-www.gyan.dev Copyright (c) 2"
+        }
+      ],
+      "first_step_ok": true,
+      "all_ok": false
+    },
+    {
+      "name": "image_ocr",
+      "n_steps": 3,
+      "step_results": [
+        {
+          "name": "validate",
+          "ok": true,
+          "output_type": "dict"
+        },
+        {
+          "name": "run_ocr",
+          "ok": false,
+          "error_type": "OperatorError",
+          "error": "[WORKFLOW_INVALID_INPUT(3005)] Unknown engine: 'default'"
+        }
+      ],
+      "first_step_ok": true,
+      "all_ok": false
+    },
+    {
+      "name": "image_unwatermark",
+      "n_steps": 4,
+      "step_results": [
+        {
+          "name": "validate",
+          "ok": true,
+          "output_type": "dict"
+        },
+        {
+          "name": "detect_mask",
+          "ok": true,
+          "output_type": "dict"
+        },
+        {
+          "name": "inpaint",
+          "ok": false,
+          "error_type": "error",
+          "error": "OpenCV(4.10.0) D:\\a\\opencv-python\\opencv-python\\opencv\\modules\\core\\src\\array.cp"
+        }
+      ],
+      "first_step_ok": true,
+      "all_ok": false
+    },
+    {
+      "name": "pdf_merge",
+      "n_steps": 3,
+      "step_results": [
+        {
+          "name": "validate",
+          "ok": true,
+          "output_type": "dict"
+        },
+        {
+          "name": "merge",
+          "ok": false,
+          "error_type": "OperatorError",
+          "error": "[WORKFLOW_EXECUTION_FAILED(3003)] No PDF merged successfully. 2 files all failed"
+        }
+      ],
+      "first_step_ok": true,
+      "all_ok": false
+    },
+    {
+      "name": "pdf_extract",
+      "n_steps": 3,
+      "step_results": [
+        {
+          "name": "validate",
+          "ok": true,
+          "output_type": "dict"
+        },
+        {
+          "name": "extract_pages",
+          "ok": false,
+          "error_type": "PdfStreamError",
+          "error": "Stream has ended unexpectedly"
+        }
+      ],
+      "first_step_ok": true,
+      "all_ok": false
+    },
+    {
+      "name": "ppt_generate",
+      "n_steps": 2,
+      "step_results": [
+        {
+          "name": "create",
+          "ok": false,
+          "error_type": "KeyError",
+          "error": "'title'"
+        }
+      ],
+      "first_step_ok": false,
+      "all_ok": false
+    },
+    {
+      "name": "text_to_speech",
+      "n_steps": 3,
+      "step_results": [
+        {
+          "name": "validate",
+          "ok": true,
+          "output_type": "dict"
+        },
+        {
+          "name": "synth",
+          "ok": false,
+          "error_type": "OperatorError",
+          "error": "[WORKFLOW_INVALID_INPUT(3005)] Unknown engine: 'default'"
+        }
+      ],
+      "first_step_ok": true,
+      "all_ok": false
+    },
+    {
+      "name": "video_to_audio",
+      "n_steps": 4,
+      "step_results": [
+        {
+          "name": "check_deps",
+          "ok": true,
+          "output_type": "dict"
+        },
+        {
+          "name": "extract",
+          "ok": false,
+          "error_type": "OperatorError",
+          "error": "[WORKFLOW_EXECUTION_FAILED(3003)] Extract audio failed: [WORKFLOW_EXECUTION_FAIL"
+        }
+      ],
+      "first_step_ok": true,
+      "all_ok": false
+    },
+    {
+      "name": "video_trim",
+      "n_steps": 4,
+      "step_results": [
+        {
+          "name": "check",
+          "ok": true,
+          "output_type": "dict"
+        },
+        {
+          "name": "trim",
+          "ok": false,
+          "error_type": "OperatorError",
+          "error": "[WORKFLOW_EXECUTION_FAILED(3003)] Trim failed: [WORKFLOW_EXECUTION_FAILED(3003)]"
+        }
+      ],
+      "first_step_ok": true,
+      "all_ok": false
+    },
+    {
+      "name": "watermark",
+      "n_steps": 3,
+      "step_results": [
+        {
+          "name": "detect_type",
+          "ok": false,
+          "error_type": "OperatorError",
+          "error": "[WORKFLOW_INVALID_INPUT(3005)] Unsupported file type: "
+        }
+      ],
+      "first_step_ok": false,
+      "all_ok": false
+    },
+    {
+      "name": "backup",
+      "n_steps": 5,
+      "step_results": [
+        {
+          "name": "validate_paths",
+          "ok": true,
+          "output_type": "dict"
+        },
+        {
+          "name": "count_files",
+          "ok": true,
+          "output_type": "dict"
+        },
+        {
+          "name": "archive",
+          "ok": false,
+          "error_type": "OperatorError",
+          "error": "[WORKFLOW_INVALID_INPUT(3005)] Unknown format: 'json'. Use zip/tar/tar.gz/copy"
+        }
+      ],
+      "first_step_ok": true,
+      "all_ok": false
+    },
+    {
+      "name": "batch_rename",
+      "n_steps": 4,
+      "step_results": [
+        {
+          "name": "scan_files",
+          "ok": false,
+          "error_type": "error",
+          "error": "nothing to repeat at position 0"
+        }
+      ],
+      "first_step_ok": false,
+      "all_ok": false
+    },
+    {
+      "name": "cron",
+      "n_steps": 3,
+      "step_results": [
+        {
+          "name": "load_tasks",
+          "ok": true,
+          "output_type": "dict"
+        },
+        {
+          "name": "save_tasks",
+          "ok": true,
+          "output_type": "dict"
+        },
+        {
+          "name": "format_output",
+          "ok": true,
+          "output_type": "dict"
+        }
+      ],
+      "first_step_ok": true,
+      "all_ok": true
+    },
+    {
+      "name": "file_organize",
+      "n_steps": 4,
+      "step_results": [
+        {
+          "name": "scan",
+          "ok": true,
+          "output_type": "dict"
+        },
+        {
+          "name": "plan_moves",
+          "ok": false,
+          "error_type": "OperatorError",
+          "error": "[WORKFLOW_INVALID_INPUT(3005)] Unknown strategy: 'by_type'"
+        }
+      ],
+      "first_step_ok": true,
+      "all_ok": false
+    },
+    {
+      "name": "desktop_organize",
+      "n_steps": 4,
+      "step_results": [
+        {
+          "name": "get_desktop",
+          "ok": true,
+          "output_type": "dict"
+        },
+        {
+          "name": "scan",
+          "ok": true,
+          "output_type": "dict"
+        },
+        {
+          "name": "organize",
+          "ok": true,
+          "output_type": "dict"
+        },
+        {
+          "name": "format_output",
+          "ok": true,
+          "output_type": "dict"
+        }
+      ],
+      "first_step_ok": true,
+      "all_ok": true
+    },
+    {
+      "name": "email_monitor",
+      "n_steps": 5,
+      "step_results": [
+        {
+          "name": "connect",
+          "ok": false,
+          "error_type": "OperatorError",
+          "error": "[WORKFLOW_EXECUTION_FAILED(3003)] IMAP connect failed: [Errno 11001] getaddrinfo"
+        }
+      ],
+      "first_step_ok": false,
+      "all_ok": false
+    },
+    {
+      "name": "form_fill",
+      "n_steps": 1,
+      "step_results": [
+        {
+          "name": "run_in_thread",
+          "ok": false,
+          "error_type": "OperatorError",
+          "error": "[WORKFLOW_EXECUTION_FAILED(3003)] Field action failed:  = '': Page.fill: Unexpec"
+        }
+      ],
+      "first_step_ok": false,
+      "all_ok": false
+    },
+    {
+      "name": "image_compress",
+      "n_steps": 3,
+      "step_results": [
+        {
+          "name": "scan",
+          "ok": true,
+          "output_type": "dict"
+        },
+        {
+          "name": "compress_all",
+          "ok": true,
+          "output_type": "dict"
+        },
+        {
+          "name": "format_output",
+          "ok": true,
+          "output_type": "dict"
+        }
+      ],
+      "first_step_ok": true,
+      "all_ok": true
+    },
+    {
+      "name": "login",
+      "n_steps": 2,
+      "step_results": [
+        {
+          "name": "run_in_thread",
+          "ok": false,
+          "error_type": "OperatorError",
+          "error": "[WORKFLOW_EXECUTION_FAILED(3003)] Fill credentials failed: Page.fill: Timeout 10"
+        }
+      ],
+      "first_step_ok": false,
+      "all_ok": false
+    },
+    {
+      "name": "screenshot_translate",
+      "n_steps": 4,
+      "step_results": [
+        {
+          "name": "screenshot",
+          "ok": false,
+          "error_type": "AssertionError",
+          "error": "region argument must be a tuple of four ints"
+        }
+      ],
+      "first_step_ok": false,
+      "all_ok": false
+    },
+    {
+      "name": "screen_record_ocr",
+      "n_steps": 4,
+      "step_results": [
+        {
+          "name": "record",
+          "ok": false,
+          "error_type": "KeyError",
+          "error": "2"
+        }
+      ],
+      "first_step_ok": false,
+      "all_ok": false
+    },
+    {
+      "name": "web_screenshot",
+      "n_steps": 1,
+      "step_results": [
+        {
+          "name": "run_in_thread",
+          "ok": false,
+          "error_type": "OperatorError",
+          "error": "[WORKFLOW_EXECUTION_FAILED(3003)] Web screenshot failed: Unsupported screenshot "
+        }
+      ],
+      "first_step_ok": false,
+      "all_ok": false
+    }
+  ]
+}

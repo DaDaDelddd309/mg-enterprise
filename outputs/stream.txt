@@ -1,0 +1,51 @@
+﻿============================================================
+MG W68 Real-time Stream 演示
+============================================================
+
+[1] 订阅 workflow wf_001 全部事件:
+  subscribers: 3
+
+[2] 跑 workflow, emit 5 step 事件:
+
+[3] sub1 (订阅全部 wf_001) 收事件:
+  c61832a7 | step_started | step=step_1 | seq=1
+  3b7faecb | log | step=step_1 | seq=2
+  b988b376 | step_finished | step=step_1 | seq=3
+  dcc3eeb3 | step_started | step=step_2 | seq=4
+  96dae939 | log | step=step_2 | seq=5
+  total received: 16 (expected: 11 = 3+5+5+1+1)
+
+[4] sub2 (只订阅 step_finished) 收事件:
+  total received: 5 (expected: 5)
+
+[5] sub3 (全部 wf) 收事件:
+  total received: 17 (expected: 12)
+
+[6] Backpressure 测试 (sub4 队列 max 5):
+  sub4 received: 5
+  sub4 dropped: 5 (队列满丢 5 个)
+
+[7] Workflow + Verifiable + Stream 集成:
+  workflow_started | step=None
+  step_started | step=ctx
+  step_started | step=step_1
+  step_finished | step=step_1
+  step_started | step=step_2
+  step_finished | step=step_2
+  total received: 9
+
+[8] Hub stats:
+  {'subscribers': 5, 'total_emitted': 36, 'total_delivered': 71, 'total_dropped': 0}
+python.exe : Traceback (most recent call last):
+所在位置 行:7 字符: 1
++ & $py mg\stream.py 2>&1 | Out-File -Encoding utf8 D:\MG_MGX\outputs\s ...
++ ~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Traceback (most recent call last)::String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  File "D:\MG_MGX\mg\stream.py", line 325, in <module>
+    demo()
+  File "D:\MG_MGX\mg\stream.py", line 312, in demo
+    _os.unlink(tmpf.name)
+PermissionError: [WinError 32] 另一个程序正在使用此文件，进程无法访问。: 'C:\\Users\\Administrator\\.mavis\\.opencode\\tmp\\mg_v_zk91v0n1.d
+b'

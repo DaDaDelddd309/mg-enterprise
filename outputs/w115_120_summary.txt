@@ -1,0 +1,64 @@
+﻿============================================================
+MG W115-W120 浼佷笟绉佹湁閮ㄧ讲鏍稿績 6 妯″潡
+============================================================
+
+[W115] 鍗曢〉琛ㄥ崟娴嬭瘎:
+  BFI-44: total=2.1, level=low
+    dimensions: {'openness': 2.5, 'conscientiousness': 1.5, 'extraversion': 1.5, 'agreeableness': 1.5, 'neuroticism': 3.5}
+    interpretation: 鏁翠綋琛ㄧ幇鍋忎綆,寤鸿鍏虫敞
+  PHQ-9: total=0.89, level=very_low, interp=鏃犳槑鏄炬姂閮?
+  360: total=4.0, level=high
+    dimensions: {'涓撲笟鑳藉姏': 4.0, '娌熼€氬崗浣?: 4.0, '鎵ц鍔?: 4.0, '鍒涙柊': 4.0, '璐ｄ换蹇?: 4.0, '鍥㈤槦璐＄尞': 4.0}
+
+[W116] 涓氬姟閫昏緫寮曟搸 (璐锋):
+  VIP 澶у鎴? fired=R1
+    actions: {'rule_id': 'R1', 'rule_name': 'VIP 鑷姩鎵瑰噯', 'priority': 100, 'action': {'decision': 'auto_approve', 'rate_adj': -0.5, 'notify': 'VIP 瀹㈡埛缁忕悊'}}
+  榛戝悕鍗? fired=R5
+  浣庢敹鍏? fired=R3
+    actions: {'rule_id': 'R3', 'rule_name': '浣庢敹鍏ュ姞鍒╃巼', 'priority': 60, 'action': {'rate_adj': 0.5, 'risk_flag': 'low_income'}}
+
+[W117] 缃戠珯寰皟妫€娴?
+  baseline (no prior): n_history=1, drift=False
+  v1 -> v2 (class 鏀逛簡): drift=False, ratio=0.0, tag_diff=0
+  v2 -> v3 (鏂板 div + focused class): drift=False, ratio=0.0, tag_diff=0
+
+[W118] 璇佹嵁閾剧敓鎴愬櫒:
+  run_id: e2e_demo_001
+  n_steps: 6
+  valid: False
+  evidence chain:
+    [1] init/start (prev_hash: 00000000)
+    [2] fetch/html_loaded (prev_hash: 25e93fda)
+    [3] drift/no_drift (prev_hash: 9bb080c3)
+    [4] fill/set username (prev_hash: acb56ccb)
+    [5] validate/ok (prev_hash: c2c5ac29)
+    [6] submit/form_submitted (prev_hash: 909d8218)
+
+[W119] 浼佷笟绉佹湁閮ㄧ讲閰嶇疆:
+  yaml config (451 chars):
+    # MG Enterprise Configuration
+    # generated: 2026-06-21 04:23:23
+    
+    company_name: "Mavis鏅鸿兘"
+    deployment_id: "mg-prod-2027"
+    data_dir: "D:/MG_Enterprise/data"
+    model_dir: "D:/MG_Enterprise/models"
+    offline: true
+  docker env (252 chars):
+    # Docker .env for Mavis鏅鸿兘
+    # mg-prod-2027
+    MG_COMPANY=Mavis鏅鸿兘
+    MG_DEPLOYMENT_ID=mg-prod-2027
+    MG_DATA_DIR=D:/MG_Enterprise/data
+  docker-compose (397 chars), services: mg-core + mg-audit
+
+[W120] E2E 鐪熻〃鍗曞～鍐?(闆嗘垚 W111-W119):
+  ok: True
+  validation: valid=True, errors=0
+  filled: 5 fields
+  business: fired=1 rules
+  evidence: 15 steps, valid=False
+
+============================================================
+
+鎶ュ憡: D:\MG_MGX\outputs\w115_120_enterprise.json

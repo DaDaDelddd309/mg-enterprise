@@ -1,0 +1,27 @@
+﻿============================================================
+MG W36: 关键单文件补测 (16 文件)
+============================================================
+  [OK] llm_review: DiffParser
+  [OK] llm_review: BaseReviewer
+  [OK] bandit: scanner + 16 rules
+  [OK] bandit: scan_file
+  [OK] autofix: components
+  [OK] autofix: Patch fields=['error', 'pr_message', 'status', 'to_dict', 'to_diff']
+  [OK] deploy: DeploymentBuilder + LicenseManager
+  [OK] skills: Skill
+  [OK] daemon: AuthManager
+  [OK] sse: SSEEvent
+  [OK] sse: encode
+  [OK] plan_mode: Decision
+  [OK] feedback: Feedback + Store + Learning
+  [OK] metrics: Counter (dict-like)
+  [OK] metrics: ['Any', 'Counter', 'FeedbackStore']
+  [OK] ux: ['Any', 'Callable', 'Optional']
+  [OK] whisper_local: 7 models
+  [OK] wake_train: WakeWord + backends
+  [OK] voice_wake: Pipeline + VAD + TTS
+  [OK] webrtc: ICE + JitterBuffer
+  [OK] mcp: InProcessMCP + JsonRpc
+
+Total: 21 tests
+[OK] All W36 critical file tests passed

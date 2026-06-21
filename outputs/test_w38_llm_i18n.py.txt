@@ -1,0 +1,24 @@
+﻿============================================================
+MG W38: LLM Provider 实战 + i18n v2 真调用 (18 测试)
+============================================================
+  [OK] llm_providers registry: 5 providers
+  [OK] LiteLLM provider importable
+  [OK] BaseLLMProvider interface (chat + is_available)
+  [OK] BaseLLMProvider achat async stream
+  [OK] count_tokens method
+  [OK] provider is_available + requires_api_key
+  [OK] BaseLLMProvider default_model attribute
+  [OK] BaseLLMProvider display_name
+  [OK] register custom provider + get
+  [OK] list_available: 4 available
+  [OK] get_default
+  [OK] i18n v2 zh-CN: MGE001 = '配置文件不存在: {path}'
+  [OK] i18n v2 en-US: MGE001 = 'Config file not found: {path}'
+  [OK] i18n v2 ja-JP: MGE001 = '設定ファイルが見つかりません: {path}'
+  [OK] i18n v2 codes translated: 9/10
+  [OK] i18n v2 fallback for unknown key
+  [OK] core errors has 48 error codes
+  [OK] i18n real call: 4/4 codes translated
+
+Total: 18 tests
+[OK] All W38 LLM + i18n tests passed

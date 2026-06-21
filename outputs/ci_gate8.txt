@@ -1,0 +1,37 @@
+﻿============================================================
+MG CI 网关 - W15 (8 stage)
+============================================================
+
+>>> AEGIS
+  [PASS] score=100/100, 22ms
+
+>>> CROSS
+  [FAIL] score=0/100, 1538ms
+
+>>> TIANJI
+  [PASS] score=100/100, 0ms
+
+>>> LLM_REVIEW
+  [PASS] score=100/100, 69ms
+
+>>> BANDIT
+  [FAIL] score=9/100, 25275ms
+
+>>> TRIVY
+  [PASS] score=100/100, 1ms
+
+>>> AUTOFIX
+  [FAIL] score=55/100, 25137ms
+
+>>> CROSS_SCAN
+  [PASS] score=100/100, 205ms
+
+[SKIP] regression
+
+============================================================
+OVERALL: 64/100  (FAIL)
+Threshold: 80
+Total: 52253ms
+============================================================
+
+Report: D:\MG_MGX\outputs\qa_r3\ci_gate.json

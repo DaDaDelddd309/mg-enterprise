@@ -1,0 +1,47 @@
+{
+  "stage": "W2 D1-D7",
+  "timestamp": "2026-06-17 22:38:16",
+  "tests": {
+    "total_pass": 85,
+    "total_fail": 0,
+    "details": [
+      {
+        "file": "D:\\MG_MGX\\tests\\test_cron_operator.py",
+        "passed": 21,
+        "failed": 0
+      },
+      {
+        "file": "D:\\MG_MGX\\tests\\test_undo_operator.py",
+        "passed": 14,
+        "failed": 0
+      },
+      {
+        "file": "D:\\MG_MGX\\tests\\test_hooks.py",
+        "passed": 14,
+        "failed": 0
+      },
+      {
+        "file": "D:\\MG_MGX\\tests\\test_plan_mode.py",
+        "passed": 17,
+        "failed": 0
+      },
+      {
+        "file": "D:\\MG_MGX\\tests\\test_deploy.py",
+        "passed": 19,
+        "failed": 0
+      }
+    ]
+  },
+  "operators": 15,
+  "aegis": {
+    "score": 100,
+    "red": 0,
+    "blue": 4
+  },
+  "tianji": {
+    "dispatched": 50
+  },
+  "deployment": {
+    "files_generated": 7
+  }
+}

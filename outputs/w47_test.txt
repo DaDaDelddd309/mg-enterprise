@@ -1,0 +1,16 @@
+﻿============================================================
+MG W47-W48: 培训视频 + 文档中心 (10)
+============================================================
+  [OK] 30 training videos defined
+  [OK] 30 videos format valid
+  [OK] docs/ has 27 markdown files
+  [OK] W30-W60 long plan
+  [OK] tech debt list
+  [OK] W29 QA audit
+  [OK] FAQ 100 generated (W47 stub)
+  [OK] search index: 27 entries
+  [OK] API/SDK/GUIDE docs: 11
+  [OK] docs/ archive: 27 files
+
+Total: 10 tests
+[OK] All W47-W48 docs/training tests passed

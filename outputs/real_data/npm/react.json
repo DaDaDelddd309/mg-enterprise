@@ -1,0 +1,8 @@
+{
+  "name": "react",
+  "version": "19.2.7",
+  "description": "React is a JavaScript library for building user interfaces.",
+  "homepage": "https://react.dev/",
+  "license": "MIT",
+  "deps_count": 0
+}

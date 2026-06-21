@@ -1,0 +1,52 @@
+﻿python.exe : [06/19/26 01:12:21] INFO     Dockerfile saved:                                 
+所在位置 行:7 字符: 1
++ & $py tests\test_w45_deploy_factory.py 2>&1 | Out-File -Encoding utf8 ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: ([06/19/26 01:12...               :String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+                             C:\Users\Administrator\.mavis\.opencode\tmp\mg_fac
+                             tory_cps3dvv_\d\mg-1.0-Dockerfile                 
+                    INFO     Dockerfile saved:                                 
+                             C:\Users\Administrator\.mavis\.opencode\tmp\mg_fac
+                             tory_l82s7i44\d\mg-1.0-Dockerfile                 
+                    INFO     Dockerfile saved:                                 
+                             C:\Users\Administrator\.mavis\.opencode\tmp\mg_fac
+                             tory_4pysl684\d\mg-1.0-Dockerfile                 
+                    INFO     Dockerfile saved:                                 
+                             C:\Users\Administrator\.mavis\.opencode\tmp\mg_fac
+                             tory_l8ga5k99\d\mg-1.0-Dockerfile                 
+                    INFO     Dockerfile saved:                                 
+                             C:\Users\Administrator\.mavis\.opencode\tmp\mg_fac
+                             tory_mi816lf7\d\mg-1.0-Dockerfile                 
+                    INFO     Dockerfile saved:                                 
+                             C:\Users\Administrator\.mavis\.opencode\tmp\tmp5jd
+                             vf159\d\mg-1.0-Dockerfile                         
+                    INFO     Dockerfile saved:                                 
+                             C:\Users\Administrator\.mavis\.opencode\tmp\mg_fac
+                             tory_eek185fx\d\mg-1.0-Dockerfile                 
+============================================================
+MG W45-W46: 部署工厂 5 平台 (19)
+============================================================
+  [OK] factory 3 components
+  [OK] 5 platforms: ['docker', 'kubernetes', 'windows_msi', 'linux_deb', 'macos_dmg']
+  [OK] Docker build
+  [OK] Kubernetes helm
+  [OK] Windows MSI
+  [OK] Linux deb
+  [OK] macOS dmg
+  [OK] build_all: 5/5 success
+  [OK] DeployArtifact fields
+  [OK] size > 0
+  [OK] build_duration recorded
+  [OK] 5 unique platforms
+  [OK] Dockerfile content (FROM + ENTRYPOINT)
+  [OK] helm Chart.yaml present
+  [OK] deb DEBIAN/control present
+  [OK] macOS Info.plist present
+  [OK] WiX Product element
+  [OK] no plaintext password
+  [OK] factory all 5 platforms built
+
+Total: 19 tests
+[OK] All W45-W46 factory tests passed

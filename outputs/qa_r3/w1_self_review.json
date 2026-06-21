@@ -1,0 +1,63 @@
+{
+  "target": "files: D:\\MG_MGX\\mg\\core\\llm_provider.py, D:\\MG_MGX\\mg\\llm_providers\\litellm_provider.py, D:\\MG_MGX\\mg\\llm_providers\\registry.py, D:\\MG_MGX\\mg\\llm_providers\\__init__.py, D:\\MG_MGX\\mg\\aegis\\redblue.py, D:\\MG_MGX\\mg\\aegis\\__init__.py",
+  "score": 100,
+  "grade": "[OK] 安全状态优秀, 可发布",
+  "red_count": 0,
+  "blue_count": 4,
+  "red": [],
+  "blue": [
+    {
+      "id": "0d0a411c32e2",
+      "severity": "low",
+      "title": "缺失防御: retry",
+      "desc": "无重试机制: 临时网络失败会导致整个 workflow 失败",
+      "loc": "workflow/operator 通用",
+      "rec": "加 max_retries=3 + backoff",
+      "team": "blue",
+      "ts": "2026-06-17T22:05:02.788143"
+    },
+    {
+      "id": "528d9fe74445",
+      "severity": "low",
+      "title": "缺失防御: timeout",
+      "desc": "无 timeout: 长任务可能挂死",
+      "loc": "workflow/operator 通用",
+      "rec": "加 timeout=300 秒",
+      "team": "blue",
+      "ts": "2026-06-17T22:05:02.788143"
+    },
+    {
+      "id": "27148a5ab57c",
+      "severity": "info",
+      "title": "缺失防御: error_handling",
+      "desc": "无 try/except: 错误未捕获",
+      "loc": "workflow/operator 通用",
+      "rec": "加 try/except 包裹危险调用",
+      "team": "blue",
+      "ts": "2026-06-17T22:05:02.789143"
+    },
+    {
+      "id": "53ee63f9eaa5",
+      "severity": "info",
+      "title": "缺失防御: pydantic",
+      "desc": "无 Pydantic 校验: 输入未类型化",
+      "loc": "workflow/operator 通用",
+      "rec": "用 Pydantic BaseModel + Field 定义 input schema",
+      "team": "blue",
+      "ts": "2026-06-17T22:05:02.789143"
+    }
+  ],
+  "purple": [
+    {
+      "id": "726e5c402213",
+      "severity": "info",
+      "title": "AEGIS Purple 综合安全评分: 100/100",
+      "desc": "Red 发现 0 项, Blue 发现 4 项",
+      "loc": "全局",
+      "rec": "[OK] 安全状态优秀, 可发布",
+      "team": "purple",
+      "ts": "2026-06-17T22:05:02.789143"
+    }
+  ],
+  "timestamp": "2026-06-17T22:05:02.789143"
+}

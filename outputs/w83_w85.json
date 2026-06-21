@@ -1,0 +1,224 @@
+{
+  "w83_mobile": {
+    "harmonyos": {
+      "name": "鸿蒙 (HarmonyOS)",
+      "vendor": "Huawei",
+      "language": "ArkTS / JS",
+      "sdk": "@ohos/mg-mobile",
+      "version": "4.0+",
+      "real_device": "Huawei Mate 60 / P60",
+      "connection": "USB-C / WiFi"
+    },
+    "ios": {
+      "name": "iOS",
+      "vendor": "Apple",
+      "language": "Swift / Obj-C",
+      "sdk": "MG_MGX_iOS_SDK",
+      "version": "16.0+",
+      "real_device": "iPhone 15 / iPad Pro",
+      "connection": "Lightning / USB-C / WiFi"
+    },
+    "android": {
+      "name": "Android",
+      "vendor": "Google",
+      "language": "Kotlin / Java",
+      "sdk": "mg_mobile.aar",
+      "version": "10+",
+      "real_device": "Pixel 8 / Samsung S24",
+      "connection": "USB-C / WiFi"
+    }
+  },
+  "w83_overseas": [
+    {
+      "id": "us_001",
+      "name": "Silicon Valley Tech",
+      "country": "US",
+      "industry": "tech",
+      "tier": "vip",
+      "arr": 50000,
+      "currency": "USD"
+    },
+    {
+      "id": "jp_001",
+      "name": "Tokyo Digital Agency",
+      "country": "JP",
+      "industry": "service",
+      "tier": "premium",
+      "arr": 8000000,
+      "currency": "JPY"
+    },
+    {
+      "id": "kr_001",
+      "name": "Seoul E-Commerce",
+      "country": "KR",
+      "industry": "retail",
+      "tier": "business",
+      "arr": 30000000,
+      "currency": "KRW"
+    },
+    {
+      "id": "es_001",
+      "name": "Madrid Travel Hub",
+      "country": "ES",
+      "industry": "travel",
+      "tier": "premium",
+      "arr": 35000,
+      "currency": "EUR"
+    },
+    {
+      "id": "sg_001",
+      "name": "Singapore Fintech",
+      "country": "SG",
+      "industry": "service",
+      "tier": "vip",
+      "arr": 60000,
+      "currency": "SGD"
+    }
+  ],
+  "w84_llms": {
+    "gpt-5": {
+      "name": "GPT-5",
+      "vendor": "OpenAI",
+      "release": "2026 Q2",
+      "context_window": 2000000,
+      "multimodal": [
+        "text",
+        "image",
+        "audio",
+        "video"
+      ],
+      "reasoning": "extended_chain_of_thought",
+      "access_via_mavis": true,
+      "status": "preview"
+    },
+    "claude_4": {
+      "name": "Claude 4",
+      "vendor": "Anthropic",
+      "release": "2026 Q1",
+      "context_window": 1000000,
+      "multimodal": [
+        "text",
+        "image"
+      ],
+      "reasoning": "constitutional_ai_v2",
+      "access_via_mavis": true,
+      "status": "preview"
+    },
+    "gemini_2": {
+      "name": "Gemini 2.0",
+      "vendor": "Google",
+      "release": "2026 Q1",
+      "context_window": 4000000,
+      "multimodal": [
+        "text",
+        "image",
+        "audio",
+        "video",
+        "code"
+      ],
+      "reasoning": "tree_of_thoughts",
+      "access_via_mavis": true,
+      "status": "preview"
+    }
+  },
+  "w84_agents": [
+    {
+      "id": "agent_pm",
+      "name": "Product Manager Agent",
+      "role": "需求分析 / 优先级排序",
+      "tools": [
+        "rag",
+        "mavis_search",
+        "data_viz"
+      ]
+    },
+    {
+      "id": "agent_eng",
+      "name": "Engineering Agent",
+      "role": "代码生成 / 测试 / 部署",
+      "tools": [
+        "code_review",
+        "autofix",
+        "ci_gate"
+      ]
+    },
+    {
+      "id": "agent_design",
+      "name": "Design Agent",
+      "role": "UI/UX / 品牌",
+      "tools": [
+        "matrix_generate_image",
+        "skeleton_render"
+      ]
+    },
+    {
+      "id": "agent_cs",
+      "name": "Customer Service Agent",
+      "role": "客服 / FAQ / 升级",
+      "tools": [
+        "rag",
+        "ticket_create",
+        "mavis_im"
+      ]
+    },
+    {
+      "id": "agent_sales",
+      "name": "Sales Agent",
+      "role": "客户挖掘 / 跟进 / 报价",
+      "tools": [
+        "data_query",
+        "email_template",
+        "mavis_im"
+      ]
+    }
+  ],
+  "w85_edge": {
+    "edge_node": {
+      "name": "MG Edge Node",
+      "version": "2.0",
+      "size_mb": 200,
+      "components": [
+        "mg-runtime (50 MB)",
+        "mg-core (30 MB)",
+        "mg-workflows (40 MB)",
+        "mg-models (50 MB)",
+        "mg-data (20 MB)",
+        "mg-docs (10 MB)"
+      ],
+      "supported_hardware": [
+        "Raspberry Pi 4 (4GB)",
+        "Jetson Nano",
+        "Industrial PC",
+        "ARM Server",
+        "Old laptop (i5)"
+      ],
+      "offline_capable": true,
+      "sync_with_cloud": "optional",
+      "first_boot_time_sec": 30
+    },
+    "deployment_targets": {
+      "cloud": [
+        "AWS",
+        "Azure",
+        "GCP",
+        "Aliyun",
+        "Tencent Cloud"
+      ],
+      "on_premise": [
+        "Bare metal",
+        "VMware",
+        "Hyper-V",
+        "KVM"
+      ],
+      "edge": [
+        "Raspberry Pi",
+        "Jetson",
+        "Industrial PC",
+        "ARM Server"
+      ],
+      "hybrid": [
+        "Cloud + Edge + On-prem"
+      ]
+    }
+  }
+}

@@ -1,0 +1,46 @@
+﻿============================================================
+MG W151-W160 绠楁硶鍗囩骇 (10 鍛?9 妯″潡)
+============================================================
+
+[W151] W115 娴嬭瘎鍗囩骇 (Cronbach 伪 + 甯告ā + 缂哄け鍊?:
+  5 鍙備笌鑰?
+    score=3.6, level=moderate, Cronbach=1.0, missing=0, invalid=0, percentile=84.13%
+    score=3.0, level=moderate, Cronbach=0.0, missing=0, invalid=0, percentile=50.0%
+    score=4.2, level=high, Cronbach=1.0, missing=0, invalid=0, percentile=97.72%
+    score=3.0, level=moderate, Cronbach=1.0, missing=2, invalid=0, percentile=50.0%
+    score=3.0, level=moderate, Cronbach=1.0, missing=0, invalid=2, percentile=50.0%
+  Cronbach 伪 (3 浜?: 1.0 (鏈熸湜 ~1.0 鍚岃川)
+
+[W152] W116 瑙勫垯寮曟搸 DSL (璇硶鏍￠獙 + 澶氳鍒?+ 鍐茬獊):
+  DSL 鏍￠獙鎷掔粷: 瑙勫垯 R_BAD DSL 鏍￠獙澶辫触: ['涓嶆敮鎸佺殑鎿嶄綔绗? unknown_op']
+  facts=vip+amount=600k: main=auto_approve, fired=['R1', 'R2'], conflicts=1
+  鍐茬獊鍦烘櫙: main=auto_reject, fired=['R3', 'R1', 'R2'], conflicts=3
+  trace[0]: {'rule_id': 'R3', 'matched': False, 'confidence': 1.0}
+
+[W153] W117 DOM Tree Diff (structural similarity):
+  v1 vs v2 (class 鏀?: sim=0.9743, verdict=identical
+  v1 vs v3 (鍔?div+select): sim=0.657, verdict=major_change, added=3
+
+[W154] W118 璇佹嵁閾惧姞鍥?(HMAC + Merkle + 鏃堕棿鎴?:
+  5 entries, chain_valid=True, merkle=7eddc8b5a67f01e3
+  绡℃敼鍚? chain_valid=False, invalid=[{'seq': 3, 'reason': 'bad_signature'}]
+
+[W155] W119 閰嶇疆鏍￠獙 (绔彛 + 璺緞 + 璧勬簮):
+  鍚堟硶閰嶇疆: ok=True, warnings=1
+
+[W156] W120 琛ㄥ崟鑷剤 (LLM 鐪熷垽鏂?+ 澶氳疆閲嶈瘯):
+  鑷剤缁撴灉: ok=True, attempt=1, diagnosis=unknown
+
+[W157] 鐪?cron 璋冨害:
+  cron 浠诲姟: 2, tick fired: 0
+  cron 瑙ｆ瀽 OK
+  鏃犳晥 cron 鎷掔粷: cron 琛ㄨ揪寮忓繀椤?5 瀛楁: invalid
+
+[W158] 鐪熶簨浠舵€荤嚎 (pub/sub):
+  浜嬩欢鎬荤嚎: 3 浜嬩欢琚帴鏀?
+  stats: {'total_events': 3, 'n_event_types': 2, 'by_type': {'form.filled': 2, 'error': 1}, 'n_subscribers': 2}
+
+[W159] 鐪?LRU 缂撳瓨 (TTL + 鍛戒腑缁熻):
+  cache stats: {'size': 3, 'max_size': 3, 'hits': 4, 'misses': 1, 'hit_rate': 80.0, 'evictions': 1}
+
+鎶ュ憡: D:\MG_MGX\outputs\w151_160_algorithms.json

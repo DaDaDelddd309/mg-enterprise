@@ -1,0 +1,10 @@
+{
+  "test_files": 93,
+  "failed_files": [
+    "test_autofix: NameError: name 'get_logger' is not defined"
+  ],
+  "covered_lines": 18203,
+  "num_statements": 24078,
+  "percent_covered": 24.0,
+  "elapsed_ms": 4616
+}

@@ -1,0 +1,104 @@
+{
+  "ts": 1781850551.4456892,
+  "cpu": {
+    "logical": 16,
+    "physical": 10
+  },
+  "memory": {
+    "total_gb": 15.744277954101562,
+    "pct": 46.8
+  },
+  "disk_d_pct": 86.5,
+  "v2_modules": 21,
+  "v2_total_lines": 5635,
+  "v2_files": [
+    {
+      "name": "anti_detection_v2.py",
+      "size": 10118
+    },
+    {
+      "name": "cross_platform_v2.py",
+      "size": 11374
+    },
+    {
+      "name": "customer_api_v2.py",
+      "size": 15491
+    },
+    {
+      "name": "customers_v2.py",
+      "size": 5405
+    },
+    {
+      "name": "deploy_v2.py",
+      "size": 6844
+    },
+    {
+      "name": "docs_v2.py",
+      "size": 14480
+    },
+    {
+      "name": "e2e_v2.py",
+      "size": 9916
+    },
+    {
+      "name": "ecosystem_v2.py",
+      "size": 5287
+    },
+    {
+      "name": "embedding_v2.py",
+      "size": 9893
+    },
+    {
+      "name": "enterprise_v2.py",
+      "size": 8993
+    },
+    {
+      "name": "i18n_v2.py",
+      "size": 8221
+    },
+    {
+      "name": "industries_v2.py",
+      "size": 7333
+    },
+    {
+      "name": "local_audio_v2.py",
+      "size": 13052
+    },
+    {
+      "name": "local_image_v2.py",
+      "size": 9183
+    },
+    {
+      "name": "local_llm_v2.py",
+      "size": 17628
+    },
+    {
+      "name": "local_video_v2.py",
+      "size": 10430
+    },
+    {
+      "name": "ml_v2.py",
+      "size": 11656
+    },
+    {
+      "name": "mlops_v2.py",
+      "size": 14915
+    },
+    {
+      "name": "perf_v2.py",
+      "size": 10908
+    },
+    {
+      "name": "rag_v2.py",
+      "size": 12559
+    },
+    {
+      "name": "skeleton_v2.py",
+      "size": 13984
+    }
+  ],
+  "total_modules": 90,
+  "total_lines": 29429,
+  "outputs_dirs": 24,
+  "outputs_total_mb": 1045.74906539917
+}

@@ -1,0 +1,8 @@
+{
+  "name": "openai",
+  "version": "2.43.0",
+  "summary": "The official Python library for the openai API",
+  "home_page": null,
+  "license": "Apache-2.0",
+  "python_requires": ">=3.9"
+}

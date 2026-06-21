@@ -1,0 +1,56 @@
+﻿============================================================
+MG W171-W190 寰湇鍔″寲 + 鍙娴嬫€?(20 鍛?
+============================================================
+
+[W171] 鐪熸湇鍔℃敞鍐屼腑蹇?
+  娉ㄥ唽: {'n_services': 4, 'n_instances': 4, 'n_healthy': 4, 'by_service': {'mg-core': 1, 'mg-forms': 1, 'mg-rules': 1, 'mg-evidence': 1}}
+  鍙戠幇 mg-forms: 1 瀹炰緥, addr=10.0.0.2:8002
+
+[W172] 鐪?API 缃戝叧 (璺敱 + 闄愭祦 + 閴存潈):
+  /api/forms (valid JWT): 200 鈫?10.0.0.2:8002
+  /api/forms (invalid JWT): 401 鈫?unauthorized
+  /api/unknown: 404 鈫?route_not_found
+  metrics: {'requests': 3, 'blocked': 1, 'errors': 1}
+
+[W175] 鐪熼摼璺拷韪?(OpenTelemetry 椋庢牸):
+  trace f63018ca: 3 spans
+  tree root: api_request, duration=0.0ms
+    child: db_query (0.0ms)
+    child: external_call (0.0ms)
+
+[W176] 鐪?Prometheus 闆嗘垚:
+  Prometheus 瀵煎嚭: 4234 bytes
+  鍚?mg_service_up: True
+
+[W177] 鐪熸秷鎭槦鍒?(鎸佷箙鍖?:
+  娑堣垂: 2 娑堟伅, 0 DLQ
+  闃熷垪缁熻: {'topics': ['form.filled', 'error'], 'pending': {'form.filled': 1, 'error': 1}, 'consumed': 1, 'dlq': 0}
+
+[W178] 鐪熷垎甯冨紡閿?
+  worker_1 閿?resource_1: acquired=True
+  worker_2 鍚岄攣: acquired=False (鎷?
+  worker_1 閿?resource_2: acquired=True
+  release resource_1: True
+  worker_2 閲嶈瘯: acquired=True
+
+[W179] 鐪?Saga (闀夸簨鍔?+ 琛ュ伩):
+  Saga 缁撴灉: ok=False, compensated=['process_payment', 'create_order']
+  鏈€缁堢姸鎬? {'order': None, 'payment': None, 'inventory': 'INV_FAIL'}
+
+[W182] 鐪熷憡璀﹀崌绾?
+  DB 杩炴帴姹犳弧: severity=critical, escalation_level=2, history=2
+
+[W184] 鐪熸贩娌屽伐绋?(鏁呴殰娉ㄥ叆):
+  20 娆¤皟鐢? 澶辫触 15 (50% 澶辫触鐜?
+  娉ㄥ叆鏁呴殰璁板綍: 15
+
+[W186] 鐪熸€ц兘鍒嗘瀽 (鐏劙鍥?:
+  鐑偣鍑芥暟:
+    hot_function: n=100, total=144.2ms, p99=2.18ms
+    cold_function: n=20, total=12.06ms, p99=0.96ms
+
+[W187] 鐪?SLO + error budget:
+  availability SLO: target=99.9%, actual=99.0%, budget_remaining=99.1%, alert=False
+  latency SLO: target=200.0ms, actual=201.2ms, alert=False
+
+鎶ュ憡: D:\MG_MGX\outputs\w171_190_microservice.json

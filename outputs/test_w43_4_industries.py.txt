@@ -1,0 +1,37 @@
+﻿============================================================
+MG W43-W44: 4 行业方案 (31 测试)
+============================================================
+  [OK] travel 5 components
+  [OK] travel 5 styles: ['budget', 'luxury', 'adventure', 'leisure', 'cultural']
+  [OK] Destination
+  [OK] Itinerary.duration_days = 7
+  [OK] Itinerary.total_poi = 30
+  [OK] TravelMG.plan
+  [OK] recommend_pois
+  [OK] book_ticket
+  [OK] travel remind
+  [OK] travel skeleton count: 1 (sampled)
+  [OK] dining 5 components
+  [OK] dining 5 styles
+  [OK] dining queue
+  [OK] dining order + total
+  [OK] dining recommend
+  [OK] dining review
+  [OK] service 5 components
+  [OK] ticket 5 statuses
+  [OK] ticket 4 priorities
+  [OK] service ingest
+  [OK] service assign
+  [OK] service SLA
+  [OK] service auto-reply
+  [OK] media 5 components
+  [OK] media 4 types
+  [OK] media 6 platforms
+  [OK] media select topic
+  [OK] media write article
+  [OK] media generate image
+  [OK] media make video
+  [OK] media publish
+
+Total: 31 tests
+[OK] All W43-W44 industry tests passed

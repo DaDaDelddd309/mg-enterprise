@@ -1,0 +1,32 @@
+﻿============================================================
+MG W29 #10 Coverage Scan (W61 in-process)
+============================================================
+  Test files: 93
+  Failed: 41
+    - test_autofix: NameError: name 'get_logger' is not defined
+    - test_cron_operator: NameError: name 'get_logger' is not defined
+    - test_daemon: NameError: name 'get_logger' is not defined
+    - test_deploy: NameError: name 'get_logger' is not defined
+    - test_feedback: NameError: name 'get_logger' is not defined
+    - test_git_operator: NameError: name 'get_logger' is not defined
+    - test_i18n: NameError: name 'get_logger' is not defined
+    - test_im_discord: NameError: name 'get_logger' is not defined
+    - test_im_dt_wc: NameError: name 'get_logger' is not defined
+    - test_im_lark: NameError: name 'get_logger' is not defined
+    - test_im_slack: NameError: name 'get_logger' is not defined
+    - test_im_telegram: NameError: name 'get_logger' is not defined
+    - test_interactive: NameError: name 'get_logger' is not defined
+    - test_llm_review: NameError: name 'get_logger' is not defined
+    - test_mcp: NameError: name 'get_logger' is not defined
+    - test_metrics: NameError: name 'get_logger' is not defined
+    - test_mobile: NameError: name 'get_logger' is not defined
+    - test_pairing: NameError: name 'get_logger' is not defined
+    - test_perf: NameError: name 'get_logger' is not defined
+    - test_plan_mode: NameError: name 'get_logger' is not defined
+    ... and 21 more
+  Covered lines: 19535 / 20503
+  Coverage: 5.00%
+  Elapsed: 5126ms
+  Report: D:\MG_MGX\outputs\qa_r3\coverage_report.txt
+  JSON: D:\MG_MGX\outputs\qa_r3\coverage.json
+  [CRIT] < 20% 极低, MG 总代码 19k 行, 测试仅触 1%, Tech Debt #10

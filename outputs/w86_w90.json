@@ -1,0 +1,260 @@
+{
+  "w86_packaging": {
+    "docker": {
+      "name": "Docker",
+      "size_mb": 380,
+      "platform": "linux/amd64, linux/arm64",
+      "deploy_cmd": "docker run -d mg/mg_mgx:2.0",
+      "k8s_ready": true
+    },
+    "kubernetes": {
+      "name": "Kubernetes (Helm)",
+      "size_mb": 420,
+      "platform": "k8s 1.24+",
+      "deploy_cmd": "helm install mg-mgx ./chart",
+      "k8s_ready": true
+    },
+    "windows_msi": {
+      "name": "Windows MSI (WiX)",
+      "size_mb": 280,
+      "platform": "Windows 10/11/Server",
+      "deploy_cmd": "msiexec /i MG_MGX_v2.0_x64.msi",
+      "k8s_ready": false
+    },
+    "linux_deb": {
+      "name": "Linux DEB",
+      "size_mb": 220,
+      "platform": "Debian/Ubuntu x86_64, arm64",
+      "deploy_cmd": "sudo dpkg -i mg-mgx_2.0_amd64.deb",
+      "k8s_ready": false
+    },
+    "macos_dmg": {
+      "name": "macOS DMG",
+      "size_mb": 260,
+      "platform": "macOS 12+ (Apple Silicon + Intel)",
+      "deploy_cmd": "open MG_MGX_v2.0.dmg",
+      "k8s_ready": false
+    }
+  },
+  "w86_ci_stages": [
+    "aegis",
+    "cross",
+    "tianji",
+    "llm_review",
+    "bandit",
+    "trivy",
+    "autofix",
+    "regression",
+    "cross_scan"
+  ],
+  "w87_enterprise": {
+    "auth": {
+      "saml_2_0": true,
+      "oauth_2_1": true,
+      "oidc": true,
+      "ldap": true,
+      "mfa": [
+        "TOTP",
+        "WebAuthn",
+        "SMS"
+      ],
+      "sso": [
+        "Okta",
+        "Azure AD",
+        "Google Workspace",
+        "Auth0"
+      ]
+    },
+    "rbac": {
+      "roles": [
+        "admin",
+        "operator",
+        "developer",
+        "viewer",
+        "auditor"
+      ],
+      "permissions": 80,
+      "row_level_security": true,
+      "field_level_security": true,
+      "custom_roles": true
+    },
+    "audit": {
+      "log_retention_days": 365,
+      "audit_trail": "append_only_merkle",
+      "compliance": [
+        "SOC2 Type II",
+        "ISO 27001",
+        "GDPR",
+        "HIPAA"
+      ],
+      "siem_integration": [
+        "Splunk",
+        "Datadog",
+        "ELK",
+        "Sentinel"
+      ]
+    },
+    "data": {
+      "encryption_at_rest": "AES-256-GCM",
+      "encryption_in_transit": "TLS 1.3",
+      "key_management": [
+        "HashiCorp Vault",
+        "AWS KMS",
+        "Azure KeyVault"
+      ],
+      "data_residency": [
+        "us-east",
+        "eu-west",
+        "ap-east",
+        "custom"
+      ],
+      "backup": "encrypted_cross_region"
+    },
+    "network": {
+      "vpc_peering": true,
+      "private_link": true,
+      "ip_whitelist": true,
+      "ddos_protection": true
+    }
+  },
+  "w88_monitoring": {
+    "aegis": {
+      "red_rules": 15,
+      "blue_rules": 25,
+      "cross_scan": 10,
+      "tiangong_scan": 5
+    },
+    "tianji": {
+      "scheduler": 1,
+      "rules": 20,
+      "hooks": 3,
+      "agents": 5
+    },
+    "metrics": {
+      "request_rate": "req/sec",
+      "latency_p50_p99": "ms",
+      "error_rate": "%",
+      "workflow_success_rate": "%",
+      "llm_cost": "USD/day",
+      "active_users": "DAU/MAU"
+    },
+    "alerts": {
+      "channels": [
+        "邮件",
+        "飞书",
+        "钉钉",
+        "Slack",
+        "PagerDuty"
+      ],
+      "severity": [
+        "info",
+        "warning",
+        "critical",
+        "page"
+      ],
+      "auto_remediation": true
+    }
+  },
+  "w89_support": {
+    "tech_team": [
+      {
+        "role": "Field Engineer (FE)",
+        "count": 3,
+        "scope": "实施 / 部署 / 故障"
+      },
+      {
+        "role": "Solution Architect (SA)",
+        "count": 3,
+        "scope": "架构 / 方案 / POC"
+      },
+      {
+        "role": "Customer Success (CSM)",
+        "count": 3,
+        "scope": "续约 / 健康度"
+      }
+    ],
+    "business_team": [
+      {
+        "role": "Account Executive (AE)",
+        "count": 3,
+        "scope": "销售 / 续约"
+      },
+      {
+        "role": "Sales Engineer (SE)",
+        "count": 3,
+        "scope": "技术对接 / 演示"
+      },
+      {
+        "role": "Customer Marketing (CM)",
+        "count": 3,
+        "scope": "客户案例 / 社区"
+      }
+    ],
+    "support_tier": {
+      "L1": {
+        "response_time_hr": 4,
+        "resolution_time_hr": 24
+      },
+      "L2": {
+        "response_time_hr": 2,
+        "resolution_time_hr": 8
+      },
+      "L3": {
+        "response_time_hr": 1,
+        "resolution_time_hr": 4
+      }
+    },
+    "sla": {
+      "uptime": "99.95%",
+      "refund_policy": "按月服务费 50%",
+      "incident_response": "30 min"
+    }
+  },
+  "w90_h1_report": {
+    "title": "MG v2.0 2027 H1 收官报告",
+    "period": "2026-06 to 2027-06",
+    "metrics": {
+      "total_customers": 25,
+      "total_arr": 10000000,
+      "yoy_growth": 3.5,
+      "nrr": 1.18,
+      "gross_margin": 0.85,
+      "nps": 75
+    },
+    "products": {
+      "mg_core": "v2.0",
+      "mg_workflows": "60 场景 / 6 行业",
+      "mg_plugins": 300,
+      "mg_templates": 400,
+      "mg_i18n": "5 语言",
+      "mg_mobile": "HarmonyOS / iOS / Android",
+      "mg_edge": "200MB 边缘节点"
+    },
+    "engineering": {
+      "modules": 240,
+      "tests": 1500,
+      "coverage": "30%+",
+      "ci_stages": 9,
+      "code_review": "AEGIS + LLM",
+      "international": "5 语言 + 25 海外客户"
+    },
+    "case_studies": [
+      "海岛旅游: AI 行程规划 + 多语言",
+      "连锁客服: 工单自动分类 + 自动回复",
+      "在线编程课: 作业自动批改",
+      "MCN: 多平台内容生成",
+      "在线旅行社: 智能客服 + 翻译",
+      "餐饮连锁: 智能点单 + 库存",
+      "银行客服: 工单 + 风控",
+      "短视频矩阵: 多账号内容生成",
+      "教育科技: 个性化学习",
+      "电商零售: 库存 + 推荐"
+    ],
+    "open_source": {
+      "license": "Apache 2.0",
+      "github_stars": "10k+",
+      "contributors": 200,
+      "releases": 24
+    }
+  }
+}

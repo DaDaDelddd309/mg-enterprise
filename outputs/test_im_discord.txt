@@ -1,0 +1,22 @@
+﻿============================================================
+Discord 集成测试 (W6 D2)
+============================================================
+  [PASS] test_webhook_not_configured (401)
+  [PASS] test_webhook_send_text (204)
+  [PASS] test_webhook_send_embed (3 fields)
+  [PASS] test_webhook_send_with_buttons (2 buttons)
+  [PASS] test_webhook_error_response (429)
+  [PASS] test_bot_not_configured (401)
+  [PASS] test_bot_headers (Bot token)
+  [PASS] test_bot_send_message (msg_999)
+  [PASS] test_bot_edit_message
+  [PASS] test_bot_delete_message (204)
+  [PASS] test_bot_get_me (auto-set app_id)
+  [PASS] test_bot_register_slash (cmd_1)
+  [PASS] test_embed_field_inline
+  [PASS] test_embed_full (8 attrs)
+  [PASS] test_button_link_style (style=5)
+  [PASS] test_action_row_5_buttons
+
+Total: 16/16 tests passed
+[OK] All Discord tests passed

@@ -1,0 +1,24 @@
+﻿============================================================
+Slack 集成测试 (W6 D3)
+============================================================
+  [PASS] test_webhook_not_configured (401)
+  [PASS] test_webhook_send_text (ok)
+  [PASS] test_webhook_send_blocks (3 fields)
+  [PASS] test_webhook_error (404)
+  [PASS] test_bot_not_configured (401)
+  [PASS] test_bot_headers
+  [PASS] test_bot_post_message (ts=1234567890.123)
+  [PASS] test_bot_post_no_channel (400)
+  [PASS] test_bot_post_with_blocks (3 blocks)
+  [PASS] test_bot_update_message
+  [PASS] test_bot_delete_message
+  [PASS] test_bot_list_channels (2 ch)
+  [PASS] test_bot_get_user (U1)
+  [PASS] test_bot_add_reaction
+  [PASS] test_text_block
+  [PASS] test_section_block_fields (2 fields)
+  [PASS] test_actions_block (3 buttons)
+  [PASS] test_status_blocks_build (4 blocks)
+
+Total: 18/18 tests passed
+[OK] All Slack tests passed

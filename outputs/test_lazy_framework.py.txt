@@ -1,0 +1,28 @@
+﻿============================================================
+MG W30: 懒加载框架 (PEP 562) 测试
+============================================================
+  [OK] import mg = 1.25ms (< 50ms target)
+  [OK] eager API: version/author/paths/get_version
+  [OK] lazy dispatch: 1st=10.85ms, 2nd=0.0000ms (cache)
+  [OK] 20 submodules all lazy-loadable
+  [OK] dir(mg) has 97 entries (eager + lazy)
+  [OK] AttributeError clean raise
+[96mMG_MGX[0m init           [93m[--------------------]   0.0%[0m  path/version
+[96mMG_MGX[0m init           [92m[####################] 100.0%[0m  path/version OK
+[96mMG_MGX[0m splash         [93m[--------------------]   0.0%[0m  show splash
+[96mMG_MGX[0m splash         [92m[####################] 100.0%[0m  show splash OK
+[96mMG_MGX[0m core           [93m[--------------------]   0.0%[0m  core registry
+[96mMG_MGX[0m core           [92m[####################] 100.0%[0m  core registry OK
+[96mMG_MGX[0m lazy_ready     [93m[--------------------]   0.0%[0m  66 lazy
+[96mMG_MGX[0m lazy_ready     [92m[####################] 100.0%[0m  66 lazy OK
+[96mMG_MGX[0m background     [93m[--------------------]   0.0%[0m  sync load
+[96mMG_MGX[0m background     [92m[####################] 100.0%[0m  sync load SLOW(0ms)
+[96mMG_MGX[0m ready          [93m[--------------------]   0.0%[0m  ok
+[96mMG_MGX[0m ready          [92m[####################] 100.0%[0m  ok OK
+  [OK] boot() works: 377ms, 66 lazy
+  [OK] lazy cache == sys.modules['mg.boot']
+  [OK] 3000 lazy access: 0.00ms total, 0.0000ms avg
+  [OK] _EAGER not lazy-cached
+
+Total: 10 tests
+[OK] All W30 Lazy Framework tests passed

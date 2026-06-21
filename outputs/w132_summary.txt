@@ -1,0 +1,77 @@
+﻿python.exe : outer_fn called
+所在位置 行:1 字符: 193
++ ... ocation D:\MG_MGX; & $py -B -W ignore mg\w132_logging.py 2>&1 | Out-F ...
++                        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (outer_fn called:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+inner_fn called
+debug message
+info message
+warning message
+error message
+鎹曡幏鍒板紓甯?
+Traceback (most recent call last):
+  File "D:\MG_MGX\mg\w132_logging.py", line 416, in demo
+    raise ValueError("妯℃嫙寮傚父, 閭 user@example.com 娉勯湶娴嬭瘯")
+ValueError: 妯℃嫙寮傚父, 閭 user@example.com 娉勯湶娴嬭瘯
+鐢ㄦ埛鐧诲綍
+sub-logger mg.api ready
+sub-logger mg.workflow ready
+sub-logger mg.operator ready
+sub-logger mg.detective ready
+sub-logger mg.llm ready
+============================================================
+MG W132 鈥?缁熶竴缁撴瀯鍖栨棩蹇?(JSON + 閾捐矾杩借釜 + 鑴辨晱 + 杞浆)
+============================================================
+
+[1] PII 鑴辨晱 (5 绫?:
+  鍘? 鐢ㄦ埛閭: alice@example.com 娉ㄥ唽
+  鑴? 鐢ㄦ埛閭: ******[email] 娉ㄥ唽
+  鍘? 鎵嬫満 13800138000 宸茬粦瀹?
+  鑴? 鎵嬫満 ******[phone_cn] 宸茬粦瀹?
+  鍘? 韬唤璇?110101199001011234 楠岃瘉
+  鑴? 韬唤璇?******[id_card_cn] 楠岃瘉
+  鍘? 淇＄敤鍗?6222 0202 0000 1234 567
+  鑴? 淇＄敤鍗?******[credit_card] 567
+  鍘? 鏈嶅姟鍣?IP 192.168.1.100
+  鑴? 鏈嶅姟鍣?IP ******[ipv4]
+  鍘? API key: sk-proj-abcdefghijklmnopqrst
+  鑴? API key: sk-proj-abcdefghijklmnopqrst
+  鍘? Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIxMjM0NSJ9.abc
+  鑴? ******[bearer_token]
+
+[2] StructuredLogger 鍒濆鍖?
+  logger 鍒濆鍖? dir=D:/MG_MGX/outputs/w132_logs, max_bytes=10MB, backups=3
+
+[3] 閾捐矾杩借釜 ID (璺ㄥ嚱鏁颁紶鎾?:
+  trace_id: trace_2025062101
+  span_id: e71edac4
+    inner: trace_id=trace_2025062101, span_id=e71edac4
+    outer: trace_id=trace_2025062101, span_id=e71edac4
+
+[4] 澶氱骇鍒棩蹇?
+
+[5] 寮傚父鏃ュ織 (exc_info):
+
+[6] PII 鍦?extra 瀛楁鑷姩鑴辨晱:
+
+[7] 鏃ュ織鏂囦欢楠岃瘉:
+  鏃ュ織鏂囦欢鏁? 1
+  鏈€鏂版枃浠? demo.log (3264 bytes)
+    [ERROR] error message
+      trace_id=trace_2025062101, span_id=e71edac4
+    [ERROR] 鎹曡幏鍒板紓甯?
+      trace_id=trace_2025062101, span_id=e71edac4
+    [INFO] 鐢ㄦ埛鐧诲綍
+      trace_id=trace_2025062101, span_id=e71edac4
+      鑴辨晱 [user_email]: ******[email]
+
+[8] 瀛?logger:
+  鍒濆鍖? mg.api
+  鍒濆鍖? mg.workflow
+  鍒濆鍖? mg.operator
+  鍒濆鍖? mg.detective
+  鍒濆鍖? mg.llm
+
+鎶ュ憡: D:\MG_MGX\outputs\w132_logging.json

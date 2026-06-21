@@ -1,0 +1,10 @@
+{
+  "tasks": [
+    {
+      "name": "test_task_001",
+      "interval_sec": 60,
+      "command": "echo hello",
+      "enabled": true
+    }
+  ]
+}

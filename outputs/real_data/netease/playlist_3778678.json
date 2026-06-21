@@ -1,0 +1,83 @@
+{
+  "id": 3778678,
+  "name": "热歌榜",
+  "cover": "https://p1.music.126.net/0SUEG8yDACfx0Bw2MYFv4Q==/109951170048519512.jpg",
+  "play_count": 13965431808,
+  "track_count": 200,
+  "creator": "网易云音乐",
+  "tracks_sample": [
+    {
+      "id": 3382908505,
+      "name": "玻璃",
+      "artists": [
+        "Gareth.T"
+      ]
+    },
+    {
+      "id": 1973665667,
+      "name": "海屿你",
+      "artists": [
+        "马也_Crabbit"
+      ]
+    },
+    {
+      "id": 2163210456,
+      "name": "两 难",
+      "artists": [
+        "加木"
+      ]
+    },
+    {
+      "id": 2145353565,
+      "name": "Баллада",
+      "artists": [
+        "Xcho",
+        "МОТ"
+      ]
+    },
+    {
+      "id": 2600493765,
+      "name": "恋人",
+      "artists": [
+        "李荣浩"
+      ]
+    },
+    {
+      "id": 1851652156,
+      "name": "忘不掉的你",
+      "artists": [
+        "h3R3"
+      ]
+    },
+    {
+      "id": 29777545,
+      "name": "Angel",
+      "artists": [
+        "尹美莱",
+        "Tiger JK",
+        "비지 (Bizzy)"
+      ]
+    },
+    {
+      "id": 215382,
+      "name": "雨过后的风景",
+      "artists": [
+        "Dizzy Dizzo (蔡诗芸)"
+      ]
+    },
+    {
+      "id": 3388509025,
+      "name": "12.31",
+      "artists": [
+        "郑润泽"
+      ]
+    },
+    {
+      "id": 1842728629,
+      "name": "如果呢",
+      "artists": [
+        "郑润泽"
+      ]
+    }
+  ]
+}

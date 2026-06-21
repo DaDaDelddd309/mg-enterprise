@@ -1,0 +1,36 @@
+﻿============================================================
+MG W64 Wasm Plugin Sandbox 演示
+============================================================
+
+[1] 跑合法 Plugin:
+  ok: False
+  error: output parse failed: Expecting value: line 1 column 1 (char 0)
+  stderr: 
+
+[2] Plugin 想发网络 (被拒):
+  ok: False
+  inner_ok: None
+  blocked: None
+  error: 
+
+[3] Plugin 想读非白名单路径 (被拒):
+  inner_ok: None
+  blocked: None
+  error: 
+
+[4] WASM Runtime (实验性):
+  available: True
+
+[5] Plugin 跑太久 (被超时 kill):
+  ok: False
+  killed: True
+  error: timeout after 3s
+
+============================================================
+Summary: Plugin Sandbox 真实现
+  - 进程级隔离 + rlimit (CPU/mem/fd)
+  - 路径白名单 (C:/Windows 拒)
+  - 网络黑名单 (sandbox 内禁 socket)
+  - 资源超时 (cpu_seconds 2s)
+  - WASM runtime (wasmtime, 实验性)
+============================================================

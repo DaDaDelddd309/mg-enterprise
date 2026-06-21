@@ -1,0 +1,39 @@
+﻿============================================================
+MG W33: operators/ 老基建补测 (16 算子)
+============================================================
+python.exe : [06/19/26 01:15:09] INFO     Loaded 0 cron tasks from DB                       
+所在位置 行:30 字符: 5
++     & $py "tests\$t" 2>&1 | Out-File -Encoding utf8 "outputs\${t}.txt ...
++     ~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: ([06/19/26 01:15...               :String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+                    INFO     Scheduler loop started, 0 tasks, interval=1.0s    
+                    INFO     Cron scheduler started                            
+                    ERROR    Scheduler loop error: cannot access local variable
+                             'next_run_dt' where it is not associated with a   
+                             value                                             
+                    INFO     Loaded 3 undo snapshots                           
+  [OK] operator base (BaseOperator)
+  [OK] op file: read/write/copy
+  [OK] op file: glob
+  [OK] op shell: import + API
+  [OK] op shell: command execution
+  [OK] op process: import
+  [OK] op process: list method exists
+  [OK] op cron: import + parse
+  [OK] op undo: import + Snapshot
+  [OK] op websearch: import
+  [OK] op git: import
+  [OK] op window: import
+  [OK] op browser: import
+  [OK] op mouse: import
+  [OK] op keyboard: import
+  [OK] op screen: import
+  [OK] op vision: import
+  [OK] op audio: import
+  [OK] op llm: import
+  [OK] 16 operator modules import OK
+
+Total: 20 tests
+[OK] All W33 operator tests passed

@@ -1,0 +1,19 @@
+﻿python.exe : ALLOWED_PATHS: ['C', '\\Users\\Administrator\\.mavis\\.opencode\\tmp\\mg_dbg_8tjzydri']
+所在位置 行:7 字符: 1
++ & $py scripts\_sandbox_debug.py 2>&1 | Out-File -Encoding utf8 D:\MG_ ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (ALLOWED_PATHS: ..._dbg_8tjzydri']:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+MG_NETWORK: 0
+Network blocked
+Loading: C:\Users\Administrator\AppData\Local\Temp\mg_demo_xxxx\net_plugin.py
+File exists: False
+File content:
+  check_path(C:\Users\Administrator\AppData\Local\Temp\mg_demo_xxxx\net_plugin.py) abs=C:\Users\Administrator\AppData\L
+ocal\Temp\mg_demo_xxxx\net_plugin.py
+    vs D:\MG_MGX\C: False
+    vs D:\Users\Administrator\.mavis\.opencode\tmp\mg_dbg_8tjzydri: False
+load err: path not allowed: C:\Users\Administrator\AppData\Local\Temp\mg_demo_xxxx\net_plugin.py
+Other err: FileNotFoundError [Errno 2] No such file or directory: 'C:\\Users\\Administrator\\AppData\\Local\\Temp\\mg_d
+emo_xxxx\\net_plugin.py'

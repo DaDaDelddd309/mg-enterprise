@@ -1,0 +1,312 @@
+{
+  "timestamp": "2026-06-21T11:47:41.151394+00:00",
+  "python": {
+    "version": "3.12.3",
+    "major": 3,
+    "minor": 12,
+    "micro": 3,
+    "executable": "C:\\Users\\Administrator\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+    "prefix": "C:\\Users\\Administrator\\AppData\\Local\\Programs\\Python\\Python312",
+    "base_prefix": "C:\\Users\\Administrator\\AppData\\Local\\Programs\\Python\\Python312",
+    "platform": "win32"
+  },
+  "os": {
+    "system": "Windows",
+    "release": "10",
+    "version": "10.0.19045",
+    "machine": "AMD64",
+    "platform": "Windows-10-10.0.19045-SP0",
+    "node": "CHINAMI-Q51NJ5H",
+    "uname": [
+      "Windows",
+      "CHINAMI-Q51NJ5H",
+      "10",
+      "10.0.19045",
+      "AMD64",
+      "Intel64 Family 6 Model 154 Stepping 3, GenuineIntel"
+    ]
+  },
+  "cpu": {
+    "physical_cores": 10,
+    "logical_cores": 16,
+    "current_freq_mhz": 2300.0,
+    "max_freq_mhz": 2300.0,
+    "current_usage_pct": 7.8,
+    "load_avg": [
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  "memory": {
+    "total_gb": 15.74,
+    "available_gb": 5.67,
+    "used_gb": 10.08,
+    "used_pct": 64.0
+  },
+  "disk": [
+    {
+      "device": "C:\\",
+      "mountpoint": "C:\\",
+      "fstype": "NTFS",
+      "total_gb": 300.0,
+      "used_gb": 267.09,
+      "free_gb": 32.91,
+      "used_pct": 89.0
+    },
+    {
+      "device": "D:\\",
+      "mountpoint": "D:\\",
+      "fstype": "NTFS",
+      "total_gb": 653.56,
+      "used_gb": 568.53,
+      "free_gb": 85.03,
+      "used_pct": 87.0
+    },
+    {
+      "device": "F:\\",
+      "mountpoint": "F:\\",
+      "fstype": "NTFS",
+      "total_gb": 931.51,
+      "used_gb": 862.48,
+      "free_gb": 69.03,
+      "used_pct": 92.6
+    }
+  ],
+  "network": {
+    "hostname": "CHINAMI-Q51NJ5H",
+    "fqdn": "CHINAMI-Q51NJ5H",
+    "interfaces": [
+      {
+        "name": "以太网",
+        "is_up": false,
+        "speed_mbps": 0,
+        "addresses": [
+          "169.254.24.210"
+        ]
+      },
+      {
+        "name": "蓝牙网络连接",
+        "is_up": false,
+        "speed_mbps": 3,
+        "addresses": [
+          "169.254.185.30"
+        ]
+      },
+      {
+        "name": "以太网 2",
+        "is_up": true,
+        "speed_mbps": 1000,
+        "addresses": [
+          "192.168.56.1"
+        ]
+      },
+      {
+        "name": "vEthernet (Default Switch)",
+        "is_up": true,
+        "speed_mbps": 4294,
+        "addresses": [
+          "172.25.240.1"
+        ]
+      },
+      {
+        "name": "Loopback Pseudo-Interface 1",
+        "is_up": true,
+        "speed_mbps": 1073,
+        "addresses": [
+          "127.0.0.1"
+        ]
+      },
+      {
+        "name": "Tailscale",
+        "is_up": true,
+        "speed_mbps": 4294,
+        "addresses": [
+          "100.65.106.97"
+        ]
+      },
+      {
+        "name": "WLAN",
+        "is_up": true,
+        "speed_mbps": 411,
+        "addresses": [
+          "192.168.2.110"
+        ]
+      },
+      {
+        "name": "本地连接* 1",
+        "is_up": false,
+        "speed_mbps": 0,
+        "addresses": [
+          "169.254.37.214"
+        ]
+      },
+      {
+        "name": "本地连接* 2",
+        "is_up": false,
+        "speed_mbps": 0,
+        "addresses": [
+          "169.254.186.167"
+        ]
+      }
+    ],
+    "dns_resolution": {
+      "localhost": "127.0.0.1",
+      "github.com": "20.205.243.166",
+      "pypi.org": "151.101.0.223"
+    },
+    "outbound_test": {
+      "https://pypi.org": {
+        "status": 200,
+        "ms": 221.76
+      },
+      "https://github.com": {
+        "status": 200,
+        "ms": 382.03
+      }
+    }
+  },
+  "dependencies": [
+    {
+      "module": "fastapi",
+      "pip_name": "fastapi",
+      "version": "0.135.3",
+      "import_ms": 0.0,
+      "status": "ok"
+    },
+    {
+      "module": "uvicorn",
+      "pip_name": "uvicorn",
+      "version": "0.44.0",
+      "import_ms": 0.0,
+      "status": "ok"
+    },
+    {
+      "module": "pydantic",
+      "pip_name": "pydantic",
+      "version": "2.12.5",
+      "import_ms": 0.0,
+      "status": "ok"
+    },
+    {
+      "module": "sqlalchemy",
+      "pip_name": "2.0",
+      "version": "2.0.49",
+      "import_ms": 0.0,
+      "status": "ok"
+    },
+    {
+      "module": "prometheus_client",
+      "pip_name": "prometheus_client",
+      "version": "unknown",
+      "import_ms": 0.0,
+      "status": "ok"
+    },
+    {
+      "module": "bcrypt",
+      "pip_name": "bcrypt",
+      "version": "5.0.0",
+      "import_ms": 0.0,
+      "status": "ok"
+    },
+    {
+      "module": "cryptography",
+      "pip_name": "cryptography",
+      "version": "46.0.7",
+      "import_ms": 0.0,
+      "status": "ok"
+    },
+    {
+      "module": "bleach",
+      "pip_name": "bleach",
+      "version": "6.3.0",
+      "import_ms": 0.0,
+      "status": "ok"
+    },
+    {
+      "module": "aiohttp",
+      "pip_name": "aiohttp",
+      "version": "3.13.5",
+      "import_ms": 0.0,
+      "status": "ok"
+    },
+    {
+      "module": "PIL",
+      "pip_name": "Pillow",
+      "version": "10.4.0",
+      "import_ms": 0.0,
+      "status": "ok"
+    },
+    {
+      "module": "cv2",
+      "pip_name": "opencv-python",
+      "version": "4.10.0",
+      "import_ms": 0.0,
+      "status": "ok"
+    },
+    {
+      "module": "bs4",
+      "pip_name": "beautifulsoup4",
+      "version": "4.14.3",
+      "import_ms": 0.0,
+      "status": "ok"
+    },
+    {
+      "module": "yaml",
+      "pip_name": "PyYAML",
+      "version": "6.0.3",
+      "import_ms": 0.0,
+      "status": "ok"
+    },
+    {
+      "module": "requests",
+      "pip_name": "requests",
+      "version": "2.33.1",
+      "import_ms": 0.0,
+      "status": "ok"
+    },
+    {
+      "module": "locust",
+      "pip_name": "locust",
+      "status": "missing",
+      "error": "No module named 'locust'"
+    }
+  ],
+  "permissions": [
+    {
+      "path": "D:\\MG_MGX\\outputs",
+      "writable": true,
+      "status": "ok"
+    },
+    {
+      "path": "D:\\MG_MGX\\outputs\\logs",
+      "writable": true,
+      "status": "ok"
+    },
+    {
+      "path": "D:\\MG_MGX\\outputs\\crash",
+      "writable": true,
+      "status": "ok"
+    },
+    {
+      "path": "D:\\MG_MGX\\data",
+      "writable": true,
+      "status": "ok"
+    }
+  ],
+  "env_vars": {
+    "all_mg_vars": {},
+    "critical": {
+      "MG_ENV": null,
+      "MG_LOG_LEVEL": null,
+      "MG_DB": null,
+      "MG_PORT": null,
+      "MG_JWT_SECRET": "not_set"
+    }
+  },
+  "overall_ok": false,
+  "warnings": [
+    "依赖缺失: locust"
+  ],
+  "errors": []
+}

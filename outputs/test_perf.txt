@@ -1,0 +1,66 @@
+﻿============================================================
+Perf 基准 + 趋势 + CI 测试 (W13 D5)
+============================================================
+  [PASS] test_perf_metric_to_dict
+  [PASS] test_perf_metric_passed
+  [PASS] test_bench_import_time (9 modules)
+  [PASS] test_bench_function_time (4 fns)
+  [PASS] test_bench_cli_startup (cli=42ms)
+  [PASS] test_bench_memory (1 metric(s))
+  [PASS] test_run_benchmarks (15/15 passed, score=100)
+  [PASS] test_perf_report_to_dict
+  [PASS] test_perf_report_overall_score (1/2 -> 50)
+  [PASS] test_load_history_empty (31 snapshots)
+  [PASS] test_save_snapshot (perf_20260619_031550.json)
+  [PASS] test_detect_regressions_none (same)
+  [PASS] test_detect_regressions_real (+100.0%)
+python.exe : Traceback (most recent call last):
+所在位置 行:9 字符: 5
++     & $py tests\$f 2>&1 | Out-File -Encoding utf8 D:\MG_MGX\outputs\$ ...
++     ~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Traceback (most recent call last)::String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  File "D:\MG_MGX\tests\test_perf.py", line 249, in main
+    if t():
+       ^^^
+  File "D:\MG_MGX\tests\test_perf.py", line 198, in test_ci_gate_5_stages
+    assert len(stages) == 8
+           ^^^^^^^^^^^^^^^^
+AssertionError
+  [PASS] test_update_trend (30 snapshots)
+  [FAIL] test_ci_gate_5_stages: 
+============================================================
+MG CI 网关 - W15 (8 stage)
+============================================================
+
+[SKIP] aegis
+
+[SKIP] cross
+
+[SKIP] tianji
+
+[SKIP] llm_review
+
+[SKIP] bandit
+
+[SKIP] trivy
+
+[SKIP] autofix
+
+>>> CROSS_SCAN
+  [PASS] score=100/100, 197ms
+
+[SKIP] regression
+
+============================================================
+OVERALL: 100/100  (PASS)
+Threshold: 80
+Total: 197ms
+============================================================
+
+Report: D:\MG_MGX\outputs\qa_r3\ci_gate.json
+  [PASS] test_ci_gate_skip_llm
+
+Total: 15/16 tests passed
+[FAIL] 1 tests failed

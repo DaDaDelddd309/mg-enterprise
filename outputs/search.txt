@@ -1,0 +1,10 @@
+﻿Tip: wrap JSON in single quotes, e.g. mavis mcp call <srv> <tool> '{"key":"value"}'
+Or use --stdin: echo '{"key":"value"}' | mavis mcp call <srv> <tool> --stdin
+Or use --file:  mavis mcp call <srv> <tool> --file args.json
+mavis : Error: Invalid JSON: Expected property name or '}' in JSON at position 1 (line 1 column 2)
+所在位置 行:2 字符: 1
++ mavis mcp call matrix matrix_web_search '{"query": "AGI 2026 最新", "co ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Error: Invalid ...ine 1 column 2):String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 

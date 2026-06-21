@@ -1,0 +1,113 @@
+{
+  "demo1_wait_first": {
+    "total_candidates": 5,
+    "completed": 5,
+    "succeeded": 3,
+    "first_success_ms": 200.1677,
+    "winner": {
+      "strategy": "css",
+      "elapsed_ms": 200.1677
+    },
+    "ranked": [
+      {
+        "strategy": "css",
+        "success": true,
+        "elapsed_ms": 200.1677,
+        "score": 1.0
+      },
+      {
+        "strategy": "aria",
+        "success": true,
+        "elapsed_ms": 300.9862,
+        "score": 1.0
+      },
+      {
+        "strategy": "js",
+        "success": true,
+        "elapsed_ms": 800.6042,
+        "score": 1.0
+      },
+      {
+        "strategy": "name_attr",
+        "success": false,
+        "elapsed_ms": 100.1504,
+        "score": 0.0
+      },
+      {
+        "strategy": "xpath",
+        "success": false,
+        "elapsed_ms": 500.6563,
+        "score": 0.0
+      }
+    ],
+    "abandoned": []
+  },
+  "demo2_rank_all": {
+    "total_candidates": 4,
+    "completed": 4,
+    "succeeded": 3,
+    "first_success_ms": 0.0,
+    "winner": {
+      "strategy": "css_fast",
+      "elapsed_ms": 150.6722
+    },
+    "ranked": [
+      {
+        "strategy": "css_fast",
+        "success": true,
+        "elapsed_ms": 150.6722,
+        "score": 1.0
+      },
+      {
+        "strategy": "aria_ok",
+        "success": true,
+        "elapsed_ms": 400.2465,
+        "score": 1.0
+      },
+      {
+        "strategy": "xpath_slow",
+        "success": true,
+        "elapsed_ms": 2001.0414,
+        "score": 1.0
+      },
+      {
+        "strategy": "js_mid",
+        "success": false,
+        "elapsed_ms": 600.181,
+        "score": 0.0
+      }
+    ],
+    "abandoned": []
+  },
+  "demo3_navigation": {
+    "total_candidates": 3,
+    "completed": 3,
+    "succeeded": 2,
+    "first_success_ms": 200.4823,
+    "winner": {
+      "strategy": "url_a",
+      "elapsed_ms": 200.4823
+    },
+    "ranked": [
+      {
+        "strategy": "url_b",
+        "success": true,
+        "elapsed_ms": 150.2539,
+        "score": 1.0
+      },
+      {
+        "strategy": "url_a",
+        "success": true,
+        "elapsed_ms": 200.4823,
+        "score": 1.0
+      },
+      {
+        "strategy": "url_c",
+        "success": false,
+        "elapsed_ms": 501.0516,
+        "score": 0.0
+      }
+    ],
+    "abandoned": []
+  }
+}

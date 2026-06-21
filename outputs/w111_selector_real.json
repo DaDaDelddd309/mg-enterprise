@@ -1,0 +1,139 @@
+{
+  "ts": 1781892264.770933,
+  "fields_v1_count": 2,
+  "fields_v2_count": 2,
+  "test_results": [
+    {
+      "primary": {
+        "strategy": "primary",
+        "selector": "#username",
+        "matched": true,
+        "score": 1.0,
+        "reason": "exact match",
+        "candidates": [
+          {
+            "element": "<input class=\"form-input\" id=\"username\" name=\"username\" placeholder=\"请输入用户名\" type=\"text\"/>",
+            "attrs": {
+              "id": "username",
+              "name": "username",
+              "class": [
+                "form-input"
+              ],
+              "type": "text",
+              "placeholder": "请输入用户名"
+            },
+            "text": ""
+          }
+        ]
+      },
+      "fallbacks": [],
+      "healed": false,
+      "healed_from": "",
+      "elapsed_ms": 0.1524,
+      "found": true,
+      "element": {
+        "tag": "input",
+        "attrs": {
+          "id": "username",
+          "name": "username",
+          "class": [
+            "form-input"
+          ],
+          "type": "text",
+          "placeholder": "请输入用户名"
+        },
+        "text": ""
+      }
+    },
+    {
+      "primary": {
+        "strategy": "primary",
+        "selector": "#username",
+        "matched": false,
+        "score": 0,
+        "reason": "no match",
+        "candidates": []
+      },
+      "fallbacks": [
+        {
+          "strategy": "text_fallback",
+          "selector": "text='用户名'",
+          "matched": true,
+          "score": 0.6,
+          "reason": "text match 1 candidates",
+          "candidates": [
+            {
+              "element": "<label for=\"user_field\">用户名</label>",
+              "attrs": {
+                "for": "user_field"
+              },
+              "text": "用户名",
+              "match_type": "contains"
+            }
+          ]
+        }
+      ],
+      "healed": true,
+      "healed_from": "text",
+      "elapsed_ms": 0.2164,
+      "found": true,
+      "element": {
+        "tag": "label",
+        "attrs": {
+          "for": "user_field"
+        },
+        "text": "用户名"
+      }
+    },
+    {
+      "primary": {
+        "strategy": "primary",
+        "selector": ".btn.primary",
+        "matched": false,
+        "score": 0,
+        "reason": "no match",
+        "candidates": []
+      },
+      "fallbacks": [
+        {
+          "strategy": "text_fallback",
+          "selector": "text='登录'",
+          "matched": true,
+          "score": 0.6,
+          "reason": "text match 1 candidates",
+          "candidates": [
+            {
+              "element": "<button class=\"MuiButton-root primary\" id=\"login_action\" type=\"submit\">登录</button>",
+              "attrs": {
+                "id": "login_action",
+                "class": [
+                  "MuiButton-root",
+                  "primary"
+                ],
+                "type": "submit"
+              },
+              "text": "登录",
+              "match_type": "contains"
+            }
+          ]
+        }
+      ],
+      "healed": true,
+      "healed_from": "text",
+      "elapsed_ms": 0.133,
+      "found": true,
+      "element": {
+        "tag": "button",
+        "attrs": {
+          "id": "login_action",
+          "class": [
+            "MuiButton-root",
+            "primary"
+          ],
+          "type": "submit"
+        },
+        "text": "登录"
+      }
+    }
+  ]
+}

@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<title>MG CI Dashboard</title>
+<style>
+body { font-family: system-ui; background: #1a1a1a; color: #fff; margin: 0; padding: 20px; }
+h1 { color: #3498DB; margin-bottom: 20px; }
+.card { background: #2a2a2a; border-radius: 8px; padding: 20px; margin-bottom: 20px; }
+.big { font-size: 72px; font-weight: bold; color: #F39C12; text-align: center; }
+.status { text-align: center; font-size: 24px; margin-top: 10px; }
+.stages { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; }
+.stage { background: #1a1a1a; border-radius: 6px; padding: 12px; text-align: center; }
+.stage-name { font-size: 14px; color: #999; margin-bottom: 6px; }
+.stage-score { font-size: 32px; font-weight: bold; color: #fff; border-radius: 4px; padding: 4px; }
+.stage-status { font-size: 11px; color: #999; margin-top: 4px; }
+table { width: 100%; border-collapse: collapse; color: #fff; }
+th, td { padding: 8px 12px; text-align: left; border-bottom: 1px solid #444; }
+th { background: #1a1a1a; }
+.stat { display: inline-block; margin-right: 30px; }
+.stat-val { font-size: 24px; font-weight: bold; color: #3498DB; }
+.stat-lbl { font-size: 12px; color: #999; }
+</style>
+</head>
+<body>
+<h1>MG CI Gateway Dashboard</h1>
+<div class="card">
+    <div class="big">89/100</div>
+    <div class="status">Status: FAIL</div>
+    <div style="text-align:center;margin-top:20px">
+        <div class="stat"><div class="stat-val">2</div><div class="stat-lbl">总快照</div></div>
+        <div class="stat"><div class="stat-val">0</div><div class="stat-lbl">通过</div></div>
+        <div class="stat"><div class="stat-val">0%</div><div class="stat-lbl">通过率</div></div>
+    </div>
+</div>
+<div class="card">
+    <h2>4 Stage</h2>
+    <div class="stages"><div class="stage">
+            <div class="stage-name">AEGIS</div>
+            <div class="stage-score" style="background:#2ECC71">100</div>
+            <div class="stage-status">PASS (25ms)</div>
+        </div><div class="stage">
+            <div class="stage-name">CROSS</div>
+            <div class="stage-score" style="background:#F39C12">71</div>
+            <div class="stage-status">FAIL (1230ms)</div>
+        </div><div class="stage">
+            <div class="stage-name">TIANJI</div>
+            <div class="stage-score" style="background:#2ECC71">100</div>
+            <div class="stage-status">PASS (1ms)</div>
+        </div><div class="stage">
+            <div class="stage-name">REGRESSION</div>
+            <div class="stage-score" style="background:#2ECC71">100</div>
+            <div class="stage-status">PASS (76939ms)</div>
+        </div></div>
+</div>
+<div class="card">
+    <h2>趋势 (最近 20 个)</h2>
+    <svg width="800" height="220" style="background:#fafafa;border:1px solid #ddd"><rect x="30" y="10" width="12" height="12" fill="#3498DB"/><text x="48" y="20" font-size="12" fill="#333">AEGIS</text><rect x="150" y="10" width="12" height="12" fill="#E74C3C"/><text x="168" y="20" font-size="12" fill="#333">Cross</text><rect x="270" y="10" width="12" height="12" fill="#9B59B6"/><text x="288" y="20" font-size="12" fill="#333">Tianji</text><rect x="390" y="10" width="12" height="12" fill="#2ECC71"/><text x="408" y="20" font-size="12" fill="#333">Regression</text><line x1="30" y1="170" x2="770" y2="170" stroke="#999"/><line x1="30" y1="30" x2="30" y2="170" stroke="#999"/><text x="25" y="174.0" text-anchor="end" font-size="10" fill="#999">0</text><text x="25" y="104.0" text-anchor="end" font-size="10" fill="#999">50</text><text x="25" y="34.0" text-anchor="end" font-size="10" fill="#999">100</text><polyline points="30.0,30.0 770.0,30.0" fill="none" stroke="#3498DB" stroke-width="2"/><polyline points="30.0,70.6 770.0,70.6" fill="none" stroke="#E74C3C" stroke-width="2"/><polyline points="30.0,30.0 770.0,30.0" fill="none" stroke="#9B59B6" stroke-width="2"/><polyline points="30.0,30.0 770.0,30.0" fill="none" stroke="#2ECC71" stroke-width="2"/></svg>
+</div>
+<div class="card">
+    <h2>最近 10 个快照</h2>
+    <table>
+        <tr><th>时间</th><th>Overall</th><th>Status</th><th>AEGIS</th><th>Cross</th><th>Tianji</th><th>Regression</th><th>耗时</th></tr>
+        <tr>
+            <td>2026-06-18T11:23:01.222000</td>
+            <td style="color:#F39C12;font-weight:bold">89/100</td>
+            <td>FAIL</td>
+            <td>100</td>
+            <td>71</td>
+            <td>100</td>
+            <td>100</td>
+            <td>78198ms</td>
+        </tr><tr>
+            <td>2026-06-18T11:20:50.604000</td>
+            <td style="color:#F39C12;font-weight:bold">89/100</td>
+            <td>FAIL</td>
+            <td>100</td>
+            <td>71</td>
+            <td>100</td>
+            <td>100</td>
+            <td>77790ms</td>
+        </tr>
+    </table>
+</div>
+<div class="card" style="text-align:center;color:#666">
+    MG CI Gateway v1.0 - 2026-06-18T11:23:01.307211
+</div>
+</body>
+</html>

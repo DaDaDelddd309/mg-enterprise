@@ -1,0 +1,8 @@
+{
+  "name": "selenium",
+  "version": "4.45.0",
+  "summary": "Official Python bindings for Selenium WebDriver",
+  "home_page": "https://www.selenium.dev",
+  "license": "Apache-2.0",
+  "python_requires": ">=3.10"
+}

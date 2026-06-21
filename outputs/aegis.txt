@@ -1,0 +1,25 @@
+﻿============================================================
+MG W29 AEGIS Cross-Project Scan Tests
+============================================================
+  [PASS] test_scan_clean_project
+  [PASS] test_scan_bare_except
+  [PASS] test_scan_except_pass
+  [PASS] test_scan_print_residue
+  [PASS] test_scan_todo_comment
+  [PASS] test_scan_long_line
+  [PASS] test_scan_hardcoded_secret
+  [PASS] test_scan_eval_use
+  [PASS] test_scan_large_file
+  [PASS] test_scan_skip_dirs
+  [PASS] test_scan_typescript
+  [PASS] test_scan_not_found
+  [PASS] test_scan_multiple
+  [PASS] test_result_to_dict (red=405, blue=3675)
+  [PASS] test_render_report
+  [PASS] test_save_report
+  [PASS] test_scan_real_mg_no_crash (216 files, 193ms)
+  apps/: 15 files, 1 red, 0 blue
+  [PASS] test_scan_apps
+
+Total: 18 tests
+[OK] All Cross-Scan tests passed

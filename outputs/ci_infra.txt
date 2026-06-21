@@ -1,0 +1,82 @@
+﻿============================================================
+CI 网关 + Hooks + Dashboard 测试 (W10 D6)
+============================================================
+  [PASS] test_ci_gate_imports (run_gate + GateResult)
+  [PASS] test_ci_gate_stages (8 stages)
+============================================================
+MG CI 网关 - W15 (8 stage)
+============================================================
+
+[SKIP] aegis
+
+[SKIP] cross
+
+[SKIP] tianji
+
+[SKIP] llm_review
+
+[SKIP] bandit
+
+[SKIP] trivy
+
+[SKIP] autofix
+
+[SKIP] cross_scan
+
+[SKIP] regression
+
+============================================================
+OVERALL: 100/100  (PASS)
+Threshold: 80
+Total: 0ms
+============================================================
+
+Report: D:\MG_MGX\outputs\qa_r3\ci_gate.json
+  [PASS] test_ci_gate_score_weights (all skip -> 100)
+============================================================
+MG CI 网关 - W15 (8 stage)
+============================================================
+
+[SKIP] aegis
+
+>>> CROSS
+  [FAIL] score=0/100, 1515ms
+
+>>> TIANJI
+  [PASS] score=100/100, 2ms
+
+>>> LLM_REVIEW
+  [PASS] score=100/100, 67ms
+
+>>> BANDIT
+  [FAIL] score=19/100, 25319ms
+
+>>> TRIVY
+  [PASS] score=100/100, 1ms
+
+>>> AUTOFIX
+  [FAIL] score=50/100, 24326ms
+
+>>> CROSS_SCAN
+  [FAIL] score=0/100, 198ms
+
+[SKIP] regression
+
+============================================================
+OVERALL: 65/100  (FAIL)
+Threshold: 80
+Total: 51431ms
+============================================================
+
+Report: D:\MG_MGX\outputs\qa_r3\ci_gate.json
+  [PASS] test_ci_gate_skip_args (aegis skipped)
+  [PASS] test_pre_commit_script (parseable + 3 funcs)
+  [PASS] test_install_hooks_script
+  [PASS] test_cron_audit_script (snapshot + trend)
+  [PASS] test_dashboard_script (svg + html)
+  [PASS] test_dashboard_exists (HTML)
+  [PASS] test_history_trend (2 snapshot)
+  [PASS] test_history_snapshot (2 files)
+
+Total: 11/11 tests passed
+[OK] All CI infrastructure tests passed

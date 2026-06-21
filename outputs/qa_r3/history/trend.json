@@ -1,0 +1,26 @@
+{
+  "snapshots": [
+    {
+      "ts_ms": 1781752850604,
+      "ts_iso": "2026-06-18T11:20:50.604000",
+      "overall_pass": false,
+      "overall_score": 89,
+      "aegis_score": 100,
+      "cross_score": 71,
+      "tianji_score": 100,
+      "regression_score": 100,
+      "duration_ms": 77790
+    },
+    {
+      "ts_ms": 1781752981222,
+      "ts_iso": "2026-06-18T11:23:01.222000",
+      "overall_pass": false,
+      "overall_score": 89,
+      "aegis_score": 100,
+      "cross_score": 71,
+      "tianji_score": 100,
+      "regression_score": 100,
+      "duration_ms": 78198
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+﻿============================================================
+MG W74 v2 真视频处理 (OpenCV)
+============================================================
+
+[0] 生成测试视频 (3 场景):
+  saved: D:\MG_MGX\outputs\test_video.mp4 (100 frames, 3 scenes)
+
+[1] 真 OpenCV 帧提取 (采样):
+  extracted: 20 frames
+    [0] t=0.00s hist_len=256
+    [1] t=0.20s hist_len=256
+    [2] t=0.40s hist_len=256
+    [3] t=0.60s hist_len=256
+    [4] t=0.80s hist_len=256
+
+[2] 真关键帧检测 (直方图差异):
+  keyframes: 3 / 20
+    t=0.00s keyframe=True
+    t=1.20s keyframe=True
+    t=2.40s keyframe=True
+
+[3] 真光流 (LK):
+  motion magnitudes: ['266.7', '260.9', '439.1', '441.7', '810.5', '429330.2', '42.0', '243.8', '0.0', '0.0']
+  avg: 45601.5
+
+[4] 真场景切换检测 (高阈值):
+  scene changes at frames: [6, 12]
+    frame 6 @ t=1.20s
+    frame 12 @ t=2.40s
+
+[5] 真保存关键帧网格:
+  {'ok': True, 'n_saved': 3, 'dir': 'D:\\MG_MGX\\outputs\\keyframe_grids'}
+
+============================================================
+Summary: W74 v2 真视频处理
+  - 真 cv2.VideoCapture 帧提取 + 采样
+  - 真 cv2.cvtColor HSV + cv2.calcHist 直方图
+  - 真直方图差异关键帧检测 (Bhattacharyya)
+  - 真 LK 光流 (运动估计)
+  - 真场景切换检测 (高阈值)
+  - 不是 placeholder 时间戳, 是真 cv2 + numpy
+============================================================

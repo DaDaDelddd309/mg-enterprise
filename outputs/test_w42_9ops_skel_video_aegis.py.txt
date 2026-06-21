@@ -1,0 +1,21 @@
+﻿============================================================
+MG W42: 9 算子 + Skeleton + 视频 + AEGIS (15)
+============================================================
+  [OK] 9 算子组件全部可用 (9)
+  [OK] Skill
+  [OK] WorkflowRegistry
+  [OK] PluginRegistry
+  [OK] TianjiOrchestrator
+  [OK] MockLLMJudge
+  [OK] AuditEngine
+  [OK] ReportEngine
+  [OK] AdapterBus
+  [OK] skeleton 50 + persona 10
+  [OK] skeleton + LLM judge
+  [OK] VideoFactoryPrompt
+  [OK] video factory: ['Any', 'CameraAngle', 'EnhanceStrategy', 'Enum', 'ModelBackend']
+  [OK] AEGIS cross_scan in CI gate
+  [OK] AEGIS 8 rules
+
+Total: 15 tests
+[OK] All W42 tests passed

@@ -1,0 +1,96 @@
+# MG Enterprise AlertManager 配置
+# 加载: alertmanager --config.file=alertmanager.yml
+
+global:
+  resolve_timeout: 5m
+  smtp_smarthost: 'smtp.example.com:587'
+  smtp_from: 'alerts@mg-mgx.com'
+  smtp_auth_username: 'alerts@mg-mgx.com'
+  smtp_auth_password: '<CHANGE_ME>'
+  smtp_require_tls: true
+
+# 模板
+templates:
+  - '/etc/alertmanager/templates/*.tmpl'
+
+# 路由树
+route:
+  group_by: ['alertname', 'cluster', 'service']
+  group_wait: 30s
+  group_interval: 5m
+  repeat_interval: 4h
+  receiver: 'default'
+  routes:
+    # 严重告警 → 立即通知 oncall
+    - matchers:
+        - severity="critical"
+      receiver: 'pager-oncall'
+      group_wait: 10s
+      repeat_interval: 1h
+      continue: true
+
+    # warning → Slack
+    - matchers:
+        - severity="warning"
+      receiver: 'slack-platform'
+      group_wait: 1m
+      repeat_interval: 4h
+      continue: true
+
+    # info → dashboard
+    - matchers:
+        - severity="info"
+      receiver: 'dashboard-only'
+
+    # 业务告警 → 业务团队
+    - matchers:
+        - team="business"
+      receiver: 'slack-business'
+
+# 接收人
+receivers:
+  - name: 'default'
+    email_configs:
+      - to: 'alerts@mg-mgx.com'
+        send_resolved: true
+
+  - name: 'pager-oncall'
+    pagerduty_configs:
+      - service_key: '<PAGERDUTY_KEY>'
+        send_resolved: true
+    webhook_configs:
+      - url: 'http://oncall-bot:5000/alert'
+        send_resolved: true
+
+  - name: 'slack-platform'
+    slack_configs:
+      - api_url: '<SLACK_WEBHOOK>'
+        channel: '#mg-platform'
+        send_resolved: true
+        title: '{{ .CommonLabels.alertname }}'
+        text: |
+          {{ range .Alerts }}
+          *Severity:* {{ .Labels.severity }}
+          *Summary:* {{ .Annotations.summary }}
+          *Description:* {{ .Annotations.description }}
+          {{ end }}
+
+  - name: 'slack-business'
+    slack_configs:
+      - api_url: '<SLACK_WEBHOOK>'
+        channel: '#mg-business'
+        send_resolved: true
+
+  - name: 'dashboard-only'
+    webhook_configs:
+      - url: 'http://mg-dashboard:3000/api/alerts'
+        send_resolved: true
+
+# 抑制规则
+inhibit_rules:
+  # 严重告警时抑制 warning
+  - source_matchers:
+      - severity="critical"
+    target_matchers:
+      - severity="warning"
+    equal: ['alertname', 'cluster', 'service']

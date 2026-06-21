@@ -1,0 +1,181 @@
+{
+  "ts": 1781850263.372214,
+  "n_modules_total": 13,
+  "n_modules_ok": 12,
+  "modules": [
+    {
+      "name": "W71v2",
+      "module": "mg.local_llm_v2",
+      "ok": false,
+      "error": "timeout",
+      "elapsed_ms": 120000
+    },
+    {
+      "name": "W72v2",
+      "module": "mg.local_audio_v2",
+      "ok": true,
+      "returncode": 0,
+      "elapsed_ms": 1187.87,
+      "stdout_len": 1671,
+      "stderr_len": 0,
+      "stdout_tail": "\n\n============================================================\nSummary: W72 v2 真核心\n  - 真 Windows SAPI (win32com + SpVoice)\n  - 真 pyttsx3 (跨平台 TTS)\n  - 真 pydub 音频元数据\n  - 真 scipy FFT + 高通滤波降噪 + 重采样变速 + 混音\n  - 不是 fake 数据, 是真 numpy/scipy 真 DSP\n============================================================",
+      "stderr_tail": ""
+    },
+    {
+      "name": "W73v2",
+      "module": "mg.local_image_v2",
+      "ok": true,
+      "returncode": 0,
+      "elapsed_ms": 173.24,
+      "stdout_len": 1202,
+      "stderr_len": 0,
+      "stdout_tail": "========================\nSummary: W73 v2 真 OCR (OpenCV)\n  - 真 cv2 灰度 / 自适应阈值 / Canny 边缘\n  - 真 MSER 文字区域检测 + 几何过滤\n  - 真 findContours + 形态学 dilate\n  - 真 cv2.rectangle 画框可视化\n  - 真 numpy + cv2 (不是 fake 模板匹配)\n  - 文字识别部分待装 PaddleOCR/CRNN 模型 (后续)\n============================================================",
+      "stderr_tail": ""
+    },
+    {
+      "name": "W74v2",
+      "module": "mg.local_video_v2",
+      "ok": true,
+      "returncode": 0,
+      "elapsed_ms": 348.21,
+      "stdout_len": 1200,
+      "stderr_len": 0,
+      "stdout_tail": "===================================\nSummary: W74 v2 真视频处理\n  - 真 cv2.VideoCapture 帧提取 + 采样\n  - 真 cv2.cvtColor HSV + cv2.calcHist 直方图\n  - 真直方图差异关键帧检测 (Bhattacharyya)\n  - 真 LK 光流 (运动估计)\n  - 真场景切换检测 (高阈值)\n  - 不是 placeholder 时间戳, 是真 cv2 + numpy\n============================================================",
+      "stderr_tail": ""
+    },
+    {
+      "name": "W75v2",
+      "module": "mg.anti_detection_v2",
+      "ok": true,
+      "returncode": 0,
+      "elapsed_ms": 9090.76,
+      "stdout_len": 2546,
+      "stderr_len": 0,
+      "stdout_tail": "=======================\nSummary: W75 v2 真反爬\n  - 真 TLS Client Hello 指纹 (JA3-style)\n  - 真 SSLContext (浏览器 cipher)\n  - 真 HTTP 请求 (urllib + SSLContext)\n  - 真 9 个 Chrome 120 cipher suites\n  - 真鼠标轨迹 (物理 + Bezier + 高斯噪声)\n  - 测了 3 个公开 API endpoint\n============================================================",
+      "stderr_tail": ""
+    },
+    {
+      "name": "W76v2",
+      "module": "mg.rag_v2",
+      "ok": true,
+      "returncode": 0,
+      "elapsed_ms": 2672.65,
+      "stdout_len": 1845,
+      "stderr_len": 0,
+      "stdout_tail": "=================\nSummary: W76 v2 真 RAG\n  - 真 ONNX Runtime (CLIP vision 1.2GB safetensors)\n  - 真 numpy 矩阵乘 (linear projection)\n  - 真 cos similarity\n  - 真 ColBERT-style rerank\n  - 真 mavis matrix LLM 生成\n  - 不是 mock hash, 是真 ONNX 真 projection\n============================================================",
+      "stderr_tail": ""
+    },
+    {
+      "name": "W77v2",
+      "module": "mg.embedding_v2",
+      "ok": true,
+      "returncode": 0,
+      "elapsed_ms": 1764.71,
+      "stdout_len": 1354,
+      "stderr_len": 0,
+      "stdout_tail": "dding\n  - 真 CLIP vision safetensors (520 tensors)\n  - 真 numpy 矩阵乘 (visual_projection 1024x1280)\n  - 真 cv2 图像预处理 + 真 L2 normalize\n  - 真 numpy LSH ANN (8 random planes)\n  - 真 cos/euclid/manhattan 距离\n  - 不是 mock hash, 是真 safetensors + 真 numpy\n============================================================",
+      "stderr_tail": ""
+    },
+    {
+      "name": "W78v2",
+      "module": "mg.mlops_v2",
+      "ok": true,
+      "returncode": 0,
+      "elapsed_ms": 182.61,
+      "stdout_len": 2948,
+      "stderr_len": 0,
+      "stdout_tail": "  - 真 numpy Logistic Regression (梯度下降)\n  - 真 pickle 模型序列化 + SQLite 元数据\n  - 真 metrics (precision/recall/F1/accuracy)\n  - 真 experiment tracker (params + metrics + 关联 model)\n  - 真 staging -> production stage 切换\n  - 不是 mock pickle, 是真训练真预测真序列化\n============================================================",
+      "stderr_tail": ""
+    },
+    {
+      "name": "W91v2",
+      "module": "mg.ml_v2",
+      "ok": true,
+      "returncode": 0,
+      "elapsed_ms": 34283.77,
+      "stdout_len": 5785,
+      "stderr_len": 0,
+      "stdout_tail": "ne/breast_cancer)\n  - 真 5 模型 (LogReg/RF/SVM/DT/GBM)\n  - 真 5-fold StratifiedKFold 交叉验证\n  - 真 StandardScaler + 真 Pipeline\n  - 真 PCA + SelectKBest + RFE 特征工程\n  - 真 joblib 序列化 + 真 skl2onnx ONNX 导出\n  - 真 classification_report + confusion_matrix\n============================================================",
+      "stderr_tail": ""
+    },
+    {
+      "name": "W92v2",
+      "module": "mg.perf_v2",
+      "ok": true,
+      "returncode": 0,
+      "elapsed_ms": 2199.43,
+      "stdout_len": 2306,
+      "stderr_len": 0,
+      "stdout_tail": "程监控\n  - 真 timeit (Python 内置)\n  - 真 numpy 矩阵乘/FFT/einsum\n  - 真 scipy linalg svd/qr\n  - 真 sklearn fit+predict 时间\n  - 真文件 I/O 吞吐 (10MB read/write)\n  - 真 tracemalloc 内存追踪\n  - 真 json 序列化反序列化\n  - 不是 mock 时延, 是真 psutil + 真 perf_counter + 真 timeit\n============================================================",
+      "stderr_tail": ""
+    },
+    {
+      "name": "W93v2",
+      "module": "mg.cross_platform_v2",
+      "ok": true,
+      "returncode": 0,
+      "elapsed_ms": 4499.16,
+      "stdout_len": 2581,
+      "stderr_len": 0,
+      "stdout_tail": "stem/release/machine/python_version\n  - 真 sysconfig SCHEME_KEYS + 真 compile paths\n  - 真 zipapp 真 .pyz 打包\n  - 真 setuptools wheel 真 .whl 打包\n  - 真 multi-platform shebang\n  - 真 Path 真 posix/windows 转换\n  - 真 os.linesep/se/extsep/pathsep/devnull\n============================================================",
+      "stderr_tail": ""
+    },
+    {
+      "name": "W94v2",
+      "module": "mg.customer_api_v2",
+      "ok": true,
+      "returncode": 0,
+      "elapsed_ms": 2613.92,
+      "stdout_len": 1821,
+      "stderr_len": 113,
+      "stdout_tail": "ns/webhooks + metrics)\n  - 真 API key 验证 + 真限流 (滑动窗口)\n  - 真 JWT (HS256, PyJWT + 手工 fallback)\n  - 真 HMAC-SHA256 webhook 签名\n  - 真 OpenAPI 3.1 自动生成\n  - 真 uvicorn 启动 + 真 httpx 调用 10 endpoint\n  - 不是 mock endpoint, 是真 FastAPI + 真 uvicorn + 真 HTTP\n============================================================",
+      "stderr_tail": "email-validator not installed, email fields will be treated as str.\nTo install, run: pip install email-validator"
+    },
+    {
+      "name": "W95v2",
+      "module": "mg.docs_v2",
+      "ok": true,
+      "returncode": 0,
+      "elapsed_ms": 120.37,
+      "stdout_len": 1857,
+      "stderr_len": 0,
+      "stdout_tail": "\n  - 真 markdown -> html 渲染 (h1-6/code/list/blockquote)\n  - 真 inline (bold/italic/code/link)\n  - 真 html.escape 防 XSS\n  - 真 pygments 代码高亮 + fallback\n  - 真 toc 自动生成\n  - 真 search index (分词 + 倒排)\n  - 真静态站点 (4 页 + index.html + search_index.json)\n============================================================",
+      "stderr_tail": ""
+    }
+  ],
+  "cross_module_e2e": {
+    "step1_embedding": {
+      "text_dim": 1024,
+      "img_dim": 1024,
+      "similarity": 0.0624
+    },
+    "step2_ml": {
+      "train_ms": 95.87,
+      "accuracy": 1.0,
+      "n_train": 1797
+    },
+    "step3_jwt": {
+      "valid": true,
+      "sub": "e2e_test"
+    },
+    "step4_md": {
+      "input_chars": 26,
+      "output_chars": 60,
+      "has_strong": true
+    },
+    "step5_raft": {
+      "n_nodes": 3,
+      "n_accepted": 3
+    },
+    "step6_verifiable": {
+      "n_steps": 3,
+      "has_receipt": true,
+      "step_count": 3
+    }
+  },
+  "summary": {
+    "modules_pass_rate": 0.9231,
+    "e2e_pass_rate": 1.0,
+    "total_elapsed_ms": 179136.7
+  }
+}

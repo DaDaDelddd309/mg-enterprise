@@ -1,0 +1,27 @@
+﻿============================================================
+MG W74 LocalVideoUnderstand 演示
+============================================================
+
+[1] 找 sample 视频 (real_data):
+  videos: 0 audios: 0
+  tts mp3 files: 3
+
+[2] 本地视频/音频元数据:
+  meta: {"streams": [{"index": 0, "codec_name": "mp3", "codec_long_name": "MP3 (MPEG audio layer 3)", "codec_type": "audio", "codec_tag_string": "[0][0][0][0]", "codec_tag": "0x0000", "mime_codec_string": "mp4a.40.34", "sample_fmt": "fltp", "sample_rate": "32000", "channels": 1, "channel_layout": "mono", "b
+
+[3] 关键帧检测 (假定 60s 视频):
+  timestamps: [0.0, 10.0, 20.0, 30.0, 40.0, 50.0]
+
+[4] 视频理解 (走 mavis matrix_videos_understand):
+  description: 
+
+[5] ASR 字幕提取 (走 mavis):
+  subtitle: [error] 
+
+============================================================
+Summary: LocalVideoUnderstand
+  - 本地元数据 (ffprobe)
+  - 本地关键帧检测 (帧差简化)
+  - 走 mavis matrix_videos_understand (真)
+  - ASR 字幕 (走 mavis)
+============================================================

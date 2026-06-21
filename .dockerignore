@@ -1,0 +1,93 @@
+# ============================================================
+# MG Enterprise .dockerignore
+# ============================================================
+# Git
+.git
+.gitignore
+.gitattributes
+
+# CI
+.github
+.gitlab-ci.yml
+
+# Python
+__pycache__
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+.pytest_cache/
+.coverage
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*.sublime-*
+
+# 测试
+tests/
+test_*
+*_test.py
+.pytest.ini
+tox.ini
+pytest.ini
+conftest.py
+
+# 文档 (运行时不需要)
+docs/
+*.md
+!README.md
+
+# 数据 / 输出
+outputs/
+data/
+logs/
+*.log
+.env
+.env.local
+.envrc
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# 大文件
+*.gguf
+*.bin
+*.safetensors
+*.pt
+*.pth
+*.onnx
+*.pkl
+*.pickle
+
+# Docker
+Dockerfile
+.dockerignore
+docker-compose*.yml
+.docker/
+
+# 临时
+tmp/
+temp/
+*.tmp
+*.bak
+*.swp
+
+# 监控 / crash
+crash/
+*.trace
+
+# 测试产物
+.coverage
+coverage.xml
+test-results/
+allure-results/
+playwright-report/

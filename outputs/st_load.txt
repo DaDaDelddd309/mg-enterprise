@@ -1,0 +1,76 @@
+﻿python.exe : '(MaxRetryError("HTTPSConnectionPool(host='huggingface.co', port=443): Max retries exceeded with url: /sen
+tence-transformers/paraphrase-MiniLM-L3-v2/resolve/main/modules.json (Caused by ConnectTimeoutError(<HTTPSConnection(ho
+st='huggingface.co', port=443) at 0x20f3d9f3dd0>, 'Connection to huggingface.co timed out. (connect timeout=10)'))"), '
+(Request ID: 25967b29-bb82-44c1-b769-2da85b6c65c2)')' thrown while requesting HEAD https://huggingface.co/sentence-tran
+sformers/paraphrase-MiniLM-L3-v2/resolve/main/./modules.json
+所在位置 行:14 字符: 1
++ & $py -c "
++ ~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: ('(MaxRetryError..././modules.json:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+Retrying in 1s [Retry 1/5].
+'(MaxRetryError("HTTPSConnectionPool(host='huggingface.co', port=443): Max retries exceeded with url: /sentence-transfo
+rmers/paraphrase-MiniLM-L3-v2/resolve/main/modules.json (Caused by ConnectTimeoutError(<HTTPSConnection(host='huggingfa
+ce.co', port=443) at 0x20f3db876b0>, 'Connection to huggingface.co timed out. (connect timeout=10)'))"), '(Request ID: 
+21d5cbd0-ff80-49e8-bb4e-c2599b0455df)')' thrown while requesting HEAD https://huggingface.co/sentence-transformers/para
+phrase-MiniLM-L3-v2/resolve/main/./modules.json
+Retrying in 2s [Retry 2/5].
+'(MaxRetryError("HTTPSConnectionPool(host='huggingface.co', port=443): Max retries exceeded with url: /sentence-transfo
+rmers/paraphrase-MiniLM-L3-v2/resolve/main/modules.json (Caused by ConnectTimeoutError(<HTTPSConnection(host='huggingfa
+ce.co', port=443) at 0x20f3dc3cb60>, 'Connection to huggingface.co timed out. (connect timeout=10)'))"), '(Request ID: 
+2307e148-16db-490b-a0bf-40cf9f57f8a8)')' thrown while requesting HEAD https://huggingface.co/sentence-transformers/para
+phrase-MiniLM-L3-v2/resolve/main/./modules.json
+Retrying in 4s [Retry 3/5].
+'(MaxRetryError("HTTPSConnectionPool(host='huggingface.co', port=443): Max retries exceeded with url: /sentence-transfo
+rmers/paraphrase-MiniLM-L3-v2/resolve/main/modules.json (Caused by ConnectTimeoutError(<HTTPSConnection(host='huggingfa
+ce.co', port=443) at 0x20f3dc3d250>, 'Connection to huggingface.co timed out. (connect timeout=10)'))"), '(Request ID: 
+debe64c7-5797-450f-8646-4fbefda9b680)')' thrown while requesting HEAD https://huggingface.co/sentence-transformers/para
+phrase-MiniLM-L3-v2/resolve/main/./modules.json
+Retrying in 8s [Retry 4/5].
+'(MaxRetryError("HTTPSConnectionPool(host='huggingface.co', port=443): Max retries exceeded with url: /sentence-transfo
+rmers/paraphrase-MiniLM-L3-v2/resolve/main/modules.json (Caused by ConnectTimeoutError(<HTTPSConnection(host='huggingfa
+ce.co', port=443) at 0x20f3dc3d2b0>, 'Connection to huggingface.co timed out. (connect timeout=10)'))"), '(Request ID: 
+7bd6e903-f5e6-481f-9543-0fd4c3aea711)')' thrown while requesting HEAD https://huggingface.co/sentence-transformers/para
+phrase-MiniLM-L3-v2/resolve/main/./modules.json
+Retrying in 8s [Retry 5/5].
+'(MaxRetryError("HTTPSConnectionPool(host='huggingface.co', port=443): Max retries exceeded with url: /sentence-transfo
+rmers/paraphrase-MiniLM-L3-v2/resolve/main/modules.json (Caused by ConnectTimeoutError(<HTTPSConnection(host='huggingfa
+ce.co', port=443) at 0x20f3dc3d4c0>, 'Connection to huggingface.co timed out. (connect timeout=10)'))"), '(Request ID: 
+5f13eaba-95c2-4b05-95ee-370061f680a1)')' thrown while requesting HEAD https://huggingface.co/sentence-transformers/para
+phrase-MiniLM-L3-v2/resolve/main/./modules.json
+'(MaxRetryError("HTTPSConnectionPool(host='huggingface.co', port=443): Max retries exceeded with url: /sentence-transfo
+rmers/paraphrase-MiniLM-L3-v2/resolve/main/adapter_config.json (Caused by ConnectTimeoutError(<HTTPSConnection(host='hu
+ggingface.co', port=443) at 0x20f3db84470>, 'Connection to huggingface.co timed out. (connect timeout=10)'))"), '(Reque
+st ID: 33c555be-7a41-4e9c-886f-e23eaec0bb4c)')' thrown while requesting HEAD https://huggingface.co/sentence-transforme
+rs/paraphrase-MiniLM-L3-v2/resolve/main/adapter_config.json
+Retrying in 1s [Retry 1/5].
+'(MaxRetryError("HTTPSConnectionPool(host='huggingface.co', port=443): Max retries exceeded with url: /sentence-transfo
+rmers/paraphrase-MiniLM-L3-v2/resolve/main/adapter_config.json (Caused by ConnectTimeoutError(<HTTPSConnection(host='hu
+ggingface.co', port=443) at 0x20f3daf4410>, 'Connection to huggingface.co timed out. (connect timeout=10)'))"), '(Reque
+st ID: f6e1e127-9c50-407d-a09d-f24f7ecab8f3)')' thrown while requesting HEAD https://huggingface.co/sentence-transforme
+rs/paraphrase-MiniLM-L3-v2/resolve/main/adapter_config.json
+Retrying in 2s [Retry 2/5].
+'(MaxRetryError("HTTPSConnectionPool(host='huggingface.co', port=443): Max retries exceeded with url: /sentence-transfo
+rmers/paraphrase-MiniLM-L3-v2/resolve/main/adapter_config.json (Caused by ConnectTimeoutError(<HTTPSConnection(host='hu
+ggingface.co', port=443) at 0x20f3dc3d580>, 'Connection to huggingface.co timed out. (connect timeout=10)'))"), '(Reque
+st ID: 939ac116-5675-4b65-b9d0-f8156b64c24c)')' thrown while requesting HEAD https://huggingface.co/sentence-transforme
+rs/paraphrase-MiniLM-L3-v2/resolve/main/adapter_config.json
+Retrying in 4s [Retry 3/5].
+'(MaxRetryError("HTTPSConnectionPool(host='huggingface.co', port=443): Max retries exceeded with url: /sentence-transfo
+rmers/paraphrase-MiniLM-L3-v2/resolve/main/adapter_config.json (Caused by ConnectTimeoutError(<HTTPSConnection(host='hu
+ggingface.co', port=443) at 0x20f3dc3c6e0>, 'Connection to huggingface.co timed out. (connect timeout=10)'))"), '(Reque
+st ID: fa3bcab9-b651-41c1-8a54-5bef053a0ea8)')' thrown while requesting HEAD https://huggingface.co/sentence-transforme
+rs/paraphrase-MiniLM-L3-v2/resolve/main/adapter_config.json
+Retrying in 8s [Retry 4/5].
+'(MaxRetryError("HTTPSConnectionPool(host='huggingface.co', port=443): Max retries exceeded with url: /sentence-transfo
+rmers/paraphrase-MiniLM-L3-v2/resolve/main/adapter_config.json (Caused by ConnectTimeoutError(<HTTPSConnection(host='hu
+ggingface.co', port=443) at 0x20f3dc3d0a0>, 'Connection to huggingface.co timed out. (connect timeout=10)'))"), '(Reque
+st ID: d65b2346-1a7e-4e3e-9898-6bf110d9438b)')' thrown while requesting HEAD https://huggingface.co/sentence-transforme
+rs/paraphrase-MiniLM-L3-v2/resolve/main/adapter_config.json
+Retrying in 8s [Retry 5/5].
+'(MaxRetryError("HTTPSConnectionPool(host='huggingface.co', port=443): Max retries exceeded with url: /sentence-transfo
+rmers/paraphrase-MiniLM-L3-v2/resolve/main/adapter_config.json (Caused by ConnectTimeoutError(<HTTPSConnection(host='hu
+ggingface.co', port=443) at 0x20f3dc3d550>, 'Connection to huggingface.co timed out. (connect timeout=10)'))"), '(Reque
+st ID: 9e585bf4-f08a-48c9-9665-06dc7706e9e7)')' thrown while requesting HEAD https://huggingface.co/sentence-transforme
+rs/paraphrase-MiniLM-L3-v2/resolve/main/adapter_config.json

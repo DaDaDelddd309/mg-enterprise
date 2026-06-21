@@ -1,0 +1,75 @@
+﻿============================================================
+MG W126-W130 鐪熺洃鎺?瑙勫垯/鍋ュ悍/DOM/鍦烘櫙闆嗘垚 5 妯″潡
+============================================================
+
+[W126] 鐪熺洃鎺?(Prometheus + AlertManager + Grafana):
+  娉ㄥ唽鐪熸寚鏍? 17 绫?(鍚?counter/gauge/histogram/info)
+  Prometheus 鏍煎紡杈撳嚭: 6073 bytes
+  榛樿鍛婅瑙勫垯: 6 鏉?
+    [critical] HighErrorRate: rate(mg_errors_total[5m]) > 0.1
+    [warning] HighP99Latency: histogram_quantile(0.99, rate(mg_http_request_duration_seconds_bucket[5m])) > 1.0
+    [warning] FormFailureSpike: rate(mg_forms_filled_total{status='failed'}[10m]) > 0.05
+    [warning] QueueBacklog: mg_queue_depth > 1000
+    [info] EvidenceChainStalled: absent(mg_evidence_chain_length) OR mg_evidence_chain_length == 0
+    [info] HighActiveSessions: mg_active_sessions > 10000
+  褰撳墠瑙﹀彂鍛婅: 2 鏉?
+    [critical] HighErrorRate: errors_total=3.0
+    [info] EvidenceChainStalled: no_active_chain
+  Grafana dashboard: 10 panels, 2 template vars
+
+[W127] 鐪熻鍒欏紩鎿庤繘闃?(瑙勫垯 + LLM):
+  amount=50k, income=20k: decision=auto_approve, source=rule, rule=R_AUTO_LOW_RISK, confidence=0.95
+  amount=5M, income=100k: decision=manual_review, source=rule, rule=R_HIGH_AMOUNT_MANUAL
+  amount=200k, edge_case=True: decision=manual_review, source=fallback, reasoning=llm_failed: Cannot connect to host localhost:1234 ssl:default [杩滅▼璁＄畻鏈烘嫆缁濈綉缁滆繛鎺ャ€俔
+
+[W128] 鐪熷仴搴锋娴?
+  level: healthy
+  n_checks: 5, pass: 5, fail: 0
+  avg_latency: 0.0ms
+    [ok] disk_space (critical): 0.0ms
+    [ok] memory (critical): 0.0ms
+    [ok] db_connection (critical): 0.0ms
+    [ok] cache_warm: 0.0ms
+    [ok] external_api: 0.0ms
+  鑷剤绛栫暐: []
+
+  [妯℃嫙] db_connection fail:
+  level: dead, critical_fail: 1
+  鑷剤绛栫暐: ['restart_pod', 'failover_to_secondary', 'reconnect_db']
+
+[W129] 鐪?DOM 瀵规瘮:
+  verdict: AGENT_OK
+  agent_ok: True
+  reason: Agent successfully filled 4 fields
+  html_changed: True
+  input_changes: 2
+    email: '' -> 'user@example.com'
+    phone: '' -> '13800138000'
+  select_changes: 1
+    country: '' -> 'CN'
+
+  6 鍦烘櫙鍒ゅ畾娴嬭瘯:
+    [NO_CHANGE] verdict=NO_CHANGE, agent_ok=True, n_changes=0
+    [AGENT_OK] verdict=AGENT_OK, agent_ok=True, n_changes=4
+    [WEBSITE_ERROR] verdict=AMBIGUOUS, agent_ok=False, n_changes=0
+    [NETWORK_ERROR] verdict=AMBIGUOUS, agent_ok=False, n_changes=0
+    [AMBIGUOUS] verdict=AMBIGUOUS, agent_ok=False, n_changes=0
+    [PARTIAL] verdict=AGENT_OK, agent_ok=True, n_changes=3
+
+[W130] 鐪熷満鏅泦鎴?(10 琛屼笟 E2E):
+  寰呰窇鍦烘櫙: 10 涓?
+  [閲戣瀺/loan] status=success, fields=5, rules=0, decision=manual_review, src=fallback, duration=2286.73ms
+  [HR/onboarding] status=success, fields=4, rules=0, decision=manual_review, src=fallback, duration=2284.01ms
+  [HR/review] status=success, fields=3, rules=0, decision=manual_review, src=fallback, duration=2297.78ms
+  [鍖荤枟/patient] status=success, fields=3, rules=0, decision=manual_review, src=fallback, duration=2291.11ms
+  [鏁欒偛/enrollment] status=success, fields=3, rules=0, decision=manual_review, src=fallback, duration=2286.49ms
+  [鐢靛晢/order] status=success, fields=3, rules=0, decision=manual_review, src=fallback, duration=2288.88ms
+  [鍒堕€?qc] status=success, fields=3, rules=0, decision=manual_review, src=fallback, duration=2275.1ms
+  [鐗╂祦/shipment] status=success, fields=3, rules=0, decision=manual_review, src=fallback, duration=2293.13ms
+  [鎴垮湴浜?lease] status=success, fields=3, rules=0, decision=manual_review, src=fallback, duration=2303.92ms
+  [鍜ㄨ/engagement] status=success, fields=3, rules=0, decision=manual_review, src=fallback, duration=2306.86ms
+
+  姹囨€? 10/10 鎴愬姛, 0 閮ㄥ垎, 0 澶辫触
+  鎬诲瓧娈? 33, 鎬昏鍒欒Е鍙? 0, 骞冲潎鑰楁椂: 2291.4ms
+
+鎶ュ憡: D:\MG_MGX\outputs\w126_130_monitor.json

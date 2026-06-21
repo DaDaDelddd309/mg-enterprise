@@ -1,0 +1,101 @@
+{
+  "ts": 1781854205.1174998,
+  "model_info": {
+    "path": "D:\\AI_Models\\Qwen3-ASR-0.6B\\model.safetensors",
+    "size_bytes": 1876091704,
+    "size_mb": 1789.18,
+    "n_tensors": 612,
+    "audio_tower_tensors": 301,
+    "llm_tensors": 310,
+    "metadata": {
+      "format": "pt"
+    },
+    "sample_tensors": {
+      "thinker.audio_tower.conv2d1.bias": {
+        "shape": [
+          480
+        ],
+        "dtype": "torch.bfloat16"
+      },
+      "thinker.audio_tower.conv2d1.weight": {
+        "shape": [
+          480,
+          1,
+          3,
+          3
+        ],
+        "dtype": "torch.bfloat16"
+      },
+      "thinker.audio_tower.conv2d2.bias": {
+        "shape": [
+          480
+        ],
+        "dtype": "torch.bfloat16"
+      },
+      "thinker.audio_tower.conv2d2.weight": {
+        "shape": [
+          480,
+          480,
+          3,
+          3
+        ],
+        "dtype": "torch.bfloat16"
+      },
+      "thinker.audio_tower.conv2d3.bias": {
+        "shape": [
+          480
+        ],
+        "dtype": "torch.bfloat16"
+      },
+      "thinker.model.layers.9.self_attn.o_proj.weight": {
+        "shape": [
+          1024,
+          2048
+        ],
+        "dtype": "torch.bfloat16"
+      },
+      "thinker.model.layers.9.self_attn.q_norm.weight": {
+        "shape": [
+          128
+        ],
+        "dtype": "torch.bfloat16"
+      },
+      "thinker.model.layers.9.self_attn.q_proj.weight": {
+        "shape": [
+          2048,
+          1024
+        ],
+        "dtype": "torch.bfloat16"
+      },
+      "thinker.model.layers.9.self_attn.v_proj.weight": {
+        "shape": [
+          1024,
+          1024
+        ],
+        "dtype": "torch.bfloat16"
+      },
+      "thinker.model.norm.weight": {
+        "shape": [
+          1024
+        ],
+        "dtype": "torch.bfloat16"
+      }
+    },
+    "load_metadata_ms": 2118.12
+  },
+  "asr_status": {
+    "model": "Qwen3-ASR-0.6B",
+    "tensors": 612,
+    "size_mb": 1789.18,
+    "transformers_support": "Qwen3-ASR not yet, Qwen2Audio compatible",
+    "next_steps": "升级 transformers 到 4.60+ 或 ONNX 导出 Qwen2Audio 兼容",
+    "audio_input_format": "16kHz mono wav (16-bit PCM)",
+    "max_audio_duration": "30s (Qwen2Audio 默认)"
+  },
+  "test_wavs": [
+    "D:\\MG_MGX\\outputs\\w104_1760hz.wav",
+    "D:\\MG_MGX\\outputs\\w104_440hz.wav",
+    "D:\\MG_MGX\\outputs\\w104_880hz.wav",
+    "D:\\MG_MGX\\outputs\\w104_test.wav"
+  ]
+}

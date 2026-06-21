@@ -1,0 +1,39 @@
+﻿============================================================
+MG W65 Causal Inference Engine 演示
+============================================================
+
+[1] 构造 workflow 因果图 (5 step):
+  graph: CausalGraph(nodes=6, edges=5)
+
+[2] 拓扑排序:
+  order: network -> fetch -> validate -> transform -> save -> notify
+
+[3] 找所有路径 fetch -> save:
+  fetch -> validate -> transform -> save
+
+[4] 反事实推理 (如果 fetch=False, save=?):
+  observed: {'fetch': True, 'validate': True, 'transform': True, 'save': True, 'notify': True}
+  counterfactual: {'fetch': False, 'validate': True, 'transform': True, 'save': True, 'notify': True}
+
+[5] 因果归因 - 假设 notify 失败, 归因:
+  failed_step: notify
+  root_cause: None
+  top candidates: 0
+
+[6] 模拟数据: 估因果效应 fetch -> save:
+  effect: 0.400
+  P(save|fetch=True): 0.800
+  P(save|fetch=False): 0.400
+
+[7] 从 VerifiableRunner records 自动构建因果图:
+  graph2: CausalGraph(nodes=3, edges=2)
+  nodes: ['step_1', 'step_2', 'step_3']
+
+============================================================
+Summary: Causal Inference Engine
+  - 因果图 DAG 构造 + 拓扑排序
+  - 因果路径 + 反事实 + backdoor 分析
+  - 因果归因 (失败根因)
+  - 从 workflow 自动构建
+  - 因果效应估计 (条件概率)
+============================================================

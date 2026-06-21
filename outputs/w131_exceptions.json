@@ -1,0 +1,44 @@
+{
+  "ts": "2026-06-20T21:43:08.621901+00:00",
+  "i18n_coverage": {
+    "n_codes": 37,
+    "n_locales": 3,
+    "test_codes": [
+      1001,
+      2003,
+      3007,
+      5003,
+      6001,
+      7004,
+      8004,
+      9999
+    ]
+  },
+  "exceptions": {
+    "MGError": true,
+    "RetryError": true,
+    "CircuitBreakerError": true,
+    "TimeoutError": true,
+    "ValidationError": true,
+    "ConfigError": true,
+    "WorkflowError": true,
+    "SecurityError": true,
+    "LLMError": true,
+    "TaskError": true,
+    "OperatorError": true,
+    "DetectiveError": true,
+    "SkeletonError": true
+  },
+  "retry_demo": {
+    "sync_success_attempts": 3,
+    "async_success_attempts": 4,
+    "exhausted_attempts": 2,
+    "security_not_retried": true
+  },
+  "circuit_breaker_demo": {
+    "name": "external_api",
+    "final_state": "closed",
+    "n_failures_before_open": 3,
+    "n_successes_to_close": 2
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "args": {}, 
+  "headers": {
+    "Accept-Encoding": "identity", 
+    "Host": "httpbin.org", 
+    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36", 
+    "X-Amzn-Trace-Id": "Root=1-6a344771-3cdedc8773aa2be047c31591"
+  }, 
+  "origin": "113.94.103.118", 
+  "url": "https://httpbin.org/etag/test-etag"
+}

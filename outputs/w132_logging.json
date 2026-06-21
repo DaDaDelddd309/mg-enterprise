@@ -1,0 +1,48 @@
+{
+  "ts": "2026-06-20T21:44:18.846641+00:00",
+  "pii_patterns": [
+    "email",
+    "phone_cn",
+    "phone_intl",
+    "id_card_cn",
+    "credit_card",
+    "ipv4",
+    "api_key",
+    "bearer_token"
+  ],
+  "n_test_inputs": 7,
+  "trace_id": "trace_2025062101",
+  "log_files": [
+    {
+      "name": "api.log",
+      "size": 274,
+      "lines": 1
+    },
+    {
+      "name": "demo.log",
+      "size": 3264,
+      "lines": 10
+    },
+    {
+      "name": "detective.log",
+      "size": 286,
+      "lines": 1
+    },
+    {
+      "name": "llm.log",
+      "size": 274,
+      "lines": 1
+    },
+    {
+      "name": "operator.log",
+      "size": 284,
+      "lines": 1
+    },
+    {
+      "name": "workflow.log",
+      "size": 284,
+      "lines": 1
+    }
+  ],
+  "total_log_lines": 15
+}

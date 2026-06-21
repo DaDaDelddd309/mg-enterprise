@@ -1,0 +1,33 @@
+﻿============================================================
+MG W29 #10 Coverage Scan
+============================================================
+[DEBUG scan] report exit: 1, stderr: 
+  Test files: 91
+  Failed: 91
+    - test_adapter.py ERR: cannot access local variable 'e' where it is not associated with a value
+    - test_aegis_cross.py ERR: cannot access local variable 'e' where it is not associated with a value
+    - test_aegis_redblue.py ERR: cannot access local variable 'e' where it is not associated with a value
+    - test_architect.py ERR: cannot access local variable 'e' where it is not associated with a value
+    - test_audit.py ERR: cannot access local variable 'e' where it is not associated with a value
+    - test_autofix.py ERR: cannot access local variable 'e' where it is not associated with a value
+    - test_boot.py ERR: cannot access local variable 'e' where it is not associated with a value
+    - test_ci_infra.py ERR: cannot access local variable 'e' where it is not associated with a value
+    - test_core.py ERR: cannot access local variable 'e' where it is not associated with a value
+    - test_critical_files.py ERR: cannot access local variable 'e' where it is not associated with a value
+    - test_cron_operator.py ERR: cannot access local variable 'e' where it is not associated with a value
+    - test_cross_hook.py ERR: cannot access local variable 'e' where it is not associated with a value
+    - test_daemon.py ERR: cannot access local variable 'e' where it is not associated with a value
+    - test_dashboard.py ERR: cannot access local variable 'e' where it is not associated with a value
+    - test_deploy.py ERR: cannot access local variable 'e' where it is not associated with a value
+    - test_feedback.py ERR: cannot access local variable 'e' where it is not associated with a value
+    - test_git_operator.py ERR: cannot access local variable 'e' where it is not associated with a value
+    - test_heal.py ERR: cannot access local variable 'e' where it is not associated with a value
+    - test_hooks.py ERR: cannot access local variable 'e' where it is not associated with a value
+    - test_i18n.py ERR: cannot access local variable 'e' where it is not associated with a value
+    ... and 71 more
+  Covered lines: 0 / 0
+  Coverage: 0.00%
+  Elapsed: 229ms
+  Report: D:\MG_MGX\outputs\qa_r3\coverage_report.txt
+  JSON: D:\MG_MGX\outputs\qa_r3\coverage.json
+  [CRIT] < 20% 极低, MG 总代码 19k 行, 测试仅触 1%, Tech Debt #10

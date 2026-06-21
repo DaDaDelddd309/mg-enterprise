@@ -1,0 +1,134 @@
+{
+  "ts": "2026-06-21 04:23:23",
+  "w115_bfi44": {
+    "total": 2.1,
+    "level": "low",
+    "dimensions": {
+      "openness": 2.5,
+      "conscientiousness": 1.5,
+      "extraversion": 1.5,
+      "agreeableness": 1.5,
+      "neuroticism": 3.5
+    }
+  },
+  "w115_phq9": {
+    "total": 0.89,
+    "level": "very_low"
+  },
+  "w115_360": {
+    "total": 4.0,
+    "level": "high",
+    "dimensions": {
+      "专业能力": 4.0,
+      "沟通协作": 4.0,
+      "执行力": 4.0,
+      "创新": 4.0,
+      "责任心": 4.0,
+      "团队贡献": 4.0
+    }
+  },
+  "w116_business": {
+    "vip": [
+      "R1"
+    ],
+    "blacklist": [
+      "R5"
+    ],
+    "low_income": [
+      "R3"
+    ]
+  },
+  "w117_drift": {
+    "v1_v2_drift": false,
+    "v1_v2_ratio": 0.0,
+    "v2_v3_drift": false,
+    "v2_v3_ratio": 0.0
+  },
+  "w118_evidence": {
+    "n_steps": 6,
+    "valid": false
+  },
+  "w119_config": {
+    "yaml_chars": 451,
+    "env_chars": 252,
+    "compose_chars": 397
+  },
+  "w120_e2e": {
+    "ok": true,
+    "validation": {
+      "valid": true,
+      "errors": [],
+      "visible_fields": [
+        "name",
+        "age",
+        "department",
+        "position",
+        "salary"
+      ]
+    },
+    "filled": {
+      "ok": true,
+      "filled": {
+        "name": {
+          "value": "测试用户",
+          "tag": "input",
+          "type": "text",
+          "strategy": "name"
+        },
+        "age": {
+          "value": "28",
+          "tag": "input",
+          "type": "number",
+          "strategy": "name"
+        },
+        "department": {
+          "value": "技术",
+          "tag": "select",
+          "strategy": "name"
+        },
+        "position": {
+          "value": "工程师",
+          "tag": "select",
+          "strategy": "name"
+        },
+        "salary": {
+          "value": "25000",
+          "tag": "input",
+          "type": "number",
+          "strategy": "name"
+        }
+      },
+      "not_found": [
+        "loan_amount",
+        "monthly_income",
+        "is_blacklisted",
+        "has_legal_issues",
+        "credit_score_high"
+      ],
+      "filled_count": 5,
+      "html": "<html><body><form id=\"onboard\">\n<input id=\"name\" name=\"name\" value=\"测试用户\"/>\n<input id=\"age\" name=\"age\" type=\"number\" value=\"28\"/>\n<select id=\"dept\" name=\"department\"><option value=\"\">--</option>\n<option selected=\"selected\" value=\"技术\">技术</option><option value=\"产品\">产品</option>\n<option value=\"市场\">市场</option><option value=\"运营\">运营</option>\n</select>\n<select id=\"pos\" name=\"position\"><option value=\"\">--</option>\n<option selected=\"selected\" value=\"工程师\">工程师</option><option value=\"经理\">经理</option>\n</select>\n<input id=\"salary\" name=\"salary\" type=\"number\" value=\"25000\"/>\n<button type=\"submit\">提交</button>\n</form></body></html>"
+    },
+    "business": {
+      "fired_count": 1,
+      "fired_rules": [
+        "R1"
+      ],
+      "actions": [
+        {
+          "rule_id": "R1",
+          "rule_name": "VIP 自动批准",
+          "priority": 100,
+          "action": {
+            "decision": "auto_approve",
+            "rate_adj": -0.5,
+            "notify": "VIP 客户经理"
+          }
+        }
+      ]
+    },
+    "evidence_run_id": "e2e_1781987003",
+    "evidence_steps": 15,
+    "evidence_valid": false,
+    "drift_snapshot": "2ab220f890581dd7"
+  }
+}

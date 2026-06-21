@@ -1,0 +1,35 @@
+﻿python.exe : [06/19/26 03:14:50] INFO     License activated: TEST-KEY-1234 tier=trial       
+所在位置 行:7 字符: 1
++ & $py tests\test_deploy.py 2>&1 | Out-File -Encoding utf8 D:\MG_MGX\o ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: ([06/19/26 03:14...er=trial       :String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+                             expires=2026-07-19                                
+                    INFO     License activated: TRIAL-X tier=trial             
+                             expires=2026-07-19                                
+                    INFO     License deactivated                               
+                    INFO     License activated: MANUAL-KEY tier=business       
+                             expires=2027-06-19                                
+  [PASS] test_mac_address (b9:a1:67:65:d3:a0)
+  [PASS] test_fingerprint_unique (Intel64 ...)
+  [PASS] test_fingerprint_to_dict
+  [PASS] test_first_run_no_license
+  [PASS] test_activate_trial (tier=trial)
+  [PASS] test_activate_offline_valid_key (never expires)
+  [PASS] test_activate_offline_wrong_fingerprint
+  [PASS] test_activate_offline_bad_signature
+  [PASS] test_activate_offline_expired
+  [PASS] test_deactivate
+  [PASS] test_config_defaults
+  [PASS] test_config_set_get
+  [PASS] test_config_reset
+  [PASS] test_first_run_wizard_auto_trial
+  [PASS] test_first_run_wizard_with_license_key
+  [PASS] test_deployment_builder_files (C:\Users\Administrator\.mavis\.opencode\tmp\deploy_build_y9wqie_6\build\mg-1.0.0-windows.bin)
+  [PASS] test_dockerfile_content (FROM/ENTRYPOINT)
+  [PASS] test_docker_compose_content
+  [PASS] test_start_scripts (bat + sh)
+
+Total: 19/19 tests passed
+[OK] All Deploy tests passed

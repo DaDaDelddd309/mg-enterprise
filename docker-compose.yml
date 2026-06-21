@@ -1,0 +1,149 @@
+# ============================================================
+# MG Enterprise docker-compose.yml (本地开发)
+# ============================================================
+version: '3.8'
+
+services:
+  # ============================================================
+  # MG API
+  # ============================================================
+  mg-api:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: mg-mgx/enterprise:1.0.0
+    container_name: mg-api
+    ports:
+      - "8080:8080"
+    environment:
+      MG_ENV: production
+      MG_LOG_LEVEL: INFO
+      MG_PORT: 8080
+      MG_DB: "postgresql://mg:StrongP@ssw0rd!@db:5432/mg"
+      MG_JWT_SECRET: "${MG_JWT_SECRET:-changeme-in-production-please-use-openssl-rand-hex-32}"
+      MG_DATA_DIR: /data
+      MG_LOG_DIR: /logs
+      MG_MODEL_DIR: /models
+    volumes:
+      - mg-data:/data
+      - mg-logs:/logs
+      - mg-models:/models
+    depends_on:
+      db:
+        condition: service_healthy
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "curl", "-fsS", "http://localhost:8080/health"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+      start_period: 15s
+    networks:
+      - mg-net
+    deploy:
+      resources:
+        limits:
+          cpus: '2'
+          memory: 2G
+
+  # ============================================================
+  # PostgreSQL
+  # ============================================================
+  db:
+    image: postgres:16-alpine
+    container_name: mg-db
+    environment:
+      POSTGRES_USER: mg
+      POSTGRES_PASSWORD: StrongP@ssw0rd!
+      POSTGRES_DB: mg
+      POSTGRES_INITDB_ARGS: "--encoding=UTF8"
+    volumes:
+      - pg-data:/var/lib/postgresql/data
+    ports:
+      - "5432:5432"
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U mg -d mg"]
+      interval: 10s
+      timeout: 3s
+      retries: 5
+    networks:
+      - mg-net
+
+  # ============================================================
+  # Prometheus
+  # ============================================================
+  prometheus:
+    image: prom/prometheus:v2.51.0
+    container_name: mg-prometheus
+    command:
+      - '--config.file=/etc/prometheus/prometheus.yml'
+      - '--storage.tsdb.path=/prometheus'
+      - '--web.console.libraries=/usr/share/prometheus/console_libraries'
+      - '--web.console.templates=/usr/share/prometheus/consoles'
+    volumes:
+      - ./configs/prometheus.yml:/etc/prometheus/prometheus.yml:ro
+      - ./configs/prometheus_rules.yml:/etc/prometheus/prometheus_rules.yml:ro
+      - prom-data:/prometheus
+    ports:
+      - "9090:9090"
+    restart: unless-stopped
+    networks:
+      - mg-net
+
+  # ============================================================
+  # Grafana
+  # ============================================================
+  grafana:
+    image: grafana/grafana:10.3.0
+    container_name: mg-grafana
+    environment:
+      GF_SECURITY_ADMIN_USER: admin
+      GF_SECURITY_ADMIN_PASSWORD: admin
+      GF_USERS_ALLOW_SIGN_UP: "false"
+    volumes:
+      - grafana-data:/var/lib/grafana
+      - ./configs/grafana_dashboard.json:/etc/grafana/provisioning/dashboards/mg.json:ro
+      - ./configs/grafana_provisioning.yml:/etc/grafana/provisioning/datasources/prometheus.yml:ro
+    ports:
+      - "3000:3000"
+    depends_on:
+      - prometheus
+    restart: unless-stopped
+    networks:
+      - mg-net
+
+  # ============================================================
+  # AlertManager
+  # ============================================================
+  alertmanager:
+    image: prom/alertmanager:v0.27.0
+    container_name: mg-alertmanager
+    command:
+      - '--config.file=/etc/alertmanager/alertmanager.yml'
+    volumes:
+      - ./configs/alertmanager.yml:/etc/alertmanager/alertmanager.yml:ro
+    ports:
+      - "9093:9093"
+    restart: unless-stopped
+    networks:
+      - mg-net
+
+# ============================================================
+# 网络
+# ============================================================
+networks:
+  mg-net:
+    driver: bridge
+    name: mg-net
+
+# ============================================================
+# 数据卷
+# ============================================================
+volumes:
+  mg-data:
+  mg-logs:
+  mg-models:
+  pg-data:
+  prom-data:
+  grafana-data:

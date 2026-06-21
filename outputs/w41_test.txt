@@ -1,0 +1,27 @@
+﻿============================================================
+MG W41: CI 170s + RN apk/ipa + Wake (15)
+============================================================
+  [OK] CI 7 stage parallel: 31.1ms (vs 210ms serial)
+  [OK] ci_gate.py script exists
+  [OK] ci_gate.py has 7 stages
+  [OK] RN source: 11 files
+  [SKIP] android build.gradle not found
+  [SKIP] ios Podfile not found
+  [OK] RN package.json
+  [SKIP] App.tsx not found
+  [SKIP] iOS Info.plist not found
+python.exe : [06/19/26 01:07:30] INFO     Porcupine: no access_key, skip                    
+所在位置 行:7 字符: 1
++ & $py tests\test_w41_ci_rn_wake.py 2>&1 | Out-File -Encoding utf8 D:\ ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: ([06/19/26 01:07...               :String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  [OK] WakeWord
+  [OK] WakeSample
+  [OK] wake 4 backends: ['porcupine', 'dtw', 'energy', 'keyword']
+  [OK] DTWWakeDetector
+  [OK] PorcupineWakeDetector
+
+Total: 14 tests
+[OK] All W41 tests passed

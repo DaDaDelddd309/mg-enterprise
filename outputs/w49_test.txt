@@ -1,0 +1,16 @@
+﻿============================================================
+MG W49-W50: 5 客户 + Playbook (10)
+============================================================
+  [OK] 5 customers defined
+  [OK] 4 industries covered: {'dining', 'media', 'service', 'travel'}
+  [OK] Total ARR: ¥850,000
+  [OK] Playbook: 7 steps
+  [OK] Playbook: 14 days
+  [OK] Success criteria: 4
+  [OK] default NRR=1.0
+  [OK] customer active
+  [OK] 5 distinct SMs: {'Carol', 'Eve', 'Bob', 'Alice', 'Dave'}
+  [OK] customer 1 ARR: ¥120,000
+
+Total: 10 tests
+[OK] All W49-W50 customers/playbook tests passed

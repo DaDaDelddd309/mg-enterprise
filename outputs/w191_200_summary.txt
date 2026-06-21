@@ -1,0 +1,47 @@
+﻿============================================================
+MG W191-W200 楂樼骇鐗规€?(10 鍛?7 妯″潡)
+============================================================
+
+[W191] 鐪熻鍒欑儹鏇存柊 (鐏板害 + 鍥炴粴):
+  鍙戝竷 v1 (100%): v1781993958_
+  鍙戝竷 v2 (30% 鐏板害): v1781993958_
+  鐏板害: v1=67, v2=33 (鏈熸湜 ~70:30)
+  鍥炴粴 v1: current=v1781993958_
+
+[W192] 鐪熸祴璇勫父妯?(10 涓囦汉):
+  bfi44: score=3.5, z=0.8288, percentile=100.0%, 楂樹簬甯告ā
+  phq9: score=8.0, z=0.7458, percentile=100.0%, 楂樹簬甯告ā
+  360: score=4.2, z=1.3942, percentile=100.0%, 楂樹簬甯告ā
+
+[W193] 鐪熻瘉鎹摼涓婇摼 (PoW):
+  Epoch 1: hash=008a1118d80e, nonce=15
+  Epoch 2: hash=00f3a7644fa3, nonce=482
+  Epoch 3: hash=00063b9aa270, nonce=149
+  閾鹃獙璇? True, total=3
+
+[W194] 鐪?LLM 琛ㄥ崟鑷剤:
+  鑷剤: ok=True, attempts=1, strategy=retry_with_alt_selector
+
+[W195] 鐪熷妯℃€佸叆鍙?
+  鍥惧儚: ok=True, size=(100, 100), format=PNG
+
+[W196] 鐪熷浗闄呭寲閮ㄧ讲 (澶氬尯鍩?+ 鍚堣):
+  US: region=us-east-1, compliance=['GDPR'], residency_allowed=True
+  DE: region=eu-west-1, compliance=['GDPR'], residency_allowed=True
+  CN: region=ap-east-1, compliance=['PIPL'], residency_allowed=True
+  BR: region=sa-east-1, compliance=['LGPD'], residency_allowed=True
+
+[W198] 鐪熶紒涓?SSO (LDAP/AD/SAML/OAuth2):
+  閰嶇疆 4 SSO: 4 涓?
+  LDAP: ok=True, user_id=f4d38927bd22
+  AD: ok=True, user_id=2a9114ec65d0
+  SAML: ok=True, user_id=6d3f350aaf88
+  OAuth2: ok=True, user_id=eaaafcbd669e
+
+[W199] 鐪熸彃浠跺競鍦?(绛惧悕 + 瀹℃牳):
+  p2 涓嬭浇: 鎻掍欢鏈鏍搁€氳繃: rejected
+  绛惧悕楠岃瘉 p1: True
+  绛惧悕楠岃瘉 p2: True
+  鎻掍欢甯傚満缁熻: {'total': 2, 'approved': 1, 'pending': 0, 'rejected': 1, 'total_downloads': 1}
+
+鎶ュ憡: D:\MG_MGX\outputs\w191_200_advanced.json

@@ -1,0 +1,62 @@
+﻿python.exe : MGError caught: [SECURITY_PATH_TRAVERSAL] 妫€娴嬪埌璺緞绌胯秺
+所在位置 行:1 字符: 193
++ ... tion D:\MG_MGX; & $py -B -W ignore mg\w131_exceptions.py 2>&1 | Out-F ...
++                     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (MGError caught:...AL] 妫€娴嬪埌璺緞绌胯秺:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+Unhandled exception: ValueError: invalid input x
+Unhandled exception: TimeoutError: 
+Unhandled exception: FileNotFoundError: /data/missing.json
+retry attempt 1/3 after 0.01s: ConnectionError: 缃戠粶鎶栧姩 (灏濊瘯 1)
+retry attempt 2/3 after 0.02s: ConnectionError: 缃戠粶鎶栧姩 (灏濊瘯 2)
+retry attempt 1/4 after 0.01s: ConnectionError: 缃戠粶鎶栧姩 (async 灏濊瘯 1)
+retry attempt 2/4 after 0.02s: ConnectionError: 缃戠粶鎶栧姩 (async 灏濊瘯 2)
+retry attempt 3/4 after 0.04s: ConnectionError: 缃戠粶鎶栧姩 (async 灏濊瘯 3)
+retry attempt 1/2 after 0.01s: ConnectionError: always fail
+============================================================
+MG W131 鈥?缁熶竴寮傚父 / 閿欒鐮?/ i18n / 閲嶈瘯 / 鏂矾鍣?
+============================================================
+
+[1] 閿欒鐮?+ i18n (zh/en/ja):
+  [1001] zh='閰嶇疆鏂囦欢鏈壘鍒? | en='Configuration file not found' | ja='瑷畾銉曘偂銈ゃ儷銇岃銇ゃ亱銈娿伨銇涖倱'
+  [2003] zh='鎿嶄綔鍣ㄦ墽琛岃秴鏃? | en='Operator timeout' | ja='銈儦銉兗銈裤兗銇屻偪銈ゃ儬銈偊銉堛仐銇俱仐銇?
+  [3007] zh='宸ヤ綔娴佹楠ゅけ璐? | en='Workflow step failed' | ja='銉兗銈儠銉兗銈广儐銉冦儣銇屽け鏁椼仐銇俱仐銇?
+  [5003] zh='琚洰鏍囩綉绔欏皝绂? | en='Blocked by target site' | ja=' blocked by target site (ja)'
+  [6001] zh='LLM API 涓嶅彲杈? | en='LLM API unreachable' | ja='LLM API unreachable (ja)'
+  [7004] zh='浠诲姟琚敤鎴峰彇娑? | en='Task cancelled by user' | ja='銈裤偣銈伅銉︺兗銈躲兗銇倛銈娿偔銉ｃ兂銈汇儷銇曘倢銇俱仐銇?
+  [8004] zh='鏉冮檺琚嫆缁? | en='Permission denied' | ja='妯╅檺銇屾嫆鍚︺仌銈屻伨銇椼仧'
+  [9999] zh='鏈煡閿欒' | en='Unknown error' | ja='鏈煡銈ㄣ儵銉?
+
+[2] 寮傚父鍒涘缓 + 搴忓垪鍖?
+  寮傚父: [WORKFLOW_STEP_FAILED(3007)] 宸ヤ綔娴?wf_loan 姝ラ step3 澶辫触
+  to_dict: {"code": 3007, "code_name": "WORKFLOW_STEP_FAILED", "message": "宸ヤ綔娴?wf_loan 姝ラ step3 澶辫触", "cause_type": null, "cause_msg": null, "context": {"wf_id": "wf_loan", "step": "step3"}, "recoverable": true, 
+  HTTP status: 500
+
+[3] 寮傚父涓棿浠?(FastAPI 椋庢牸):
+  SecurityError 鈫?HTTP 403: 妫€娴嬪埌璺緞绌胯秺鏀诲嚮
+  ValueError 鈫?HTTP 400: 鍙傛暟鍊兼棤鏁? invalid input x
+  asyncio.TimeoutError 鈫?HTTP 504: 鎿嶄綔鍣ㄦ墽琛岃秴鏃?
+  FileNotFoundError 鈫?HTTP 404: 閰嶇疆鏂囦欢鏈壘鍒?
+
+[4] 鐪熼噸璇?(tenacity 椋庢牸):
+  鍚屾閲嶈瘯 3 娆″悗: sync success
+  寮傛閲嶈瘯 4 娆″悗: async success
+  閲嶈瘯鑰楀敖: attempts=2, cause=ConnectionError
+  SecurityError 涓嶅彲閲嶈瘯, 鐩存帴鎶? code=SECURITY_PATH_TRAVERSAL
+
+[5] 鐪熸柇璺櫒 (closed/open/half-open):
+  attempt 1: ConnectionError: fail #1
+  attempt 2: ConnectionError: fail #2
+  attempt 3: ConnectionError: fail #3
+  鏂矾鍣ㄧ姸鎬? open, stats={'name': 'external_api', 'state': 'open', 'failure_count': 3, 'success_count': 0, 'last_failure_time': 1781991787.8141036, 'last_state_change': 1781991787.8141036, 'seconds_in_state': 0.0}
+  open 鐘舵€? external_api open, 鎷掔粷璋冪敤
+  绛夊緟 0.6s 璁╂柇璺櫒瓒呮椂...
+  half-open 绗?1 娆℃垚鍔? ok #1, state=half_open
+  half-open 绗?2 娆℃垚鍔? ok #2, state=closed
+  closed 鍚? ok #3, state=closed, fail_count=0
+
+[6] 鐪熻秴鏃舵帶鍒?
+  瓒呮椂: operation='slow_op', timeout=0.2s
+
+鎶ュ憡: D:\MG_MGX\outputs\w131_exceptions.json

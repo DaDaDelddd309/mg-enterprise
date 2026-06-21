@@ -1,0 +1,10 @@
+﻿python.exe : Traceback (most recent call last):
+所在位置 行:7 字符: 1
++ & $py mg\plugin_sandbox.py 2>&1 | Out-File -Encoding utf8 D:\MG_MGX\o ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Traceback (most recent call last)::String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  File "D:\MG_MGX\mg\plugin_sandbox.py", line 21, in <module>
+    import resource
+ModuleNotFoundError: No module named 'resource'

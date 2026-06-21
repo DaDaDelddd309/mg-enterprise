@@ -1,0 +1,9 @@
+﻿returncode: 0
+stdout: 
+stderr: [runner] started
+
+[runner] done
+
+
+output.json exists: True
+content: {"ok": true, "result": {"x": 1}}

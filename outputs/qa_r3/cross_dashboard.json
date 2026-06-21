@@ -1,0 +1,285 @@
+{
+  "projects": [
+    {
+      "name": "alpha",
+      "path": "D:\\MG_MGX\\outputs\\cross_demo\\alpha\\outputs\\qa_r3\\ci_gate.json",
+      "overall_score": 95,
+      "overall_pass": true,
+      "stage_count": 8,
+      "stage_results": [
+        {
+          "stage": "aegis",
+          "passed": true,
+          "score": 100,
+          "duration_ms": 100,
+          "details": {}
+        },
+        {
+          "stage": "cross",
+          "passed": true,
+          "score": 92,
+          "duration_ms": 100,
+          "details": {}
+        },
+        {
+          "stage": "tianji",
+          "passed": true,
+          "score": 100,
+          "duration_ms": 100,
+          "details": {}
+        },
+        {
+          "stage": "llm_review",
+          "passed": true,
+          "score": 100,
+          "duration_ms": 100,
+          "details": {}
+        },
+        {
+          "stage": "bandit",
+          "passed": true,
+          "score": 85,
+          "duration_ms": 100,
+          "details": {}
+        },
+        {
+          "stage": "trivy",
+          "passed": true,
+          "score": 100,
+          "duration_ms": 100,
+          "details": {}
+        },
+        {
+          "stage": "autofix",
+          "passed": true,
+          "score": 100,
+          "duration_ms": 100,
+          "details": {}
+        },
+        {
+          "stage": "regression",
+          "passed": true,
+          "score": 100,
+          "duration_ms": 100,
+          "details": {}
+        }
+      ],
+      "timestamp_ms": 1781766305376,
+      "health": "green",
+      "error": ""
+    },
+    {
+      "name": "beta",
+      "path": "D:\\MG_MGX\\outputs\\cross_demo\\beta\\outputs\\qa_r3\\ci_gate.json",
+      "overall_score": 88,
+      "overall_pass": true,
+      "stage_count": 8,
+      "stage_results": [
+        {
+          "stage": "aegis",
+          "passed": true,
+          "score": 95,
+          "duration_ms": 100,
+          "details": {}
+        },
+        {
+          "stage": "cross",
+          "passed": true,
+          "score": 78,
+          "duration_ms": 100,
+          "details": {}
+        },
+        {
+          "stage": "tianji",
+          "passed": true,
+          "score": 100,
+          "duration_ms": 100,
+          "details": {}
+        },
+        {
+          "stage": "llm_review",
+          "passed": true,
+          "score": 90,
+          "duration_ms": 100,
+          "details": {}
+        },
+        {
+          "stage": "bandit",
+          "passed": true,
+          "score": 79,
+          "duration_ms": 100,
+          "details": {}
+        },
+        {
+          "stage": "trivy",
+          "passed": true,
+          "score": 100,
+          "duration_ms": 100,
+          "details": {}
+        },
+        {
+          "stage": "autofix",
+          "passed": true,
+          "score": 100,
+          "duration_ms": 100,
+          "details": {}
+        },
+        {
+          "stage": "regression",
+          "passed": true,
+          "score": 100,
+          "duration_ms": 100,
+          "details": {}
+        }
+      ],
+      "timestamp_ms": 1781766305377,
+      "health": "yellow",
+      "error": ""
+    },
+    {
+      "name": "delta",
+      "path": "D:\\MG_MGX\\outputs\\cross_demo\\delta\\outputs\\qa_r3\\ci_gate.json",
+      "overall_score": 92,
+      "overall_pass": true,
+      "stage_count": 8,
+      "stage_results": [
+        {
+          "stage": "aegis",
+          "passed": true,
+          "score": 100,
+          "duration_ms": 100,
+          "details": {}
+        },
+        {
+          "stage": "cross",
+          "passed": true,
+          "score": 88,
+          "duration_ms": 100,
+          "details": {}
+        },
+        {
+          "stage": "tianji",
+          "passed": true,
+          "score": 100,
+          "duration_ms": 100,
+          "details": {}
+        },
+        {
+          "stage": "llm_review",
+          "passed": true,
+          "score": 95,
+          "duration_ms": 100,
+          "details": {}
+        },
+        {
+          "stage": "bandit",
+          "passed": true,
+          "score": 89,
+          "duration_ms": 100,
+          "details": {}
+        },
+        {
+          "stage": "trivy",
+          "passed": true,
+          "score": 100,
+          "duration_ms": 100,
+          "details": {}
+        },
+        {
+          "stage": "autofix",
+          "passed": true,
+          "score": 100,
+          "duration_ms": 100,
+          "details": {}
+        },
+        {
+          "stage": "regression",
+          "passed": true,
+          "score": 100,
+          "duration_ms": 100,
+          "details": {}
+        }
+      ],
+      "timestamp_ms": 1781766305378,
+      "health": "green",
+      "error": ""
+    },
+    {
+      "name": "gamma",
+      "path": "D:\\MG_MGX\\outputs\\cross_demo\\gamma\\outputs\\qa_r3\\ci_gate.json",
+      "overall_score": 72,
+      "overall_pass": false,
+      "stage_count": 8,
+      "stage_results": [
+        {
+          "stage": "aegis",
+          "passed": true,
+          "score": 100,
+          "duration_ms": 100,
+          "details": {}
+        },
+        {
+          "stage": "cross",
+          "passed": false,
+          "score": 60,
+          "duration_ms": 100,
+          "details": {}
+        },
+        {
+          "stage": "tianji",
+          "passed": true,
+          "score": 100,
+          "duration_ms": 100,
+          "details": {}
+        },
+        {
+          "stage": "llm_review",
+          "passed": true,
+          "score": 100,
+          "duration_ms": 100,
+          "details": {}
+        },
+        {
+          "stage": "bandit",
+          "passed": false,
+          "score": 50,
+          "duration_ms": 100,
+          "details": {}
+        },
+        {
+          "stage": "trivy",
+          "passed": true,
+          "score": 100,
+          "duration_ms": 100,
+          "details": {}
+        },
+        {
+          "stage": "autofix",
+          "passed": true,
+          "score": 80,
+          "duration_ms": 100,
+          "details": {}
+        },
+        {
+          "stage": "regression",
+          "passed": true,
+          "score": 100,
+          "duration_ms": 100,
+          "details": {}
+        }
+      ],
+      "timestamp_ms": 1781766305378,
+      "health": "red",
+      "error": ""
+    }
+  ],
+  "total_projects": 4,
+  "green_count": 2,
+  "yellow_count": 1,
+  "red_count": 1,
+  "unknown_count": 0,
+  "avg_score": 86.8,
+  "min_score": 72,
+  "max_score": 95,
+  "timestamp_ms": 1781766309914
+}

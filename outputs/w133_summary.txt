@@ -1,0 +1,30 @@
+﻿============================================================
+MG W133 鈥?瑙ｈ€?E2E Runner (鏃?sys.path, 姝ｅ父 import)
+============================================================
+
+[1] 姝ｅ父 import 楠岃瘉 (mg package):
+  from mg.w112_chained_form import ChainedFormFiller 鉁?
+  from mg.w115_120_enterprise import BusinessLogicEngine 鉁?
+  from mg.w115_120_enterprise import EvidenceChain 鉁?
+  from mg.w115_120_enterprise import SiteDriftDetector 鉁?
+  sys.path.insert calls: 0
+
+[2] 鐪熻窇 E2E (鍛樺伐鍏ヨ亴):
+  ok: True
+  validation: valid=True, errors=0
+  filled: 5 fields, not_found=5
+  business: R1 fired
+  evidence: 15 steps, valid=False
+  drift snapshot: 2ab220f890581dd7
+
+[3] 娉ㄥ叆 mock 渚濊禆 (瑙ｈ€﹂獙璇?:
+  mock 娉ㄥ叆 ok: True
+  mock validation: True
+  mock evidence: 15 steps, valid=True
+  mock drift snapshot: 2ab220f890581dd7
+
+[4] 楠岃瘉 E2EFormRunner 鐙珛鍙祴:
+  E2EFormRunner 浣嶇疆: D:\MG_MGX\mg\w133_e2e_runner.py
+  sys.path.insert AST 鐪熷嚱鏁拌皟鐢? False (鏈熸湜 False)
+
+鎶ュ憡: D:\MG_MGX\outputs\w133_decoupled.json

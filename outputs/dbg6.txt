@@ -1,0 +1,26 @@
+﻿plugin: C:\Users\Administrator\.mavis\.opencode\tmp\mg_dd_twbbw1rq\p.py
+exists: True
+result: {'ok': False, 'error': 'plugin did not produce output', 'stdout': '', 'stderr': '  File "C:\\Users\\Administrator\\.mavis\\.opencode\\tmp\\mg_dd_twbbw1rq\\_mg_runner.py", line 47\r\n    plugin_path = {m.entry!r}\r\n                          ^\r\nSyntaxError: invalid syntax\r\n', 'exit_code': 1}
+runner exists
+content head:
+
+"""MG W64 Plugin Runner - 进程级沙箱."""
+import json as _json
+import os
+import sys
+import time
+import traceback
+import builtins
+
+# 路径白名单检查
+ALLOWED_PATHS = _json.loads(os.environ.get("MG_ALLOWED_PATHS_JSON", "[]"))
+print(f"[MG-SANDBOX] allowed_paths: {ALLOWED_PATHS}", file=sys.stderr)
+
+def check_path(p):
+    """检查路径是否在白名单."""
+    if not ALLOWED_PATHS:
+        return True
+    p_abs = os.path.abspath(p)
+    return any(p_abs.startswith(os.path.abspath(ap)) for ap in ALLOWED_PATHS)
+
+# W64 修复: 在 builtins 

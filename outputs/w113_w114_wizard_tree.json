@@ -1,0 +1,115 @@
+{
+  "ts": "2026-06-20 02:04:37",
+  "wizard": {
+    "wizard": "loan_application",
+    "current_step": "risk_assess",
+    "values": {
+      "name": "王五",
+      "age": 35,
+      "occupation": "工程师",
+      "monthly_income": 25000,
+      "loan_amount": 800000,
+      "loan_term_months": 240,
+      "loan_purpose": "购房",
+      "interest_rate": "3.85%",
+      "guarantor_name": "赵六",
+      "guarantor_relation": "配偶",
+      "collateral_type": "房产",
+      "collateral_value": 1500000,
+      "has_legal_issues": "无",
+      "credit_score": 780
+    },
+    "step_values": {
+      "step1": {
+        "name": "王五",
+        "age": 35,
+        "occupation": "工程师",
+        "monthly_income": 25000
+      },
+      "step2": {
+        "name": "王五",
+        "age": 35,
+        "occupation": "工程师",
+        "monthly_income": 25000,
+        "loan_amount": 800000,
+        "loan_term_months": 240,
+        "loan_purpose": "购房",
+        "interest_rate": "3.85%"
+      },
+      "step3": {
+        "name": "王五",
+        "age": 35,
+        "occupation": "工程师",
+        "monthly_income": 25000,
+        "loan_amount": 800000,
+        "loan_term_months": 240,
+        "loan_purpose": "购房",
+        "interest_rate": "3.85%",
+        "guarantor_name": "赵六",
+        "guarantor_relation": "配偶",
+        "collateral_type": "房产",
+        "collateral_value": 1500000
+      },
+      "risk_assess": {
+        "name": "王五",
+        "age": 35,
+        "occupation": "工程师",
+        "monthly_income": 25000,
+        "loan_amount": 800000,
+        "loan_term_months": 240,
+        "loan_purpose": "购房",
+        "interest_rate": "3.85%",
+        "guarantor_name": "赵六",
+        "guarantor_relation": "配偶",
+        "collateral_type": "房产",
+        "collateral_value": 1500000,
+        "has_legal_issues": "无",
+        "credit_score": 780
+      }
+    },
+    "completed_steps": [
+      "step1",
+      "step2",
+      "step3",
+      "risk_assess"
+    ],
+    "evidence_count": 9,
+    "started_at": "2026-06-20 02:04:37",
+    "finished_at": "2026-06-20 02:04:37"
+  },
+  "risk_tree_results": [
+    {
+      "inputs": "credit=780, legal=无",
+      "conclusion": {
+        "risk_level": "low",
+        "approval": "auto",
+        "interest_rate_adj": -0.5,
+        "max_amount_mult": 2.0,
+        "evidence_summary": "征信分 >= 750, 自动通过"
+      },
+      "evidence_count": 2
+    },
+    {
+      "inputs": "credit=600, legal=无",
+      "conclusion": {
+        "risk_level": "very_high",
+        "approval": "rejected",
+        "interest_rate_adj": 0,
+        "max_amount_mult": 0,
+        "evidence_summary": "征信 < 650, 拒绝"
+      },
+      "evidence_count": 3
+    },
+    {
+      "inputs": "credit=680, legal=有",
+      "conclusion": {
+        "risk_level": "high",
+        "approval": "rejected",
+        "interest_rate_adj": 0,
+        "max_amount_mult": 0,
+        "evidence_summary": "征信 650-749 + 有法律纠纷, 拒绝"
+      },
+      "evidence_count": 4
+    }
+  ]
+}

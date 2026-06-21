@@ -1,0 +1,119 @@
+﻿python.exe : [06/19/26 02:34:54] INFO     Registered workflow: bilibili_video               
+所在位置 行:8 字符: 1
++ & $py -m coverage run --source=mg tests/test_w61_workflow_deep.py 2>& ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: ([06/19/26 02:34...               :String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+                             (BilibiliVideoWorkflow) v1.0.0                    
+                    INFO     Registered workflow: douban (DoubanWorkflow)      
+                             v1.0.0                                            
+                    INFO     Registered workflow: douyin (DouyinWorkflow)      
+                             v1.0.0                                            
+                    INFO     Registered workflow: douyin_hot                   
+                             (DouyinHotWorkflow) v1.0.0                        
+                    INFO     Registered workflow: wechat_article               
+                             (WechatArticleWorkflow) v1.0.0                    
+                    INFO     Registered workflow: wechat_mp_list               
+                             (WechatMpListWorkflow) v1.0.0                     
+                    INFO     Registered workflow: weibo_hot (WeiboHotWorkflow) 
+                             v1.0.0                                            
+                    INFO     Registered workflow: xiaohongshu                  
+                             (XiaohongshuWorkflow) v1.0.0                      
+                    INFO     Registered workflow: youtube_subtitle             
+                             (YouTubeSubtitleWorkflow) v1.0.0                  
+                    INFO     Registered workflow: zhihu (ZhihuWorkflow) v1.0.0 
+                    INFO     Registered workflow: csv_merge (CSVMergeWorkflow) 
+                             v1.0.0                                            
+                    INFO     Registered workflow: csv_stats (CSVStatsWorkflow) 
+                             v1.0.0                                            
+                    INFO     Registered workflow: data_viz (DataVizWorkflow)   
+                             v1.0.0                                            
+                    INFO     Registered workflow: disk_analyzer                
+                             (DiskAnalyzerWorkflow) v1.0.0                     
+                    INFO     Registered workflow: duplicate_finder             
+                             (DuplicateFinderWorkflow) v1.0.0                  
+                    INFO     Registered workflow: excel_process                
+                             (ExcelProcessWorkflow) v1.0.0                     
+                    INFO     Registered workflow: json_to_table                
+                             (JSONToTableWorkflow) v1.0.0                      
+                    INFO     Registered workflow: large_file_scanner           
+                             (LargeFileScannerWorkflow) v1.0.0                 
+                    INFO     Registered workflow: log_analyzer                 
+                             (LogAnalyzerWorkflow) v1.0.0                      
+                    INFO     Registered workflow: sqlite_query                 
+                             (SQLiteQueryWorkflow) v1.0.0                      
+                    INFO     Registered workflow: exchange_rate                
+                             (ExchangeRateWorkflow) v1.0.0                     
+                    INFO     Registered workflow: express_query                
+                             (ExpressQueryWorkflow) v1.0.0                     
+                    INFO     Registered workflow: flight_query                 
+                             (FlightQueryWorkflow) v1.0.0                      
+                    INFO     Registered workflow: github_repo                  
+                             (GitHubRepoWorkflow) v1.0.0                       
+                    INFO     Registered workflow: ip_whois (IPWhoisWorkflow)   
+                             v1.0.0                                            
+                    INFO     Registered workflow: news_query                   
+                             (NewsQueryWorkflow) v1.0.0                        
+                    INFO     Registered workflow: stock_query                  
+                             (StockQueryWorkflow) v1.0.0                       
+                    INFO     Registered workflow: weather_query                
+                             (WeatherQueryWorkflow) v1.0.0                     
+                    INFO     Registered workflow: audio_transcribe             
+                             (AudioTranscribeWorkflow) v1.0.0                  
+                    INFO     Registered workflow: image_ocr (ImageOCRWorkflow) 
+                             v1.0.0                                            
+                    INFO     Registered workflow: image_unwatermark            
+                             (ImageUnwatermarkWorkflow) v1.0.0                 
+                    INFO     Registered workflow: pdf_merge (PDFMergeWorkflow) 
+                             v1.0.0                                            
+                    INFO     Registered workflow: pdf_extract                  
+                             (PDFExtractWorkflow) v1.0.0                       
+[06/19/26 02:34:55] INFO     Registered workflow: ppt_generate                 
+                             (PPTGenerateWorkflow) v1.0.0                      
+                    INFO     Registered workflow: text_to_speech               
+                             (TextToSpeechWorkflow) v1.0.0                     
+                    INFO     Registered workflow: video_to_audio               
+                             (VideoToAudioWorkflow) v1.0.0                     
+                    INFO     Registered workflow: video_trim                   
+                             (VideoTrimWorkflow) v1.0.0                        
+                    INFO     Registered workflow: watermark (WatermarkWorkflow)
+                             v1.0.0                                            
+                    INFO     Registered workflow: backup (BackupWorkflow)      
+                             v1.0.0                                            
+                    INFO     Registered workflow: batch_rename                 
+                             (BatchRenameWorkflow) v1.0.0                      
+                    INFO     Registered workflow: cron (CronWorkflow) v1.0.0   
+                    INFO     Registered workflow: file_organize                
+                             (FileOrganizeWorkflow) v1.0.0                     
+                    INFO     Registered workflow: desktop_organize             
+                             (DesktopOrganizeWorkflow) v1.0.0                  
+                    INFO     Registered workflow: email_monitor                
+                             (EmailMonitorWorkflow) v1.0.0                     
+                    INFO     Registered workflow: form_fill (FormFillWorkflow) 
+                             v1.0.0                                            
+                    INFO     Registered workflow: image_compress               
+                             (ImageCompressWorkflow) v1.0.0                    
+                    INFO     Registered workflow: login (LoginWorkflow) v1.0.0 
+                    INFO     Registered workflow: screenshot_translate         
+                             (ScreenshotTranslateWorkflow) v1.0.0              
+                    INFO     Registered workflow: screen_record_ocr            
+                             (ScreenRecordOCRWorkflow) v1.0.0                  
+                    INFO     Registered workflow: web_screenshot               
+                             (WebScreenshotWorkflow) v1.0.0                    
+workflows: 50
+============================================================
+MG W61 5 workflow 完整流程 + cache/params/registry
+============================================================
+  [OK] backup workflow: 5 steps
+  [OK] duplicate_finder: 4 steps
+  [OK] json_to_table: 3 steps
+  [OK] batch_rename: 4 steps
+  [OK] cache: set/get
+  [OK] cache: TTL expiry
+  [OK] cache: stats {'hit': 1, 'miss': 0, 'set': 1, 'delete': 0, 'size': 1, 'hit_rate': 1.0}
+  [OK] params: schema + template
+  [OK] registry: 50 workflows
+
+Total: 9 tests
+[OK] All W61 deep tests passed

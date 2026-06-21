@@ -1,0 +1,111 @@
+﻿python.exe : 
+所在位置 行:1 字符: 193
++ ...  D:\MG_MGX; & $py -B -W ignore mg\monitoring\system_monitor.py 2>&1 | ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+============================================================
+[CRASH] 20260621T114739 - 宕╂簝鏃ュ織: D:\MG_MGX\outputs\crash\crash_20260621T114739.json
+Traceback (most recent call last):
+  File "D:\MG_MGX\mg\monitoring\system_monitor.py", line 964, in demo
+    raise ImportError("No module named 'fake_module'")
+ImportError: No module named 'fake_module'
+
+============================================================
+Traceback (most recent call last):
+  File "D:\MG_MGX\mg\monitoring\system_monitor.py", line 964, in demo
+    raise ImportError("No module named 'fake_module'")
+ImportError: No module named 'fake_module'
+
+============================================================
+[CRASH] 20260621T114739 - 宕╂簝鏃ュ織: D:\MG_MGX\outputs\crash\crash_20260621T114739.json
+Traceback (most recent call last):
+  File "D:\MG_MGX\mg\monitoring\system_monitor.py", line 974, in demo
+    _ = d["missing_key"]
+        ~^^^^^^^^^^^^^^^
+KeyError: 'missing_key'
+
+============================================================
+Traceback (most recent call last):
+  File "D:\MG_MGX\mg\monitoring\system_monitor.py", line 974, in demo
+    _ = d["missing_key"]
+        ~^^^^^^^^^^^^^^^
+KeyError: 'missing_key'
+============================================================
+MG W206 绯荤粺绾у叏鐢熷懡鍛ㄦ湡鐩戞祴
+============================================================
+
+[1] 鍚姩鍓嶇幆澧冩帰娴?
+  Python: 3.12.3 (C:\Users\Administrator\AppData\Local\Programs\Python\Python312\python.exe)
+  OS: Windows 10 (AMD64)
+  CPU: 10 physical / 16 logical, current 5.6%
+  Memory: 15.74GB total, 5.71GB available, 63.7% used
+  Disk: 3 partitions
+    C:\: 32.91GB free / 300.0GB total
+    D:\: 85.03GB free / 653.56GB total
+    F:\: 69.03GB free / 931.51GB total
+  Network:
+    hostname=CHINAMI-Q51NJ5H
+    DNS: {'localhost': '127.0.0.1', 'github.com': '20.205.243.166', 'pypi.org': '151.101.0.223'}
+    Outbound: 2 URLs
+  Dependencies: 15 checked
+    OK: 14, Missing: 1
+      鉁?locust (pip install locust)
+  Permissions: 4 paths checked
+    Writable: 4/4
+  Env vars: 0 MG_* vars
+  Overall: WARN, 1 warnings
+  鎶ュ憡: D:\MG_MGX\outputs\pre_startup_report.json
+
+[2] 鍚姩杩囩▼鐩戞祴 (妯℃嫙 5 闃舵):
+  鎬诲惎鍔ㄦ椂闂? 794.46ms
+    import_modules: 152.8ms (19.24%), mem 109.8鈫?09.8MB (+0.0MB)
+    init_database: 82.0ms (10.32%), mem 109.8鈫?09.8MB (+0.0MB)
+    load_models: 254.4ms (32.03%), mem 109.8鈫?09.8MB (+0.0MB)
+    init_business_engines: 102.0ms (12.84%), mem 109.8鈫?09.8MB (+0.0MB)
+    start_api_server: 203.2ms (25.58%), mem 109.8鈫?09.8MB (+0.0MB)
+  鏈€缁堝唴瀛? 109.75MB
+
+[3] 杩愯鏈熺洃娴?(鍚庡彴绾跨▼ + 鐪熼噰鏍?:
+  鍚庡彴绾跨▼宸插惎鍔? 闂撮殧 0.5s
+  妯℃嫙 10 绉掕礋杞?(CPU + 鍐呭瓨鍒嗛厤)...
+  閲囨牱: 14 娆? 鎸佺画 10.59s
+  CPU: min=0.0%, max=38.4%, avg=32.57%
+  Memory: min=109.78MB, max=117.14MB, avg=114.05MB
+  Threads: min=26, max=26, avg=26.0
+  Handles: min=2, max=2, avg=2.0
+  鎶ュ憡: D:\MG_MGX\outputs\runtime_report.json
+
+[4] 閫€鍑烘竻鐞?(atexit + 鐪熷洖璋?:
+  娉ㄥ唽娓呯悊鍥炶皟: 5 涓?
+  鎵ц:
+    [鉁揮 close_db: 51.01ms
+    [鉁揮 flush_queue: 30.99ms
+    [鉁揮 save_cache: 21.0ms
+    [鉁揮 close_files: 11.0ms
+    [鉁揮 report_metrics: 11.0ms
+    [鉁揮 gc: 23.0ms
+  鎬?runtime: 0.15s
+
+[5] 宕╂簝鏃ュ織 (CrashHandler):
+  CrashHandler 宸插畨瑁? crash_dir=D:\MG_MGX\outputs\crash
+  faulthandler enabled: True
+
+  [妯℃嫙] 瑙﹀彂 unhandled exception:
+  宕╂簝鏃ュ織: D:\MG_MGX\outputs\crash
+  宕╂簝鏂囦欢: 6 涓?
+    crash_20260621T114657.json (1086 bytes)
+      exception: NameError: name 'pre' is not defined
+      hints: 鏌ョ湅 traceback 瀹氫綅闂
+    crash_20260621T114739.json (972 bytes)
+      exception: KeyError: 'missing_key'
+      hints: 妫€鏌ュ瓧鍏?/ 瀵硅薄灞炴€?
+
+[6] 鏁村悎鍏ㄧ敓鍛藉懆鏈?(LifeCycleMonitor):
+  妯℃嫙 1 涓畬鏁?session (鍚姩 鈫?杩愯 3s 鈫?閫€鍑?:
+[WARN] pre_startup: 1 warnings
+  - 渚濊禆缂哄け: locust
+  Session 鎶ュ憡: D:\MG_MGX\outputs\lifecycle_report.json
+
+鎶ュ憡: D:\MG_MGX\outputs\w206_monitoring.json

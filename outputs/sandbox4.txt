@@ -1,0 +1,24 @@
+﻿============================================================
+MG W64 Wasm Plugin Sandbox 演示
+============================================================
+
+[1] 跑 Plugin (允许路径 + 无网络):
+python.exe : Traceback (most recent call last):
+所在位置 行:7 字符: 1
++ & $py mg\plugin_sandbox.py 2>&1 | Out-File -Encoding utf8 D:\MG_MGX\o ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Traceback (most recent call last)::String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  File "D:\MG_MGX\mg\plugin_sandbox.py", line 443, in <module>
+    demo()
+  File "D:\MG_MGX\mg\plugin_sandbox.py", line 374, in demo
+    r = sb.run({"nums": [1, 2, 3, 4, 5]}, timeout=5)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MG_MGX\mg\plugin_sandbox.py", line 136, in run
+    runner_path.write_text(self._build_runner_script(), encoding="utf-8")
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MG_MGX\mg\plugin_sandbox.py", line 234, in _build_runner_script
+    print(f"[MG-SANDBOX] allowed_paths: {ALLOWED_PATHS}", file=sys.stderr)
+                                         ^^^^^^^^^^^^^
+NameError: name 'ALLOWED_PATHS' is not defined

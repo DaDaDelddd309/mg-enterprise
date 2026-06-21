@@ -1,0 +1,261 @@
+{
+  "elapsed_ms": 503.5,
+  "module_count": 16,
+  "modules": [
+    {
+      "module": "causal_dag",
+      "import_ok": true,
+      "import_error": "",
+      "classes_found": [
+        "CausalNode",
+        "Checkpoint"
+      ],
+      "functions_count": 22,
+      "demo_passed": false,
+      "size_kb": 52.0
+    },
+    {
+      "module": "planner",
+      "import_ok": true,
+      "import_error": "",
+      "classes_found": [
+        "LongChainPlanner"
+      ],
+      "functions_count": 16,
+      "demo_passed": false,
+      "size_kb": 32.4
+    },
+    {
+      "module": "tianji_smart",
+      "import_ok": true,
+      "import_error": "",
+      "classes_found": [],
+      "functions_count": 14,
+      "demo_passed": false,
+      "size_kb": 15.3
+    },
+    {
+      "module": "agent",
+      "import_ok": false,
+      "import_error": "cannot import name 'MGConfig' from 'config' (D:\\MG_MGX\\mg\\config\\__init__.py)",
+      "classes_found": [],
+      "functions_count": 0,
+      "demo_passed": false,
+      "size_kb": 34.5
+    },
+    {
+      "module": "executor",
+      "import_ok": true,
+      "import_error": "",
+      "classes_found": [],
+      "functions_count": 14,
+      "demo_passed": false,
+      "size_kb": 18.5
+    },
+    {
+      "module": "brain",
+      "import_ok": false,
+      "import_error": "cannot import name 'MGConfig' from 'config' (D:\\MG_MGX\\mg\\config\\__init__.py)",
+      "classes_found": [],
+      "functions_count": 0,
+      "demo_passed": false,
+      "size_kb": 24.8
+    },
+    {
+      "module": "core",
+      "import_ok": false,
+      "import_error": "cannot import name 'MGConfig' from 'config' (D:\\MG_MGX\\mg\\config\\__init__.py)",
+      "classes_found": [],
+      "functions_count": 0,
+      "demo_passed": false,
+      "size_kb": 18.1
+    },
+    {
+      "module": "intent_tracker",
+      "import_ok": true,
+      "import_error": "",
+      "classes_found": [
+        "IntentTracker"
+      ],
+      "functions_count": 7,
+      "demo_passed": false,
+      "size_kb": 11.0
+    },
+    {
+      "module": "task_state",
+      "import_ok": true,
+      "import_error": "",
+      "classes_found": [],
+      "functions_count": 7,
+      "demo_passed": false,
+      "size_kb": 8.1
+    },
+    {
+      "module": "dual_track",
+      "import_ok": true,
+      "import_error": "",
+      "classes_found": [],
+      "functions_count": 11,
+      "demo_passed": false,
+      "size_kb": 10.4
+    },
+    {
+      "module": "config",
+      "import_ok": true,
+      "import_error": "",
+      "classes_found": [],
+      "functions_count": 8,
+      "demo_passed": false,
+      "size_kb": 11.6
+    },
+    {
+      "module": "memory",
+      "import_ok": true,
+      "import_error": "",
+      "classes_found": [],
+      "functions_count": 10,
+      "demo_passed": false,
+      "size_kb": 7.7
+    },
+    {
+      "module": "skills",
+      "import_ok": true,
+      "import_error": "",
+      "classes_found": [],
+      "functions_count": 14,
+      "demo_passed": false,
+      "size_kb": 6.4
+    },
+    {
+      "module": "cli",
+      "import_ok": false,
+      "import_error": "cannot import name 'MGCore' from 'mg.core' (D:\\MG_MGX\\mg\\core\\__init__.py)",
+      "classes_found": [],
+      "functions_count": 0,
+      "demo_passed": false,
+      "size_kb": 14.2
+    },
+    {
+      "module": "tianji",
+      "import_ok": true,
+      "import_error": "",
+      "classes_found": [],
+      "functions_count": 12,
+      "demo_passed": false,
+      "size_kb": 15.1
+    },
+    {
+      "module": "cloud_provider",
+      "import_ok": false,
+      "import_error": "cannot import name 'MGConfig' from 'config' (D:\\MG_MGX\\mg\\config\\__init__.py)",
+      "classes_found": [],
+      "functions_count": 0,
+      "demo_passed": false,
+      "size_kb": 5.6
+    }
+  ],
+  "fmg_loader": {
+    "fmg_loader": {
+      "ok": true,
+      "modules_total": 16,
+      "modules_loaded": 11,
+      "modules_list": [
+        "causal_dag",
+        "config",
+        "dual_track",
+        "executor",
+        "intent_tracker",
+        "memory",
+        "planner",
+        "skills",
+        "task_state",
+        "tianji",
+        "tianji_smart"
+      ],
+      "failed": [
+        [
+          "agent",
+          "cannot import name 'MGConfig' from 'config' (D:\\MG_MGX\\mg\\config\\__init__.py)"
+        ],
+        [
+          "brain",
+          "cannot import name 'MGConfig' from 'config' (D:\\MG_MGX\\mg\\config\\__init__.py)"
+        ],
+        [
+          "cli",
+          "cannot import name 'MGCore' from 'mg.core' (D:\\MG_MGX\\mg\\core\\__init__.py)"
+        ],
+        [
+          "cloud_provider",
+          "cannot import name 'MGConfig' from 'config' (D:\\MG_MGX\\mg\\config\\__init__.py)"
+        ],
+        [
+          "core",
+          "cannot import name 'MGConfig' from 'config' (D:\\MG_MGX\\mg\\config\\__init__.py)"
+        ]
+      ],
+      "key_classes": [
+        "Any",
+        "CausalDAGEngine",
+        "CausalEdge",
+        "CausalNode",
+        "Checkpoint",
+        "ClarifyLoop",
+        "ComputeBackend",
+        "DecisionRecord",
+        "DeviationDetector",
+        "DeviationDetectorV2",
+        "DriftResult",
+        "DualTrackEngine",
+        "Enum",
+        "ExecutionPlan",
+        "GPUInfo",
+        "IntentTracker",
+        "LongChainPlanner",
+        "LongTermMemory",
+        "MGConfig",
+        "MemoryEntry"
+      ]
+    }
+  },
+  "d_f_integration": {
+    "D_w111_F_agent": {
+      "ok": true,
+      "note": "w111 selector 可被 F 模块引用"
+    },
+    "D_w112_F_planner": {
+      "ok": true,
+      "note": "ConditionEngine 可被 F 模块引用"
+    },
+    "D_w123_F_tianji": {
+      "ok": true,
+      "note": "PatternLibrary 可被 F 模块引用"
+    },
+    "D_w121_F_executor": {
+      "ok": true,
+      "note": "SelfHealingPipeline 可被 F 模块引用"
+    },
+    "D_w125_F_causal": {
+      "ok": true,
+      "note": "BusinessFlowAligner 可被 F 模块引用"
+    },
+    "F_causal_D_w121": {
+      "ok": true,
+      "note": "F causal_dag (flat) 可被 D 模块引用"
+    },
+    "F_tianji_D_w123": {
+      "ok": true,
+      "note": "F SmartTianJi (flat) 可被 D 模块引用"
+    },
+    "F_agent_D_browser": {
+      "ok": true,
+      "note": "D BrowserOperator 可被 F agent 使用"
+    }
+  },
+  "summary": {
+    "import_ok": 11,
+    "classes_found": 4,
+    "demos_passed": 0,
+    "integration_ok": 8
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "name": "vue",
+  "version": "3.5.38",
+  "description": "The progressive JavaScript framework for building modern web UI.",
+  "homepage": "https://vuejs.org/",
+  "license": "MIT",
+  "deps_count": 5
+}

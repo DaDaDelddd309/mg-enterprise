@@ -1,0 +1,36 @@
+﻿python.exe : '(MaxRetryError("HTTPSConnectionPool(host='huggingface.co', port=443): Max retries exceeded with url: /ber
+t-base-chinese/resolve/main/tokenizer_config.json (Caused by ConnectTimeoutError(<HTTPSConnection(host='huggingface.co'
+, port=443) at 0x2b0d78103b0>, 'Connection to huggingface.co timed out. (connect timeout=10)'))"), '(Request ID: bdff32
+31-c3ce-4f14-8f48-879a05b8f87e)')' thrown while requesting HEAD https://huggingface.co/bert-base-chinese/resolve/main/t
+okenizer_config.json
+所在位置 行:6 字符: 1
++ & $py -c "
++ ~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: ('(MaxRetryError...zer_config.json:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+Retrying in 1s [Retry 1/5].
+'(MaxRetryError("HTTPSConnectionPool(host='huggingface.co', port=443): Max retries exceeded with url: /bert-base-chines
+e/resolve/main/tokenizer_config.json (Caused by ConnectTimeoutError(<HTTPSConnection(host='huggingface.co', port=443) a
+t 0x2b0d8380ce0>, 'Connection to huggingface.co timed out. (connect timeout=10)'))"), '(Request ID: 3693517f-49b2-4ced-
+98f9-a2c2d5c93441)')' thrown while requesting HEAD https://huggingface.co/bert-base-chinese/resolve/main/tokenizer_conf
+ig.json
+Retrying in 2s [Retry 2/5].
+'(MaxRetryError("HTTPSConnectionPool(host='huggingface.co', port=443): Max retries exceeded with url: /bert-base-chines
+e/resolve/main/tokenizer_config.json (Caused by ConnectTimeoutError(<HTTPSConnection(host='huggingface.co', port=443) a
+t 0x2b0d83813a0>, 'Connection to huggingface.co timed out. (connect timeout=10)'))"), '(Request ID: 9e749b03-2eee-4edc-
+9ea6-502e75bc978f)')' thrown while requesting HEAD https://huggingface.co/bert-base-chinese/resolve/main/tokenizer_conf
+ig.json
+Retrying in 4s [Retry 3/5].
+'(MaxRetryError("HTTPSConnectionPool(host='huggingface.co', port=443): Max retries exceeded with url: /bert-base-chines
+e/resolve/main/tokenizer_config.json (Caused by ConnectTimeoutError(<HTTPSConnection(host='huggingface.co', port=443) a
+t 0x2b0d8381640>, 'Connection to huggingface.co timed out. (connect timeout=10)'))"), '(Request ID: e7dd9247-077a-4120-
+a6ba-48f97d5eb598)')' thrown while requesting HEAD https://huggingface.co/bert-base-chinese/resolve/main/tokenizer_conf
+ig.json
+Retrying in 8s [Retry 4/5].
+'(MaxRetryError("HTTPSConnectionPool(host='huggingface.co', port=443): Max retries exceeded with url: /bert-base-chines
+e/resolve/main/tokenizer_config.json (Caused by ConnectTimeoutError(<HTTPSConnection(host='huggingface.co', port=443) a
+t 0x2b0d83818e0>, 'Connection to huggingface.co timed out. (connect timeout=10)'))"), '(Request ID: 18377ec0-5323-45f3-
+a5a2-273c0578156b)')' thrown while requesting HEAD https://huggingface.co/bert-base-chinese/resolve/main/tokenizer_conf
+ig.json
+Retrying in 8s [Retry 5/5].

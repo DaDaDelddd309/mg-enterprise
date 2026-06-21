@@ -1,0 +1,21 @@
+﻿============================================================
+MG W63 Verifiable Compute 演示
+============================================================
+python.exe : Traceback (most recent call last):
+所在位置 行:7 字符: 1
++ & $py mg\verifiable.py 2>&1 | Out-File -Encoding utf8 D:\MG_MGX\outpu ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Traceback (most recent call last)::String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  File "D:\MG_MGX\mg\verifiable.py", line 516, in <module>
+    demo()
+  File "D:\MG_MGX\mg\verifiable.py", line 452, in demo
+    runner = VerifiableRunner(":memory:")
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MG_MGX\mg\verifiable.py", line 122, in __init__
+    self._init_db()
+  File "D:\MG_MGX\mg\verifiable.py", line 125, in _init_db
+    with sqlite3.connect(self.db_path) as conn:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+sqlite3.OperationalError: unable to open database file

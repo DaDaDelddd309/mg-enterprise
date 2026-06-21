@@ -1,0 +1,9 @@
+{
+  "ts": "2026-06-21T13:26:04.736751+00:00",
+  "n_metrics": 18,
+  "n_samples": 253,
+  "n_dashboard_panels": 20,
+  "n_prometheus_rules": 14,
+  "n_alertmanager_routes": 5,
+  "n_scrape_jobs": 5
+}

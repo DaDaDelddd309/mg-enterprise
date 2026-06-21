@@ -1,0 +1,18 @@
+﻿============================================================
+Telegram 集成测试 (W6 D1)
+============================================================
+  [PASS] test_bot_not_configured (401)
+  [PASS] test_bot_url
+  [PASS] test_send_message_success (mid=100)
+  [PASS] test_send_message_with_keyboard (2 buttons)
+  [PASS] test_send_message_api_error (400)
+  [PASS] test_set_webhook
+  [PASS] test_get_updates_polling (2 updates, last_id=101)
+  [PASS] test_set_my_commands (2 cmds)
+  [PASS] test_answer_callback_query
+  [PASS] test_inline_keyboard_build (2 rows, 4 buttons)
+  [PASS] test_send_photo_file_not_found
+  [PASS] test_send_photo_success (multipart)
+
+Total: 12/12 tests passed
+[OK] All Telegram tests passed

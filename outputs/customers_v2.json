@@ -1,0 +1,202 @@
+[
+  {
+    "id": "travel_001",
+    "name": "海岛旅游集团",
+    "industry": "travel",
+    "tier": "premium",
+    "arr": 120000,
+    "users": 80,
+    "renewal_rate": 1.15,
+    "nps": 65
+  },
+  {
+    "id": "travel_002",
+    "name": "京都文化遗产",
+    "industry": "travel",
+    "tier": "vip",
+    "arr": 80000,
+    "users": 50,
+    "renewal_rate": 1.2,
+    "nps": 72
+  },
+  {
+    "id": "travel_003",
+    "name": "西北户外探险",
+    "industry": "travel",
+    "tier": "business",
+    "arr": 60000,
+    "users": 30,
+    "renewal_rate": 1.1,
+    "nps": 58
+  },
+  {
+    "id": "travel_004",
+    "name": "江南水乡旅游",
+    "industry": "travel",
+    "tier": "premium",
+    "arr": 95000,
+    "users": 60,
+    "renewal_rate": 1.12,
+    "nps": 61
+  },
+  {
+    "id": "travel_005",
+    "name": "环球邮轮",
+    "industry": "travel",
+    "tier": "vip",
+    "arr": 150000,
+    "users": 100,
+    "renewal_rate": 1.18,
+    "nps": 70
+  },
+  {
+    "id": "dining_001",
+    "name": "美食广场",
+    "industry": "dining",
+    "tier": "business",
+    "arr": 80000,
+    "users": 40,
+    "renewal_rate": 1.1,
+    "nps": 55
+  },
+  {
+    "id": "dining_002",
+    "name": "连锁火锅",
+    "industry": "dining",
+    "tier": "premium",
+    "arr": 110000,
+    "users": 70,
+    "renewal_rate": 1.15,
+    "nps": 68
+  },
+  {
+    "id": "dining_003",
+    "name": "日料高端",
+    "industry": "dining",
+    "tier": "vip",
+    "arr": 70000,
+    "users": 35,
+    "renewal_rate": 1.12,
+    "nps": 75
+  },
+  {
+    "id": "dining_004",
+    "name": "快餐连锁",
+    "industry": "dining",
+    "tier": "business",
+    "arr": 50000,
+    "users": 25,
+    "renewal_rate": 1.08,
+    "nps": 50
+  },
+  {
+    "id": "service_001",
+    "name": "连锁客服中心",
+    "industry": "service",
+    "tier": "vip",
+    "arr": 200000,
+    "users": 150,
+    "renewal_rate": 1.2,
+    "nps": 78
+  },
+  {
+    "id": "service_002",
+    "name": "电商客服",
+    "industry": "service",
+    "tier": "premium",
+    "arr": 130000,
+    "users": 80,
+    "renewal_rate": 1.15,
+    "nps": 65
+  },
+  {
+    "id": "service_003",
+    "name": "银行客服",
+    "industry": "service",
+    "tier": "vip",
+    "arr": 250000,
+    "users": 200,
+    "renewal_rate": 1.25,
+    "nps": 80
+  },
+  {
+    "id": "service_004",
+    "name": "电信客服",
+    "industry": "service",
+    "tier": "premium",
+    "arr": 180000,
+    "users": 120,
+    "renewal_rate": 1.18,
+    "nps": 72
+  },
+  {
+    "id": "media_001",
+    "name": "MCN 头部",
+    "industry": "media",
+    "tier": "premium",
+    "arr": 150000,
+    "users": 90,
+    "renewal_rate": 1.15,
+    "nps": 70
+  },
+  {
+    "id": "media_002",
+    "name": "在线旅行社",
+    "industry": "media",
+    "tier": "vip",
+    "arr": 300000,
+    "users": 250,
+    "renewal_rate": 1.22,
+    "nps": 82
+  },
+  {
+    "id": "media_003",
+    "name": "短视频矩阵",
+    "industry": "media",
+    "tier": "business",
+    "arr": 90000,
+    "users": 50,
+    "renewal_rate": 1.1,
+    "nps": 58
+  },
+  {
+    "id": "edu_001",
+    "name": "在线编程课",
+    "industry": "education",
+    "tier": "premium",
+    "arr": 170000,
+    "users": 110,
+    "renewal_rate": 1.18,
+    "nps": 73
+  },
+  {
+    "id": "edu_002",
+    "name": "职业培训",
+    "industry": "education",
+    "tier": "business",
+    "arr": 85000,
+    "users": 60,
+    "renewal_rate": 1.1,
+    "nps": 60
+  },
+  {
+    "id": "retail_001",
+    "name": "连锁超市",
+    "industry": "retail",
+    "tier": "premium",
+    "arr": 140000,
+    "users": 85,
+    "renewal_rate": 1.12,
+    "nps": 65
+  },
+  {
+    "id": "retail_002",
+    "name": "电商零售",
+    "industry": "retail",
+    "tier": "vip",
+    "arr": 220000,
+    "users": 170,
+    "renewal_rate": 1.18,
+    "nps": 70
+  }
+]

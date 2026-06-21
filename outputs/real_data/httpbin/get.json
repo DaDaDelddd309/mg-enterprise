@@ -1,0 +1,11 @@
+{
+  "args": {}, 
+  "headers": {
+    "Accept-Encoding": "identity", 
+    "Host": "httpbin.org", 
+    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36", 
+    "X-Amzn-Trace-Id": "Root=1-6a344764-588832683a6ddf61762b1431"
+  }, 
+  "origin": "113.94.103.118", 
+  "url": "https://httpbin.org/get"
+}

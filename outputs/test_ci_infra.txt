@@ -1,0 +1,97 @@
+﻿============================================================
+CI 网关 + Hooks + Dashboard 测试 (W10 D6)
+============================================================
+python.exe : Traceback (most recent call last):
+所在位置 行:9 字符: 5
++     & $py tests\$f 2>&1 | Out-File -Encoding utf8 D:\MG_MGX\outputs\$ ...
++     ~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Traceback (most recent call last)::String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  File "D:\MG_MGX\tests\test_ci_infra.py", line 181, in main
+    if t():
+       ^^^
+  File "D:\MG_MGX\tests\test_ci_infra.py", line 27, in test_ci_gate_stages
+    assert len(stages) == 8
+           ^^^^^^^^^^^^^^^^
+AssertionError
+  [PASS] test_ci_gate_imports (run_gate + GateResult)
+  [FAIL] test_ci_gate_stages: 
+============================================================
+MG CI 网关 - W15 (8 stage)
+============================================================
+
+[SKIP] aegis
+
+[SKIP] cross
+
+[SKIP] tianji
+
+[SKIP] llm_review
+
+[SKIP] bandit
+
+[SKIP] trivy
+
+[SKIP] autofix
+
+>>> CROSS_SCAN
+  [PASS] score=100/100, 210ms
+
+[SKIP] regression
+
+============================================================
+OVERALL: 100/100  (PASS)
+Threshold: 80
+Total: 210ms
+============================================================
+
+Report: D:\MG_MGX\outputs\qa_r3\ci_gate.json
+  [PASS] test_ci_gate_score_weights (all skip -> 100)
+============================================================
+MG CI 网关 - W15 (8 stage)
+============================================================
+
+[SKIP] aegis
+
+>>> CROSS
+  [FAIL] score=0/100, 1521ms
+
+>>> TIANJI
+  [PASS] score=100/100, 1ms
+
+>>> LLM_REVIEW
+  [PASS] score=100/100, 66ms
+
+>>> BANDIT
+  [FAIL] score=19/100, 25408ms
+
+>>> TRIVY
+  [PASS] score=100/100, 5ms
+
+>>> AUTOFIX
+  [FAIL] score=50/100, 25444ms
+
+>>> CROSS_SCAN
+  [PASS] score=100/100, 193ms
+
+[SKIP] regression
+
+============================================================
+OVERALL: 65/100  (FAIL)
+Threshold: 80
+Total: 52641ms
+============================================================
+
+Report: D:\MG_MGX\outputs\qa_r3\ci_gate.json
+  [PASS] test_ci_gate_skip_args (aegis skipped)
+  [PASS] test_pre_commit_script (parseable + 3 funcs)
+  [PASS] test_install_hooks_script
+  [PASS] test_cron_audit_script (snapshot + trend)
+  [PASS] test_dashboard_script (svg + html)
+  [PASS] test_dashboard_exists (HTML)
+  [PASS] test_history_trend (2 snapshot)
+  [PASS] test_history_snapshot (2 files)
+
+Total: 10/11 tests passed
+[FAIL] 1 tests failed

@@ -1,0 +1,27 @@
+{
+  "name": "mg-sdk",
+  "version": "1.0.0",
+  "description": "MG-MGX TypeScript SDK (跟 Python SDK 1:1 对应)",
+  "main": "mg-sdk.ts",
+  "types": "mg-sdk.ts",
+  "scripts": {
+    "build": "tsc",
+    "test": "node test.js"
+  },
+  "keywords": [
+    "mg",
+    "mg-mgx",
+    "ai-agent",
+    "automation",
+    "sdk"
+  ],
+  "author": "MG-MGX Team",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.0.0",
+    "@types/node": "^20.0.0"
+  }
+}

@@ -1,0 +1,3 @@
+﻿Plugin paths: C:\Users\Administrator\.mavis\.opencode\tmp\mg_xx_a7nvgw8t\net_plugin.py C:\Users\Administrator\.mavis\.opencode\tmp\mg_xx_a7nvgw8t\path_plugin.py
+NET: {'ok': True, 'result': {'ok': False, 'error': 'PERMISSION_DENIED: network access denied in sandbox', 'blocked': True}, 'exit_code': 0, 'stdout': '', 'stderr': ''}
+PATH: {'ok': True, 'result': {'ok': False, 'error': 'PERMISSION_DENIED: path not allowed: C:/Windows/system.ini', 'blocked': True}, 'exit_code': 0, 'stdout': '', 'stderr': ''}

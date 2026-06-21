@@ -1,0 +1,12 @@
+{
+  "name": "weekly-report",
+  "description": "生成周报: 汇总本周 git commits / todos / 关键变更",
+  "skill_type": "workflow",
+  "triggers": ["weekly", "report", "周报", "weekly report"],
+  "tags": ["git", "productivity"],
+  "author": "MG-MGX",
+  "version": "1.0.0",
+  "body": "[{\"operator\": \"git\", \"args\": {\"action\": \"log\", \"max_count\": 20, \"since\": \"7 days ago\"}}]",
+  "input_schema": {"repo_path": "string", "since_days": "integer"},
+  "output_schema": {"commits": "list", "summary": "string"}
+}

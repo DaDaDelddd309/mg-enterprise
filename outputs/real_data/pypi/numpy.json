@@ -1,0 +1,8 @@
+{
+  "name": "numpy",
+  "version": "2.4.6",
+  "summary": "Fundamental package for array computing in Python",
+  "home_page": null,
+  "license": null,
+  "python_requires": ">=3.11"
+}

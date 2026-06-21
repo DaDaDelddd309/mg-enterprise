@@ -1,0 +1,52 @@
+﻿============================================================
+MG W77 EmbeddingLite 演示
+============================================================
+
+[1] Hash Embedding (256 dim):
+  4 texts -> 4 vectors, dim=256
+  vec[0][:5]: [0.0, 0.0, 0.0, 0.0, 0.0]
+  'MG' vs 'mavis': -0.224
+  'MG' vs 'Python': 0.000
+  'MG' vs '杭州': 0.000
+
+  top-k for 'MG 系统':
+    0: 'MG 是企业级 Agent 系统' (sim=0.632)
+    1: 'mavis 是 MiniMax daemon' (sim=0.000)
+    2: 'Python 3.12 协程 asyncio' (sim=0.000)
+    3: '杭州今天天气晴' (sim=0.000)
+
+[2] TF-IDF Embedding:
+  vocab size: 21
+  vec dim: 21
+
+[3] SimHash 去重 (近重复检测):
+  0 vs 1: hamming=0, sim=1.000
+  0 vs 2: hamming=10, sim=0.844
+  0 vs 3: hamming=33, sim=0.484
+  1 vs 2: hamming=10, sim=0.844
+  1 vs 3: hamming=33, sim=0.484
+  2 vs 3: hamming=29, sim=0.547
+
+[4] Co-occurrence Embedding:
+  dim: 64
+  'Python 协程' vs 'mavis 工具': -0.137
+
+[5] 综合相似度:
+  query: 'mavis 工具'
+  hash 模式:
+    0.471: mavis 是 daemon 提供 25 个 Computer Use 工具
+    0.236: MG 是企业级 Agent 系统 走 mavis 自家 API
+    0.236: mavis matrix 17 个工具 TTS 图像 视频 音频
+  cooc 模式:
+    0.599: mavis 是 daemon 提供 25 个 Computer Use 工具
+    0.285: MG 是企业级 Agent 系统 走 mavis 自家 API
+    0.221: mavis matrix 17 个工具 TTS 图像 视频 音频
+
+============================================================
+Summary: EmbeddingLite
+  - Hash Embedding (256 dim)
+  - TF-IDF Embedding (vocab size)
+  - SimHash 64-bit 文档指纹 (近重复)
+  - Co-occurrence + hash projection (64 dim)
+  - cos_sim / euclidean / top_k 工具
+============================================================

@@ -1,0 +1,26 @@
+﻿plugin: C:\Users\Administrator\.mavis\.opencode\tmp\mg_dd_64qqje8l\p.py
+exists: True
+result: {'ok': False, 'error': 'output parse failed: Expecting value: line 1 column 1 (char 0)'}
+runner exists
+content head:
+
+"""MG W64 Plugin Runner - ���̼�ɳ��."""
+import json as _json
+import os
+import sys
+import time
+import traceback
+import builtins
+
+# ·�����������
+ALLOWED_PATHS = _json.loads(os.environ.get("MG_ALLOWED_PATHS_JSON", "[]"))
+print(f"[MG-SANDBOX] allowed_paths: {ALLOWED_PATHS}", file=sys.stderr)
+
+def check_path(p):
+    """���·���Ƿ��ڰ�����."""
+    if not ALLOWED_PATHS:
+        return True
+    p_abs = os.path.abspath(p)
+    return any(p_abs.startswith(os.path.abspath(ap)) for ap in ALLOWED_PATHS)
+
+# W64 �޸�: �� builtins 

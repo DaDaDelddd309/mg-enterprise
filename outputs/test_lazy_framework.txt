@@ -1,0 +1,192 @@
+﻿============================================================
+MG W30: 懒加载框架 (PEP 562) 测试
+============================================================
+  [OK] import mg = 1.08ms (< 50ms target)
+  [OK] eager API: version/author/paths/get_version
+  [OK] lazy dispatch: 1st=10.93ms, 2nd=0.0000ms (cache)
+python.exe : [06/19/26 03:24:34] INFO     Registered workflow: bilibili_video               
+所在位置 行:8 字符: 5
++     & $py tests\$f 2>&1 | Out-File -Encoding utf8 D:\MG_MGX\outputs\$ ...
++     ~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: ([06/19/26 03:24...               :String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+                             (BilibiliVideoWorkflow) v1.0.0                    
+                    INFO     Registered workflow: backup (BackupWorkflow)      
+                             v1.0.0                                            
+                    INFO     Registered workflow: douban (DoubanWorkflow)      
+                             v1.0.0                                            
+                    INFO     Registered workflow: batch_rename                 
+                             (BatchRenameWorkflow) v1.0.0                      
+                    INFO     Registered workflow: douyin (DouyinWorkflow)      
+                             v1.0.0                                            
+                    INFO     Registered workflow: cron (CronWorkflow) v1.0.0   
+                    INFO     Registered workflow: douyin_hot                   
+                             (DouyinHotWorkflow) v1.0.0                        
+                    INFO     Registered workflow: file_organize                
+                             (FileOrganizeWorkflow) v1.0.0                     
+                    INFO     Registered workflow: wechat_article               
+                             (WechatArticleWorkflow) v1.0.0                    
+                    INFO     Registered workflow: desktop_organize             
+                             (DesktopOrganizeWorkflow) v1.0.0                  
+                    INFO     Registered workflow: wechat_mp_list               
+                             (WechatMpListWorkflow) v1.0.0                     
+                    INFO     Registered workflow: weibo_hot (WeiboHotWorkflow) 
+                             v1.0.0                                            
+                    INFO     Registered workflow: email_monitor                
+                             (EmailMonitorWorkflow) v1.0.0                     
+                    INFO     Registered workflow: xiaohongshu                  
+                             (XiaohongshuWorkflow) v1.0.0                      
+                    INFO     Registered workflow: form_fill (FormFillWorkflow) 
+                             v1.0.0                                            
+                    INFO     Registered workflow: youtube_subtitle             
+                             (YouTubeSubtitleWorkflow) v1.0.0                  
+                    INFO     Registered workflow: image_compress               
+                             (ImageCompressWorkflow) v1.0.0                    
+                    INFO     Registered workflow: zhihu (ZhihuWorkflow) v1.0.0 
+                    INFO     Registered workflow: login (LoginWorkflow) v1.0.0 
+                    INFO     Registered workflow: screenshot_translate         
+                             (ScreenshotTranslateWorkflow) v1.0.0              
+                    INFO     Registered workflow: screen_record_ocr            
+                             (ScreenRecordOCRWorkflow) v1.0.0                  
+                    INFO     Registered workflow: web_screenshot               
+                             (WebScreenshotWorkflow) v1.0.0                    
+                    INFO     Registered workflow: csv_merge (CSVMergeWorkflow) 
+                             v1.0.0                                            
+                    INFO     Registered workflow: csv_stats (CSVStatsWorkflow) 
+                             v1.0.0                                            
+                    INFO     Registered workflow: data_viz (DataVizWorkflow)   
+                             v1.0.0                                            
+                    INFO     Registered workflow: disk_analyzer                
+                             (DiskAnalyzerWorkflow) v1.0.0                     
+                    INFO     Registered workflow: duplicate_finder             
+                             (DuplicateFinderWorkflow) v1.0.0                  
+                    INFO     Registered workflow: excel_process                
+                             (ExcelProcessWorkflow) v1.0.0                     
+                    INFO     Registered workflow: json_to_table                
+                             (JSONToTableWorkflow) v1.0.0                      
+                    INFO     Registered workflow: large_file_scanner           
+                             (LargeFileScannerWorkflow) v1.0.0                 
+                    INFO     Registered workflow: log_analyzer                 
+                             (LogAnalyzerWorkflow) v1.0.0                      
+                    INFO     Registered workflow: sqlite_query                 
+                             (SQLiteQueryWorkflow) v1.0.0                      
+                    INFO     Registered workflow: exchange_rate                
+                             (ExchangeRateWorkflow) v1.0.0                     
+                    INFO     Registered workflow: express_query                
+                             (ExpressQueryWorkflow) v1.0.0                     
+                    INFO     Registered workflow: flight_query                 
+                             (FlightQueryWorkflow) v1.0.0                      
+                    INFO     Registered workflow: github_repo                  
+                             (GitHubRepoWorkflow) v1.0.0                       
+                    INFO     Registered workflow: ip_whois (IPWhoisWorkflow)   
+                             v1.0.0                                            
+                    INFO     Registered workflow: news_query                   
+                             (NewsQueryWorkflow) v1.0.0                        
+                    INFO     Registered workflow: stock_query                  
+                             (StockQueryWorkflow) v1.0.0                       
+                    INFO     Registered workflow: weather_query                
+                             (WeatherQueryWorkflow) v1.0.0                     
+                    INFO     Registered workflow: audio_transcribe             
+                             (AudioTranscribeWorkflow) v1.0.0                  
+                    INFO     Registered workflow: image_ocr (ImageOCRWorkflow) 
+                             v1.0.0                                            
+                    INFO     Registered workflow: image_unwatermark            
+                             (ImageUnwatermarkWorkflow) v1.0.0                 
+                    INFO     Registered workflow: pdf_merge (PDFMergeWorkflow) 
+                             v1.0.0                                            
+                    INFO     Registered workflow: pdf_extract                  
+                             (PDFExtractWorkflow) v1.0.0                       
+                    INFO     Registered workflow: ppt_generate                 
+                             (PPTGenerateWorkflow) v1.0.0                      
+                    INFO     Registered workflow: text_to_speech               
+                             (TextToSpeechWorkflow) v1.0.0                     
+                    INFO     Registered workflow: video_to_audio               
+                             (VideoToAudioWorkflow) v1.0.0                     
+                    INFO     Registered workflow: video_trim                   
+                             (VideoTrimWorkflow) v1.0.0                        
+                    INFO     Registered workflow: watermark (WatermarkWorkflow)
+                             v1.0.0                                            
+                    INFO     Registered skeleton: novel_outline                
+                             (NovelOutlineSkeleton)                            
+                    INFO     Registered skeleton: short_video_script           
+                             (ShortVideoScriptSkeleton)                        
+                    INFO     Registered skeleton: social_media_post            
+                             (SocialMediaPostSkeleton)                         
+                    INFO     Registered skeleton: wechat_article               
+                             (WechatArticleSkeleton)                           
+                    INFO     Registered skeleton: marketing_copy               
+                             (MarketingCopySkeleton)                           
+                    INFO     Registered skeleton: email (EmailSkeleton)        
+                    INFO     Registered skeleton: resume (ResumeSkeleton)      
+                    INFO     Registered skeleton: speech (SpeechSkeleton)      
+                    INFO     Registered skeleton: announcement                 
+                             (AnnouncementSkeleton)                            
+                    INFO     Registered skeleton: study_plan                   
+                             (StudyPlanSkeleton)                               
+                    INFO     Registered skeleton: book_summary                 
+                             (BookSummarySkeleton)                             
+                    INFO     Registered skeleton: course_notes                 
+                             (CourseNotesSkeleton)                             
+                    INFO     Registered skeleton: language_learning            
+                             (LanguageLearningSkeleton)                        
+                    INFO     Registered skeleton: skill_practice               
+                             (SkillSkeleton)                                   
+                    INFO     Registered skeleton: review_session               
+                             (ReviewSessionSkeleton)                           
+                    INFO     Registered skeleton: concept_card                 
+                             (ConceptCardSkeleton)                             
+                    INFO     Registered skeleton: quick_note                   
+                             (QuickNoteSkeleton)                               
+                    INFO     Registered skeleton: travel_plan_3days            
+                             (TravelPlan3DaysSkeleton)                         
+                    INFO     Registered skeleton: foodie_map                   
+                             (FoodieMapSkeleton)                               
+                    INFO     Registered skeleton: city_guide                   
+                             (CityGuideSkeleton)                               
+                    INFO     Registered skeleton: evening_summary              
+                             (EveningSummarySkeleton)                          
+                    INFO     Registered skeleton: shopping_list                
+                             (ShoppingListSkeleton)                            
+                    INFO     Registered skeleton: gift_recommendation          
+                             (GiftRecommendationSkeleton)                      
+                    INFO     Registered skeleton: health_log                   
+                             (HealthLogSkeleton)                               
+                    INFO     Registered skeleton: diary (DiarySkeleton)        
+                    INFO     Registered skeleton: okr (OKRSkeleton)            
+                    INFO     Registered skeleton: project_proposal             
+                             (ProjectProposalSkeleton)                         
+                    INFO     Registered skeleton: weekly_report                
+                             (WeeklyReportSkeleton)                            
+                    INFO     Registered skeleton: meeting_minutes              
+                             (MeetingMinutesSkeleton)                          
+                    INFO     Registered skeleton: code_review                  
+                             (CodeReviewSkeleton)                              
+                    INFO     Registered skeleton: bug_analysis                 
+                             (BugAnalysisSkeleton)                             
+                    INFO     Registered skeleton: tech_research                
+                             (TechResearchSkeleton)                            
+                    INFO     Registered skeleton: ppt_outline                  
+                             (PPTOutlineSkeleton)                              
+  [OK] 20 submodules all lazy-loadable
+  [OK] dir(mg) has 97 entries (eager + lazy)
+  [OK] AttributeError clean raise
+[96mMG_MGX[0m init           [93m[--------------------]   0.0%[0m  path/version
+[96mMG_MGX[0m init           [92m[####################] 100.0%[0m  path/version OK
+[96mMG_MGX[0m splash         [93m[--------------------]   0.0%[0m  show splash
+[96mMG_MGX[0m splash         [92m[####################] 100.0%[0m  show splash OK
+[96mMG_MGX[0m core           [93m[--------------------]   0.0%[0m  core registry
+[96mMG_MGX[0m core           [92m[####################] 100.0%[0m  core registry OK
+[96mMG_MGX[0m lazy_ready     [93m[--------------------]   0.0%[0m  66 lazy
+[96mMG_MGX[0m lazy_ready     [92m[####################] 100.0%[0m  66 lazy OK
+[96mMG_MGX[0m background     [93m[--------------------]   0.0%[0m  sync load
+[96mMG_MGX[0m background     [92m[####################] 100.0%[0m  sync load SLOW(0ms)
+[96mMG_MGX[0m ready          [93m[--------------------]   0.0%[0m  ok
+[96mMG_MGX[0m ready          [92m[####################] 100.0%[0m  ok OK
+  [OK] boot() works: 524ms, 66 lazy
+  [OK] lazy cache == sys.modules['mg.boot']
+  [OK] 3000 lazy access: 0.00ms total, 0.0000ms avg
+  [OK] _EAGER not lazy-cached
+
+Total: 10 tests
+[OK] All W30 Lazy Framework tests passed

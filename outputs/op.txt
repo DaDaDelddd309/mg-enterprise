@@ -1,0 +1,54 @@
+﻿  [real_data] 127 real files loaded from D:\MG_MGX\outputs\real_data
+python.exe : [06/19/26 05:55:04] INFO     Registered operator: screen                       
+所在位置 行:7 字符: 1
++ & $py -c "
++ ~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: ([06/19/26 05:55...               :String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+                    INFO     Registered operator: file                         
+                    INFO     Registered operator: mouse                        
+                    INFO     Registered operator: keyboard                     
+                    INFO     Registered operator: window                       
+                    INFO     Registered operator: process                      
+                    INFO     Registered operator: shell                        
+                    INFO     Registered operator: browser                      
+                    INFO     Registered operator: vision                       
+                    INFO     Registered operator: audio                        
+                    INFO     Registered operator: llm                          
+                    INFO     Registered operator: websearch                    
+                    INFO     Registered operator: git                          
+                    INFO     Registered operator: cron                         
+                    INFO     Registered operator: undo                         
+Traceback (most recent call last):
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python312\Lib\site-packages\win32com\__init__.py", line 40
+, in SetupEnvironment
+    key = win32api.RegOpenKey(HKEY_LOCAL_MACHINE, keyName, 0, KEY_QUERY_VALUE)
+          ^^^^^^^^^^^^^^^^^^^
+AttributeError: '_MockWin32Module' object has no attribute 'RegOpenKey'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "<string>", line 9, in <module>
+  File "D:\MG_MGX\mg\operators\file.py", line 55, in __init__
+    self._try_load_extras()
+  File "D:\MG_MGX\mg\operators\file.py", line 61, in _try_load_extras
+    from send2trash import send2trash
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python312\Lib\site-packages\send2trash\__init__.py", line 
+17, in <module>
+    from send2trash.win import send2trash
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python312\Lib\site-packages\send2trash\win\__init__.py", l
+ine 14, in <module>
+    from send2trash.win.modern import send2trash
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python312\Lib\site-packages\send2trash\win\modern.py", lin
+e 12, in <module>
+    from win32com.shell import shell, shellcon
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python312\Lib\site-packages\win32com\__init__.py", line 94
+, in <module>
+    SetupEnvironment()
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python312\Lib\site-packages\win32com\__init__.py", line 41
+, in SetupEnvironment
+    except (win32api.error, AttributeError):
+            ^^^^^^^^^^^^^^
+AttributeError: '_MockWin32Module' object has no attribute 'error'

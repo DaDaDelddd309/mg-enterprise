@@ -1,0 +1,29 @@
+﻿============================================================
+MG 老基建 5 文件方法级 (22)
+============================================================
+  [OK] BanditScanner()
+  [OK] scan_file clean: 0 findings
+  [OK] scan_file pickle: 4 findings
+  [OK] scan_file eval: 2 findings
+  [OK] scan_files: 4 findings
+  [OK] ALL_RULES: 16
+  [OK] BanditFinding.to_dict
+  [OK] BanditSeverity enum
+  [OK] DiffParser: 0 files
+  [OK] DiffParser empty
+  [OK] LLMReviewer
+  [OK] MockReviewer
+  [OK] BaseReviewer
+  [OK] PatchGenerator
+  [OK] PatchApplier
+  [OK] LGTMBot
+  [OK] LGTMDecision: ['approve', 'request_changes', 'comment', 'skip']
+  [OK] PatchSet
+  [OK] trivy components
+  [OK] BUILTIN_VULNS: 20
+  [OK] trivy builtin vulns: 20
+  [OK] llm_patch components
+  [OK] LLMPatchGenerator
+
+Total: 23 tests
+[OK] All method-level tests passed

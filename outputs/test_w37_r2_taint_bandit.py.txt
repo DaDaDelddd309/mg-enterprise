@@ -1,0 +1,29 @@
+﻿============================================================
+MG W37: R2 拆 god + Taint 跨函数 + Bandit NVD (15 测试)
+============================================================
+python.exe : [06/19/26 01:15:11] INFO     License activated: TEST-1234-5678 tier=business   
+所在位置 行:30 字符: 5
++     & $py "tests\$t" 2>&1 | Out-File -Encoding utf8 "outputs\${t}.txt ...
++     ~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: ([06/19/26 01:15...ier=business   :String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+                             expires=2026-07-19                                
+  [OK] deploy_license sub-module
+  [OK] deploy_config sub-module (save/load)
+  [OK] deploy_wizard sub-module (progress + complete)
+  [OK] deploy_builder sub-module (build onefile)
+  [OK] deploy facade backward compat (11 classes)
+  [OK] deploy.py reduced: 750 → 37 lines (98% reduction)
+  [OK] license full activate cycle
+  [OK] wizard 5-step progress tracking
+  [OK] builder offline zip
+  [OK] taint basic analyze
+  [OK] taint cross function (analyze)
+  [OK] taint sources=8 sinks=15
+  [OK] bandit NVD offline: 16 rules
+  [OK] bandit NVD sync interface exists
+  [OK] bandit rule severities: {'BanditSeverity.MEDIUM', 'BanditSeverity.LOW', 'BanditSeverity.HIGH'}
+
+Total: 15 tests
+[OK] All W37 R2 + Taint + Bandit NVD tests passed

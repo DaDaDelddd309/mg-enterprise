@@ -1,0 +1,197 @@
+{
+  "ts": "2026-06-20T21:33:03.606823+00:00",
+  "w121_sso": {
+    "admin_login": true,
+    "wrong_password_rejected": true,
+    "operator_login": true,
+    "jwt_valid": true,
+    "jwt_tampered_rejected": true,
+    "jwt_expired_rejected": true,
+    "audit_total": 5,
+    "audit_chain_valid": true,
+    "audit_tamper_detected": true,
+    "rbac_admin_can_delete": true,
+    "rbac_operator_cannot_delete": true,
+    "rbac_auditor_can_read_audit": true,
+    "rbac_auditor_cannot_write_form": true
+  },
+  "w122_dockerfile": {
+    "chars": 2234,
+    "lines": 87,
+    "security_score": 100,
+    "security_grade": "A",
+    "n_issues": 0,
+    "issues": [
+      {
+        "ok": true,
+        "msg": "non-root user set"
+      },
+      {
+        "ok": true,
+        "msg": "HEALTHCHECK set"
+      },
+      {
+        "ok": true,
+        "msg": "multi-stage build"
+      },
+      {
+        "ok": true,
+        "msg": "COPY --chown set"
+      },
+      {
+        "ok": true,
+        "msg": "apt --no-install-recommends"
+      },
+      {
+        "ok": true,
+        "msg": "PID 1 init set"
+      },
+      {
+        "ok": true,
+        "msg": "pip no cache"
+      },
+      {
+        "ok": true,
+        "msg": "WORKDIR set"
+      }
+    ]
+  },
+  "w123_k8s": {
+    "n_manifests": 11,
+    "manifests": {
+      "namespace.yaml": {
+        "chars": 130,
+        "lines": 7
+      },
+      "configmap.yaml": {
+        "chars": 341,
+        "lines": 15
+      },
+      "secret.yaml": {
+        "chars": 264,
+        "lines": 10
+      },
+      "deployment.yaml": {
+        "chars": 2742,
+        "lines": 107
+      },
+      "service.yaml": {
+        "chars": 250,
+        "lines": 16
+      },
+      "ingress.yaml": {
+        "chars": 706,
+        "lines": 28
+      },
+      "hpa.yaml": {
+        "chars": 857,
+        "lines": 42
+      },
+      "networkpolicy.yaml": {
+        "chars": 663,
+        "lines": 36
+      },
+      "serviceaccount.yaml": {
+        "chars": 693,
+        "lines": 33
+      },
+      "pvc.yaml": {
+        "chars": 440,
+        "lines": 25
+      },
+      "pdb.yaml": {
+        "chars": 179,
+        "lines": 10
+      }
+    },
+    "has_security": true,
+    "has_hpa": true,
+    "has_network_policy": true,
+    "has_pdb": true,
+    "has_rbac": true
+  },
+  "w124_cicd": {
+    "n_workflows": 3,
+    "workflows": {
+      "ci.yaml": {
+        "chars": 3881,
+        "lines": 145
+      },
+      "cd.yaml": {
+        "chars": 3779,
+        "lines": 121
+      },
+      "release.yaml": {
+        "chars": 799,
+        "lines": 32
+      }
+    },
+    "ci_jobs": [
+      "lint",
+      "test",
+      "security",
+      "build"
+    ],
+    "cd_jobs": [
+      "deploy-staging",
+      "deploy-prod",
+      "load-test"
+    ],
+    "has_matrix": true,
+    "has_blue_green": true,
+    "has_trivy": true,
+    "has_codecov": true
+  },
+  "w125_load": {
+    "results": [
+      {
+        "label": "light",
+        "n_requests": 1000,
+        "n_success": 936,
+        "n_failed": 64,
+        "duration_seconds": 0.1738,
+        "rps": 5754.39,
+        "p50_ms": 15.4,
+        "p95_ms": 30.61,
+        "p99_ms": 31.38,
+        "max_ms": 31.5,
+        "min_ms": 0.22,
+        "errors": {
+          "server_error": 64
+        }
+      },
+      {
+        "label": "medium",
+        "n_requests": 5000,
+        "n_success": 4739,
+        "n_failed": 261,
+        "duration_seconds": 0.2527,
+        "rps": 19789.62,
+        "p50_ms": 26.32,
+        "p95_ms": 31.51,
+        "p99_ms": 33.18,
+        "max_ms": 34.95,
+        "min_ms": 0.04,
+        "errors": {
+          "server_error": 261
+        }
+      },
+      {
+        "label": "heavy",
+        "n_requests": 10000,
+        "n_success": 9498,
+        "n_failed": 502,
+        "duration_seconds": 0.3327,
+        "rps": 30053.42,
+        "p50_ms": 23.37,
+        "p95_ms": 38.13,
+        "p99_ms": 41.84,
+        "max_ms": 45.08,
+        "min_ms": 1.5,
+        "errors": {
+          "server_error": 502
+        }
+      }
+    ]
+  }
+}

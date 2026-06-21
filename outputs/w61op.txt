@@ -1,0 +1,40 @@
+﻿python.exe : [06/19/26 02:27:01] INFO     Loaded 0 cron tasks from DB                       
+所在位置 行:7 字符: 1
++ & $py tests\test_w61_operators_17.py 2>&1 | Out-File -Encoding utf8 D ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: ([06/19/26 02:27...               :String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+                    INFO     Scheduler loop started, 0 tasks, interval=1.0s    
+                    INFO     Cron scheduler started                            
+                    ERROR    Scheduler loop error: cannot access local variable
+                             'next_run_dt' where it is not associated with a   
+                             value                                             
+                    INFO     Loaded 3 undo snapshots                           
+============================================================
+MG W61 operators 真方法级 (17 算子 + base)
+============================================================
+  [OK] 17 operator modules imported
+  [OK] base: BaseOperator + Context + Result + Registry
+  [OK] file: real read/write
+  [OK] shell: real run
+  [OK] cron: parse cron expr
+  [OK] undo: real Snapshot
+  [OK] websearch: import
+  [OK] git_op: import
+  [OK] window: import
+  [OK] browser: import
+  [OK] mouse: import
+  [OK] keyboard: import
+  [OK] screen: import
+  [OK] vision: import
+  [OK] audio: import
+  [OK] llm: import
+  [OK] process: list
+  [OK] base: OperatorResult
+  [OK] base: OperatorContext
+  [OK] base: OperatorRegistry
+  [OK] operators_extra: 18 classes
+
+Total: 21 tests
+[OK] All W61 operator tests passed

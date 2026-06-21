@@ -1,0 +1,48 @@
+{
+  "ts": "2026-06-20T22:14:21.196434+00:00",
+  "w161": {
+    "n_flows": 10,
+    "completed": "completed"
+  },
+  "w162": {
+    "customer_id": "a728af8e74e7db14",
+    "sso_ok": true,
+    "migrated": {
+      "customer_id": "a728af8e74e7db14",
+      "n_users": 2,
+      "n_forms": 1,
+      "n_workflows": 0,
+      "migrated_at": "2026-06-20T22:14:21.196434+00:00"
+    }
+  },
+  "w163": {
+    "n_consent": 2,
+    "n_requests": 3,
+    "export_scc_required": true
+  },
+  "w164": {
+    "plan": "pro",
+    "invoice_total": 499.0
+  },
+  "w165": {
+    "contact_id": "bd5cb6266c13c3e8",
+    "deal_value": 50000.0,
+    "n_activities": 1
+  },
+  "w166": {
+    "total": 3,
+    "open": 2,
+    "resolved": 1,
+    "overdue": 0
+  },
+  "w167": {
+    "n_articles": 3,
+    "search_score": 1
+  },
+  "w168": {
+    "progress_pct": 50.0
+  },
+  "w169": {
+    "signed_both": true
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "ts": "2026-06-20T22:12:47.275524+00:00",
+  "w151": {
+    "n_participants": 5,
+    "n_complete": 3,
+    "avg_cronbach_alpha": 0.8
+  },
+  "w152": {
+    "n_rules": 3,
+    "dsl_validation_works": true,
+    "conflict_detection": true
+  },
+  "w153": {
+    "v1_v2_sim": 0.9743,
+    "v1_v3_sim": 0.657
+  },
+  "w154": {
+    "n_entries": 5,
+    "chain_valid": true,
+    "tamper_detected": true
+  },
+  "w155": {
+    "config_ok": true,
+    "n_warnings": 1
+  },
+  "w156": {
+    "heal_ok": true
+  },
+  "w157": {
+    "n_jobs": 2
+  },
+  "w158": {
+    "n_events": 3,
+    "stats": {
+      "total_events": 3,
+      "n_event_types": 2,
+      "by_type": {
+        "form.filled": 2,
+        "error": 1
+      },
+      "n_subscribers": 2
+    }
+  },
+  "w159": {
+    "size": 3,
+    "max_size": 3,
+    "hits": 4,
+    "misses": 1,
+    "hit_rate": 80.0,
+    "evictions": 1
+  }
+}

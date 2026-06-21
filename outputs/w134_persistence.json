@@ -1,0 +1,19 @@
+{
+  "ts": "2026-06-20T21:47:50.624382+00:00",
+  "db_path": "D:/MG_MGX/outputs/w134_demo.db",
+  "db_size_bytes": 163840,
+  "tables": [
+    "audit_logs",
+    "evidence",
+    "forms",
+    "rules",
+    "runs",
+    "tasks",
+    "users"
+  ],
+  "n_users": 1,
+  "n_rules": 2,
+  "n_evidence": 3,
+  "n_audit_logs": 3,
+  "persistence_verified": true
+}

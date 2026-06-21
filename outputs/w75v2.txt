@@ -1,0 +1,44 @@
+﻿============================================================
+MG W75 v2 真反爬 (TLS 指纹 + 真 SSLContext)
+============================================================
+
+[1] 真 TLS 指纹 (JA3-style):
+  chrome_120:
+    ciphers (9): ['TLS_AES_128_GCM_SHA256', 'TLS_AES_256_GCM_SHA384', 'TLS_CHACHA20_POLY1305_SHA256']...
+    ja3_hash: 1cfb548d5cd235bdc3c6386dd1824c1f
+  firefox_121:
+    ciphers (9): ['TLS_AES_128_GCM_SHA256', 'TLS_CHACHA20_POLY1305_SHA256', 'TLS_AES_256_GCM_SHA384']...
+    ja3_hash: 581b8edf3d6f229eb637c6a2142d6d3d
+
+[2] 真 SSLContext:
+  SSLContext OK, ciphers set: [{'id': 50336514, 'name': 'TLS_AES_256_GCM_SHA384', 'protocol': 'TLSv1.3', 'description': 'TLS_AES_256_GCM_SHA384         TLSv1.3 Kx=any      Au=any   Enc=AESGCM(256)            Mac=AEAD', 'strength_bits': 256, 'alg_bits': 256, 'aead': True, 'symmetric': 'aes-256-gcm', 'digest': None, 'kea': 'kx-any', 'auth': 'auth-any'}, {'id': 50336515, 'name': 'TLS_CHACHA20_POLY1305_SHA256', 'protocol': 'TLSv1.3', 'description': 'TLS_CHACHA20_POLY1305_SHA256   TLSv1.3 Kx=any      Au=any   Enc=CHACHA20/POLY1305(256) Mac=AEAD', 'strength_bits': 256, 'alg_bits': 256, 'aead': True, 'symmetric': 'chacha20-poly1305', 'digest': None, 'kea': 'kx-any', 'auth': 'auth-any'}, {'id': 50336513, 'name': 'TLS_AES_128_GCM_SHA256', 'protocol': 'TLSv1.3', 'description': 'TLS_AES_128_GCM_SHA256         TLSv1.3 Kx=any      Au=any   Enc=AESGCM(128)            Mac=AEAD', 'strength_bits': 128, 'alg_bits': 128, 'aead': True, 'symmetric': 'aes-128-gcm', 'digest': None, 'kea': 'kx-any', 'auth': 'auth-any'}]
+
+[3] 真 stealth HTTP 请求:
+  GET https://httpbin.org/get
+    status=200, data_size=680, ja3=1cfb548d
+  GET https://httpbin.org/user-agent
+    status=200, data_size=134, ja3=1cfb548d
+  GET https://httpbin.org/headers
+    status=200, data_size=598, ja3=1cfb548d
+
+[4] 真鼠标轨迹 (scipy 物理 + Bezier):
+  generated: 21 points
+    [0] x=101.3 y=103.1 t=47.6ms
+    [1] x=126.4 y=129.4 t=47617.5ms
+    [2] x=158.9 y=165.2 t=47617515.9ms
+    [3] x=190.7 y=194.6 t=47617515914.4ms
+    [4] x=220.8 y=221.6 t=47617515914408.8ms
+  first -> last: (101.3, 103.1) -> (805.8, 600.2)
+
+[5] Stats:
+  {'requests': 3, 'success': 3, 'blocked': 0, 'errors': 0, 'fp_used': {'1cfb548d': 3}}
+
+============================================================
+Summary: W75 v2 真反爬
+  - 真 TLS Client Hello 指纹 (JA3-style)
+  - 真 SSLContext (浏览器 cipher)
+  - 真 HTTP 请求 (urllib + SSLContext)
+  - 真 9 个 Chrome 120 cipher suites
+  - 真鼠标轨迹 (物理 + Bezier + 高斯噪声)
+  - 测了 3 个公开 API endpoint
+============================================================

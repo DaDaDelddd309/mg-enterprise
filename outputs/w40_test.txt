@@ -1,0 +1,24 @@
+﻿============================================================
+MG W40: Whisper + 12 Op + VAD + Self-Heal (18)
+============================================================
+  [OK] Whisper 7 models
+  [OK] Whisper transcribe interface exists
+  [OK] Whisper models: [<WhisperModel.TINY: 'tiny'>, <WhisperModel.BASE: 'base'>, <WhisperModel.SMALL: 'small'>, <WhisperModel.MEDIUM: 'medium'>, <WhisperModel.LARGE_V1: 'large-v1'>]
+  [OK] ClipboardOperator
+  [OK] NotificationOperator
+  [OK] ZipOperator
+  [OK] TarOperator
+  [OK] HTTPOperator
+  [OK] DNSOperator
+  [OK] WhoisOperator
+  [OK] GeoIPOperator
+  [OK] PDFOperator
+  [OK] WordOperator
+  [OK] EnergyVAD
+  [OK] AudioConfig
+  [OK] heal components
+  [OK] heal max_rounds=3
+  [OK] heal 5 states: ['healed', 'partial', 'failed', 'unchanged', 'error']
+
+Total: 18 tests
+[OK] All W40 tests passed

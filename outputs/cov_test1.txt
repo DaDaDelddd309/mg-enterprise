@@ -1,0 +1,85 @@
+﻿============================= test session starts =============================
+platform win32 -- Python 3.12.3, pytest-9.0.3, pluggy-1.6.0 -- C:\Users\Administrator\AppData\Local\Programs\Python\Python312\python.exe
+cachedir: .pytest_cache
+rootdir: D:\MG_MGX
+configfile: pyproject.toml
+plugins: anyio-4.13.0, hydra-core-1.3.2, langsmith-0.7.30, asyncio-1.3.0, cov-7.1.0, typeguard-4.5.1
+asyncio: mode=Mode.STRICT, debug=False, asyncio_default_fixture_loop_scope=None, asyncio_default_test_loop_scope=function
+collecting ... collected 9 items
+
+tests/test_w61_workflow_deep.py::test_backup_full ERROR                  [ 11%]
+tests/test_w61_workflow_deep.py::test_duplicate_finder_full ERROR        [ 22%]
+tests/test_w61_workflow_deep.py::test_json_to_table_full ERROR           [ 33%]
+tests/test_w61_workflow_deep.py::test_batch_rename_full ERROR            [ 44%]
+tests/test_w61_workflow_deep.py::test_cache_set_get ERROR                [ 55%]
+tests/test_w61_workflow_deep.py::test_cache_ttl ERROR                    [ 66%]
+tests/test_w61_workflow_deep.py::test_cache_stats ERROR                  [ 77%]
+tests/test_w61_workflow_deep.py::test_params_template PASSED             [ 88%]
+tests/test_w61_workflow_deep.py::test_registry_register_get PASSED       [100%]
+
+=================================== ERRORS ====================================
+_____________________ ERROR at setup of test_backup_full ______________________
+file D:\MG_MGX\tests\test_w61_workflow_deep.py, line 22
+  def test_backup_full(tmp):
+E       fixture 'tmp' not found
+>       available fixtures: _class_scoped_runner, _function_scoped_runner, _module_scoped_runner, _package_scoped_runner, _session_scoped_runner, anyio_backend, anyio_backend_name, anyio_backend_options, cache, capfd, capfdbinary, caplog, capsys, capsysbinary, capteesys, cov, doctest_namespace, event_loop_policy, free_tcp_port, free_tcp_port_factory, free_udp_port, free_udp_port_factory, hydra_restore_singletons, hydra_sweep_runner, hydra_task_runner, monkeypatch, no_cover, pytestconfig, record_property, record_testsuite_property, record_xml_attribute, recwarn, subtests, tmp_path, tmp_path_factory, tmpdir, tmpdir_factory, unused_tcp_port, unused_tcp_port_factory, unused_udp_port, unused_udp_port_factory
+>       use 'pytest --fixtures [testpath]' for help on them.
+
+D:\MG_MGX\tests\test_w61_workflow_deep.py:22
+________________ ERROR at setup of test_duplicate_finder_full _________________
+file D:\MG_MGX\tests\test_w61_workflow_deep.py, line 42
+  def test_duplicate_finder_full(tmp):
+E       fixture 'tmp' not found
+>       available fixtures: _class_scoped_runner, _function_scoped_runner, _module_scoped_runner, _package_scoped_runner, _session_scoped_runner, anyio_backend, anyio_backend_name, anyio_backend_options, cache, capfd, capfdbinary, caplog, capsys, capsysbinary, capteesys, cov, doctest_namespace, event_loop_policy, free_tcp_port, free_tcp_port_factory, free_udp_port, free_udp_port_factory, hydra_restore_singletons, hydra_sweep_runner, hydra_task_runner, monkeypatch, no_cover, pytestconfig, record_property, record_testsuite_property, record_xml_attribute, recwarn, subtests, tmp_path, tmp_path_factory, tmpdir, tmpdir_factory, unused_tcp_port, unused_tcp_port_factory, unused_udp_port, unused_udp_port_factory
+>       use 'pytest --fixtures [testpath]' for help on them.
+
+D:\MG_MGX\tests\test_w61_workflow_deep.py:42
+__________________ ERROR at setup of test_json_to_table_full __________________
+file D:\MG_MGX\tests\test_w61_workflow_deep.py, line 52
+  def test_json_to_table_full(tmp):
+E       fixture 'tmp' not found
+>       available fixtures: _class_scoped_runner, _function_scoped_runner, _module_scoped_runner, _package_scoped_runner, _session_scoped_runner, anyio_backend, anyio_backend_name, anyio_backend_options, cache, capfd, capfdbinary, caplog, capsys, capsysbinary, capteesys, cov, doctest_namespace, event_loop_policy, free_tcp_port, free_tcp_port_factory, free_udp_port, free_udp_port_factory, hydra_restore_singletons, hydra_sweep_runner, hydra_task_runner, monkeypatch, no_cover, pytestconfig, record_property, record_testsuite_property, record_xml_attribute, recwarn, subtests, tmp_path, tmp_path_factory, tmpdir, tmpdir_factory, unused_tcp_port, unused_tcp_port_factory, unused_udp_port, unused_udp_port_factory
+>       use 'pytest --fixtures [testpath]' for help on them.
+
+D:\MG_MGX\tests\test_w61_workflow_deep.py:52
+__________________ ERROR at setup of test_batch_rename_full ___________________
+file D:\MG_MGX\tests\test_w61_workflow_deep.py, line 76
+  def test_batch_rename_full(tmp):
+E       fixture 'tmp' not found
+>       available fixtures: _class_scoped_runner, _function_scoped_runner, _module_scoped_runner, _package_scoped_runner, _session_scoped_runner, anyio_backend, anyio_backend_name, anyio_backend_options, cache, capfd, capfdbinary, caplog, capsys, capsysbinary, capteesys, cov, doctest_namespace, event_loop_policy, free_tcp_port, free_tcp_port_factory, free_udp_port, free_udp_port_factory, hydra_restore_singletons, hydra_sweep_runner, hydra_task_runner, monkeypatch, no_cover, pytestconfig, record_property, record_testsuite_property, record_xml_attribute, recwarn, subtests, tmp_path, tmp_path_factory, tmpdir, tmpdir_factory, unused_tcp_port, unused_tcp_port_factory, unused_udp_port, unused_udp_port_factory
+>       use 'pytest --fixtures [testpath]' for help on them.
+
+D:\MG_MGX\tests\test_w61_workflow_deep.py:76
+____________________ ERROR at setup of test_cache_set_get _____________________
+file D:\MG_MGX\tests\test_w61_workflow_deep.py, line 97
+  def test_cache_set_get(tmp):
+E       fixture 'tmp' not found
+>       available fixtures: _class_scoped_runner, _function_scoped_runner, _module_scoped_runner, _package_scoped_runner, _session_scoped_runner, anyio_backend, anyio_backend_name, anyio_backend_options, cache, capfd, capfdbinary, caplog, capsys, capsysbinary, capteesys, cov, doctest_namespace, event_loop_policy, free_tcp_port, free_tcp_port_factory, free_udp_port, free_udp_port_factory, hydra_restore_singletons, hydra_sweep_runner, hydra_task_runner, monkeypatch, no_cover, pytestconfig, record_property, record_testsuite_property, record_xml_attribute, recwarn, subtests, tmp_path, tmp_path_factory, tmpdir, tmpdir_factory, unused_tcp_port, unused_tcp_port_factory, unused_udp_port, unused_udp_port_factory
+>       use 'pytest --fixtures [testpath]' for help on them.
+
+D:\MG_MGX\tests\test_w61_workflow_deep.py:97
+______________________ ERROR at setup of test_cache_ttl _______________________
+file D:\MG_MGX\tests\test_w61_workflow_deep.py, line 107
+  def test_cache_ttl(tmp):
+E       fixture 'tmp' not found
+>       available fixtures: _class_scoped_runner, _function_scoped_runner, _module_scoped_runner, _package_scoped_runner, _session_scoped_runner, anyio_backend, anyio_backend_name, anyio_backend_options, cache, capfd, capfdbinary, caplog, capsys, capsysbinary, capteesys, cov, doctest_namespace, event_loop_policy, free_tcp_port, free_tcp_port_factory, free_udp_port, free_udp_port_factory, hydra_restore_singletons, hydra_sweep_runner, hydra_task_runner, monkeypatch, no_cover, pytestconfig, record_property, record_testsuite_property, record_xml_attribute, recwarn, subtests, tmp_path, tmp_path_factory, tmpdir, tmpdir_factory, unused_tcp_port, unused_tcp_port_factory, unused_udp_port, unused_udp_port_factory
+>       use 'pytest --fixtures [testpath]' for help on them.
+
+D:\MG_MGX\tests\test_w61_workflow_deep.py:107
+_____________________ ERROR at setup of test_cache_stats ______________________
+file D:\MG_MGX\tests\test_w61_workflow_deep.py, line 117
+  def test_cache_stats(tmp):
+E       fixture 'tmp' not found
+>       available fixtures: _class_scoped_runner, _function_scoped_runner, _module_scoped_runner, _package_scoped_runner, _session_scoped_runner, anyio_backend, anyio_backend_name, anyio_backend_options, cache, capfd, capfdbinary, caplog, capsys, capsysbinary, capteesys, cov, doctest_namespace, event_loop_policy, free_tcp_port, free_tcp_port_factory, free_udp_port, free_udp_port_factory, hydra_restore_singletons, hydra_sweep_runner, hydra_task_runner, monkeypatch, no_cover, pytestconfig, record_property, record_testsuite_property, record_xml_attribute, recwarn, subtests, tmp_path, tmp_path_factory, tmpdir, tmpdir_factory, unused_tcp_port, unused_tcp_port_factory, unused_udp_port, unused_udp_port_factory
+>       use 'pytest --fixtures [testpath]' for help on them.
+
+D:\MG_MGX\tests\test_w61_workflow_deep.py:117
+=========================== short test summary info ===========================
+ERROR tests/test_w61_workflow_deep.py::test_backup_full
+ERROR tests/test_w61_workflow_deep.py::test_duplicate_finder_full
+ERROR tests/test_w61_workflow_deep.py::test_json_to_table_full
+ERROR tests/test_w61_workflow_deep.py::test_batch_rename_full
+ERROR tests/test_w61_workflow_deep.py::test_cache_set_get
+ERROR tests/test_w61_workflow_deep.py::test_cache_ttl
+ERROR tests/test_w61_workflow_deep.py::test_cache_stats
+========================= 2 passed, 7 errors in 0.50s =========================

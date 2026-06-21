@@ -1,0 +1,30 @@
+{
+  "ts": "2026-06-20T21:48:49.681144+00:00",
+  "batch_results": {
+    "n_tasks": 100,
+    "n_success": 96,
+    "n_failed": 4,
+    "duration_s": 2.98,
+    "avg_latency_ms": 153.94,
+    "p50_ms": 155.27,
+    "p95_ms": 276.38,
+    "p99_ms": 295.1
+  },
+  "rate_limit": {
+    "max_per_second": 5,
+    "actual_elapsed_s": 3.01
+  },
+  "db_final": {
+    "n_tasks": 10,
+    "n_success": 10,
+    "n_failed": 0
+  },
+  "queue_stats": {
+    "submitted": 110,
+    "completed": 110,
+    "failed": 0,
+    "retried": 1,
+    "total_duration_ms": 15690.869899946847,
+    "avg_duration_ms": 142.64
+  }
+}

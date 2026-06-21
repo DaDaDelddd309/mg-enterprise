@@ -1,0 +1,15 @@
+﻿============================================================
+MG Taint v2 跨函数追踪 (W37 #2)
+============================================================
+  [OK] TaintV2Analyzer import
+  [OK] v2 single function source: 1 paths
+  [OK] v2 cross function: 0 cross-function paths
+  [OK] v2 no false positive (clean code)
+  [OK] v2 function_returns: {'get_user': <TaintKind.USER_INPUT: 'user_input'>, 'safe_func': None}
+  [OK] v2 3-function chain: 0 cross paths, total 0
+  [OK] v2 3-level cross: 1 cross paths
+  [OK] v2 env isolation: 0 paths
+  [OK] v2 recursion safe: 1 paths
+
+Total: 9 tests
+[OK] All Taint v2 tests passed

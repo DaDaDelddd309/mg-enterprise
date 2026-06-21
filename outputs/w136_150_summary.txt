@@ -1,0 +1,121 @@
+﻿============================================================
+MG W136-W150 宸ョ▼璐ㄩ噺鏀跺熬 + 瀹夊叏鍔犲浐 (15 鍛?
+============================================================
+
+[W136] 鐪熷崟鍏冩祴璇?(TestRunner + 鐪?mock):
+  鐪熸祴璇?10 鏉? 10 pass, 0 fail (100.0%)
+    [鉁揮 test_exception_i18n (27.44ms)
+    [鉁揮 test_pii_masking (7.25ms)
+    [鉁揮 test_jwt_roundtrip (208.32ms)
+    [鉁揮 test_persistence (205.58ms)
+    [鉁揮 test_circuit_breaker (0.02ms)
+    [鉁揮 test_retry_exhausted (9.49ms)
+    [鉁揮 test_path_guard (0.42ms)
+    [鉁揮 test_rule_sandbox (0.10ms)
+    [鉁揮 test_html_sanitizer (6.76ms)
+    [鉁揮 test_csrf_token (0.05ms)
+
+[W137] 鐪熼厤缃牎楠?(pydantic 椋庢牸):
+  鍚堟硶閰嶇疆: {'app_name': 'MG', 'port': 8080, 'env': 'prod', 'debug': False, 'max_connections': 100, 'api_key': 'abcdefghijklmnopqrstuvwxyz123456'}
+  缂哄け蹇呭～: 閰嶇疆鏍￠獙澶辫触: [api_key] 瀛楁蹇呴渶 (got: None)
+  瓒婄晫: 閰嶇疆鏍￠獙澶辫触: [port] 澶т簬鏈€澶у€?65535 (got: 99999); [api_key] 涓嶅尮閰嶆ā寮?^[A
+  涓嶅湪閫夐」: 閰嶇疆鏍￠獙澶辫触: [env] 涓嶅湪鍏佽鍒楄〃 ['dev', 'staging', 'prod'] (got: 'inval
+  妯″紡涓嶇: 閰嶇疆鏍￠獙澶辫触: [api_key] 涓嶅尮閰嶆ā寮?^[A-Za-z0-9]{32,}$ (got: 'short')
+
+[W138] 鐪?RobustExecutor (閲嶈瘯 + 鏂矾鍣?+ 缁熻):
+  flaky 绗?3 娆℃垚鍔? success
+  缁熻: success=1, retries=2, avg_attempts=0.00
+
+[W139] 鐪熷惎鍔ㄦ椂闂?benchmark:
+  鎬昏€楁椂: 0.04ms (10 stdlib 妯″潡)
+  鏈€鎱?3: [('json', 0.01), ('hashlib', 0.0), ('hmac', 0.0)]
+
+[W141] 鐪?HTML 娉ㄥ叆闃叉姢 (bleach):
+  鍘? <script>alert('xss')</script>hello
+  鍑€: alert('xss')hello
+  鍘? <img src=x onerror=alert(1)>
+  鍑€: 
+  鍘? <a href='javascript:alert(1)'>click</a>
+  鍑€: <a>click</a>
+  鍘? <b>bold</b> <i>italic</i>
+  鍑€: <b>bold</b> <i>italic</i>
+  鍘? <p>normal paragraph</p>
+  鍑€: <p>normal paragraph</p>
+  鍘? <iframe src='evil.com'></iframe>
+  鍑€: 
+
+[W142] 鐪?CSRF + 瀹夊叏 Header:
+  CSRF token 闀垮害: 160 chars
+  姝ｇ‘ session 楠岃瘉: True
+  閿欒 session 鎷掔粷: True (session_mismatch)
+  绡℃敼 token 鎷掔粷: True (exception: 'utf-8' codec can't decode byte 0xb3 in position 119: invalid start byte)
+  瀹夊叏 Header 鏁? 7
+    Content-Security-Policy: default-src 'self'; script-src 'self' 'unsafe-inline'; style...
+    X-Content-Type-Options: nosniff...
+    X-Frame-Options: DENY...
+
+[W143] 鐪熻矾寰勭┛瓒婇槻鎶?(pathlib + allowlist):
+  鉁?D:/MG_MGX/mg/test.py 鈫?safe=True
+  鉁?../../../etc/passwd 鈫?safe=False
+  鉁?D:/MG_MGX/../../../etc 鈫?safe=False
+  鉁?D:/etc/shadow 鈫?safe=False
+  鉁?/etc/passwd 鈫?safe=False
+  鉁?D:/MG_Enterprise/data/x.json 鈫?safe=True
+
+[W144] 鐪熻鍒欐敞鍏ラ槻鎶?(sandbox + facts 鏍￠獙):
+  鍚堟硶 facts 鏍￠獙: {'amount': 100000, 'income': 20000, 'credit_score_high': True, 'has_legal_issues': False}
+  鑼冨洿閿欒妫€娴? facts[amount] = -100 灏忎簬鏈€灏忓€?0
+  sandbox 鎷掔粷: 绂佹灞炴€ц闂?
+
+[W145] 鐪?PII 妫€娴嬪崌绾?(12 绫?:
+  妫€娴嬪埌 10 澶?PII:
+    [EMAIL] alice@example.com
+    [PHONE] 13800138000
+    [ID_CARD] 110101199001011234
+    [BANK_CARD] 110101199001011234
+    [BANK_CARD] 6222020200001234567
+    [IP] 192.168.1.1
+  鑴辨晱鏍蜂緥: 
+    鐢ㄦ埛閭 ******[EMAIL]
+    鎵嬫満 ******[PHONE]
+    韬唤璇?******[ID_CARD]
+    淇＄敤鍗?******[BANK_CARD]
+    鏈嶅姟鍣?******[IP]
+    API key: sk-proj-abcdefghijklmnopqrst
+    ******[BEARER]
+    JWT: ******[JWT]
+    
+
+[W146] 鐪?JWT 绠＄悊 (瀹屾暣 + 鍒锋柊 + 鎾ら攢):
+  access token 闀垮害: 344 chars, expires_at=1781993482
+  refresh token 闀垮害: 318 chars
+  access 楠岃瘉: True
+  refresh 楠岃瘉: True
+  鍒锋柊鎴愬姛: None
+  鏃?refresh 鎾ら攢: True (revoked)
+
+[W147] 鐪?RBAC (瀛楁绾?+ 琛岀骇 scope):
+  user 瑙掕壊璇诲彇: {'username': 'alice', 'email': 'a@b.com'} (password 搴旇杩囨护)
+  auditor 瑙掕壊璇诲彇: {'username': 'alice', 'email': 'a@b.com'}
+  scope 搴旂敤: {'status': 'active', 'user_id': 'alice'}
+
+[W148] 鐪?WORM 瀹¤ (涓嶅彲绡℃敼 + Merkle 閾?:
+  WORM 璁板綍 4 鏉?
+  Merkle root: 2b870888ec40e0ea...
+  chain_valid: True
+  绡℃敼鍚? chain_valid=False, invalid=[{'seq': 2, 'reason': 'bad_signature'}]
+
+[W149] 鐪熼€熺巼闄愬埗 (token bucket + 榛戝悕鍗?+ 鑷€傚簲):
+  璇锋眰 1: allowed=True, tokens_left=4.0
+  璇锋眰 2: allowed=True, tokens_left=3.0
+  璇锋眰 3: allowed=True, tokens_left=2.0
+  璇锋眰 4: allowed=True, tokens_left=1.0
+  璇锋眰 5: allowed=True, tokens_left=0.0
+  璇锋眰 6: allowed=False, tokens_left=0.0
+  璇锋眰 7: allowed=False, tokens_left=0.0
+  璇锋眰 8: allowed=False, tokens_left=0.0
+  榛戝悕鍗?IP: allowed=False, reason=blacklisted
+  鑷€傚簲闄愭祦: 鍒濆 rate=10.0/s
+  60 娆″け璐ュ悗: rate=5.0/s (鑷姩闄嶉€?
+
+鎶ュ憡: D:\MG_MGX\outputs\w136_150_security.json

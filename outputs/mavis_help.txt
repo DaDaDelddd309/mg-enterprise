@@ -1,0 +1,59 @@
+﻿Usage: mavis [options] [command]
+
+Mavis CLI — manage your local AI agents
+
+Options:
+  -V, --version            output the version number
+  -p, --profile <name>     Use a named profile (isolated data dir, port, db)
+  --port <number>          Override daemon port
+  --data-dir <path>        Override daemon data directory
+  --no-web                 Do not open browser after starting
+  --no-service             Skip launchd/systemd service management (default for
+                           dev builds)
+  --allowed-tools <tools>  Comma-separated list of extra tool categories to
+                           enable (e.g. "computer-use")
+  -h, --help               display help for command
+
+Commands:
+  start [options]          Start the Mavis daemon
+  stop                     Stop the Mavis daemon
+  status [options]         Show Mavis daemon status
+  restart                  Restart the Mavis daemon
+  update [options]         Update Mavis to the latest version and restart
+  service                  Manage Mavis as a system service
+                           (launchd/systemd/schtasks)
+  agent                    Manage agents
+  list [options]           List all agents (alias for agent list)
+  memory                   Manage memory (agent/session/user)
+  session                  Manage agent sessions. For users and external apps
+                           only — Mavis and its agents must NOT invoke session
+                           commands directly; dispatch via mavis-team plan.
+  cron                     Manage scheduled cron jobs.
+  
+                           Run `mavis cron <command> --help` for detailed usage
+                           and examples.
+                           Before creating a cron task, run `mavis cron create
+                           --help` first.
+  config                   View and update daemon configuration
+  communication|comm       Inter-session messaging — send, peers, messages
+  init                     Initialize Mavis — check dependencies and create
+                           config
+  im                       Manage channel bridge routes and configuration
+  skill                    Manage agent skills
+  team                     Team agent management (export/import)
+  marketplace|mp           Manage CC plugin marketplaces
+  plugin                   Manage CC marketplace plugins
+  harness                  Manage harness-def agent team definitions
+  permission|perm          Manage tool permission rules
+  mcp                      Manage MCP servers and invoke tools
+  subagent                 Manage sub-agent definitions
+  test:smoke [options]     Run daemon lifecycle blackbox smoke tests (safe,
+                           isolated)
+  web                      Open the Mavis web UI in your default browser
+  external-engine          Manage external coding agent engines
+  usage                    Inspect token usage by session / agent / global
+  hook                     Manage hook registry
+  browser                  Browser integration — install, manage, and use
+                           browser automation
+  internal-skill           Manage daemon internal skills (debug)
+  version                  Show Mavis version info

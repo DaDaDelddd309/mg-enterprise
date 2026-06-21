@@ -1,0 +1,98 @@
+{
+  "ts": "2026-06-20T22:16:03.631890+00:00",
+  "w171_registry": {
+    "n_services": 4,
+    "n_instances": 4,
+    "n_healthy": 4,
+    "by_service": {
+      "mg-core": 1,
+      "mg-forms": 1,
+      "mg-rules": 1,
+      "mg-evidence": 1
+    }
+  },
+  "w172_gateway_metrics": {
+    "requests": 3,
+    "blocked": 1,
+    "errors": 1
+  },
+  "w175_trace": {
+    "n_spans": 3,
+    "n_traces": 1
+  },
+  "w176_prometheus": {
+    "export_bytes": 4234
+  },
+  "w177_mq": {
+    "topics": [
+      "form.filled",
+      "error"
+    ],
+    "pending": {
+      "form.filled": 1,
+      "error": 1
+    },
+    "consumed": 1,
+    "dlq": 0
+  },
+  "w178_locks": {
+    "acquired": 2
+  },
+  "w179_saga": {
+    "ok": false,
+    "error": "库存不足",
+    "compensated_steps": [
+      "process_payment",
+      "create_order"
+    ]
+  },
+  "w182_escalator": {
+    "alert_level": 2,
+    "n_history": 2
+  },
+  "w184_chaos": {
+    "n_calls": 20,
+    "n_fail": 15,
+    "n_injected": 15
+  },
+  "w186_profiler": {
+    "hot_function": {
+      "n_calls": 100,
+      "total_ms": 144.2,
+      "avg_ms": 1.44,
+      "p50_ms": 1.37,
+      "p95_ms": 2.12,
+      "p99_ms": 2.18,
+      "max_ms": 2.18
+    },
+    "cold_function": {
+      "n_calls": 20,
+      "total_ms": 12.06,
+      "avg_ms": 0.6,
+      "p50_ms": 0.58,
+      "p95_ms": 0.96,
+      "p99_ms": 0.96,
+      "max_ms": 0.96
+    }
+  },
+  "w187_slo": {
+    "availability": {
+      "slo": "mg-forms-availability",
+      "target_pct": 99.9,
+      "actual_pct": 99.0,
+      "budget_used_pct": 0.9,
+      "budget_remaining_pct": 99.1,
+      "burn_rate": 0.01,
+      "alert": false
+    },
+    "latency": {
+      "slo": "mg-forms-latency-p99",
+      "target_pct": 200.0,
+      "actual_pct": 201.2297,
+      "budget_used_pct": 0,
+      "budget_remaining_pct": 100,
+      "burn_rate": 0.0,
+      "alert": false
+    }
+  }
+}

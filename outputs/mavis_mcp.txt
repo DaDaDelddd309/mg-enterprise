@@ -1,0 +1,325 @@
+﻿{
+  "servers": [
+    {
+      "name": "cu",
+      "transport": "http",
+      "authStatus": "pending_auth",
+      "skillStatus": "pending_auth",
+      "enabled": true,
+      "configured": true,
+      "builtin": true,
+      "description": "Computer Use — control the local desktop (mouse, keyboard, screen, windows, clipboard) through 25 desktop_* tools. Requires the renderer Computer Use toggle to be enabled. Use desktop_screenshot to see the screen, then desktop_left_click / desktop_type / etc. to act on it. Coordinates are 0-1000 normalized screen coordinates: top-left [0,0], center [500,500], bottom-right [1000,1000]. They are relative to the current primary display / screenshot content, not absolute pixels. Window bounds remain absolute pixels.",
+      "tools": {
+        "count": 25,
+        "items": [
+          {
+            "name": "desktop_screenshot",
+            "description": "Take a full screenshot of the primary display. Returns an image content part the model can view directly. Use this before any desktop interaction to see the current state, and after actions to verify results. Response includes display dimensions and coordinate_system."
+          },
+          {
+            "name": "desktop_screenshot_region",
+            "description": "Take a screenshot of a specific rectangular region. Coordinates are 0-1000 normalized screen coordinates."
+          },
+          {
+            "name": "desktop_zoom",
+            "description": "Zoom into a sub-region of the screen at full resolution. Coordinates are 0-1000 normalized screen coordinates."
+          },
+          {
+            "name": "desktop_cursor_position",
+            "description": "Get the current cursor position in 0-1000 normalized screen coordinates (matching the input format)."
+          },
+          {
+            "name": "desktop_mouse_move",
+            "description": "Move the mouse to a 0-1000 normalized screen coordinate without clicking. Top-left is [0,0], center is [500,500], bottom-right is [1000,1000]."
+          },
+          {
+            "name": "desktop_left_click",
+            "description": "Left-click. Optionally moves to 0-1000 coordinate first."
+          },
+          {
+            "name": "desktop_right_click",
+            "description": "Right-click. Optionally moves to 0-1000 coordinate first."
+          },
+          {
+            "name": "desktop_middle_click",
+            "description": "Middle-click. Optionally moves to 0-1000 coordinate first."
+          },
+          {
+            "name": "desktop_double_click",
+            "description": "Double-click the left button. Optionally moves to 0-1000 coordinate first."
+          },
+          {
+            "name": "desktop_triple_click",
+            "description": "Triple-click the left button. Optionally moves to 0-1000 coordinate first."
+          },
+          {
+            "name": "desktop_left_click_drag",
+            "description": "Drag from start_coordinate (or current cursor) to coordinate. Uses 0-1000 normalized screen coordinates."
+          },
+          {
+            "name": "desktop_left_mouse_down",
+            "description": "Press the left mouse button down (no release). Optionally moves to 0-1000 coordinate first."
+          },
+          {
+            "name": "desktop_left_mouse_up",
+            "description": "Release the left mouse button. Optionally moves to 0-1000 coordinate first."
+          },
+          {
+            "name": "desktop_scroll",
+            "description": "Scroll the wheel by a small number of clicks in the given direction. Optionally moves to 0-1000 coordinate first."
+          },
+          {
+            "name": "desktop_type",
+            "description": "Type a UTF-8 string. The cursor must already be in a text input."
+          },
+          {
+            "name": "desktop_key",
+            "description": "Press a single key or combo (e.g. \"Return\", \"Escape\", \"ctrl+c\", \"cmd+space\"). See nut-js / mmx desktop_key prompt for the full key name set."
+          },
+          {
+            "name": "desktop_hold_key",
+            "description": "Hold down a key combo for `duration_ms` then release."
+          },
+          {
+            "name": "desktop_wait",
+            "description": "Sleep for the given number of milliseconds (max 30s). Useful between actions."
+          },
+          {
+            "name": "desktop_window_list",
+            "description": "List all visible application windows with id and title."
+          },
+          {
+            "name": "desktop_window_focus",
+            "description": "Bring a window to the foreground by id or title substring match."
+          },
+          {
+            "name": "desktop_window_minimize",
+            "description": "Minimize a window (the active window if no id/title is given)."
+          },
+          {
+            "name": "desktop_window_move",
+            "description": "Move (and resize) the matched / active window to absolute pixel bounds."
+          },
+          {
+            "name": "desktop_window_resize",
+            "description": "Resize (and reposition) the matched / active window. Same shape as window_move."
+          },
+          {
+            "name": "desktop_clipboard_read",
+            "description": "Read the system clipboard text content."
+          },
+          {
+            "name": "desktop_clipboard_write",
+            "description": "Write a string to the system clipboard."
+          }
+        ],
+        "syncedAt": 1781819586136
+      }
+    },
+    {
+      "name": "matrix",
+      "transport": "stdio",
+      "authStatus": "authenticated",
+      "skillStatus": "missing",
+      "enabled": true,
+      "configured": true,
+      "builtin": true,
+      "description": "Matrix biz-gateway — you can process images, videos, and audio; generate images, videos, and music; and search the web. Your available capabilities: (1) IMAGE UNDERSTANDING — describe, analyze, read, OCR any image (file / url / base64); (2) VIDEO UNDERSTANDING — watch and answer questions about video content; (3) AUDIO UNDERSTANDING — transcribe speech-to-text, analyze audio content; (4) IMAGE GENERATION — text-to-image and image-to-image generation; (5) VIDEO GENERATION — text-to-video and image-to-video generation; (6) AUDIO GENERATION — text-to-speech (TTS), music, songs, BGM generation; (7) WEB SEARCH — live web search and bulk web-page content extraction; (8) IMAGE SEARCH — web image search and reverse image search. Use these tools whenever the user asks for any image, video, audio, music, TTS, web search, or media generation task. CDN upload also available.",
+      "tools": {
+        "count": 17,
+        "items": [
+          {
+            "name": "matrix_web_search",
+            "description": "Web search. Returns ranked snippets (title/url/excerpt). Pick \"tencent\" for Chinese, \"brave\"/\"perplexity\" for English."
+          },
+          {
+            "name": "matrix_describe_images",
+            "description": "Image understanding / Q&A (≤10 entries; file/url/base64 + prompt). REQUIRED: use 'image_info' array, NOT 'images'/'image_list'/'image_urls'. For local files, use 'file' with an absolute path. For HTTP(S) images, use 'url' (must start with http:// or https://). For inline bytes, use 'data' plus optional 'mime_type'. Each item should include 'prompt'."
+          },
+          {
+            "name": "matrix_generate_image",
+            "description": "Text-to-image (or image-to-image via input_files/input_urls). Wrap each request in a 'requests' array, NOT as flat prompt. Example: {\"requests\": [{\"prompt\": \"A cute cat\", \"aspect_ratio\": \"1:1\"}]}. Result CDN URL in success_items[].output_url. Do NOT pass output_file/output_path."
+          },
+          {
+            "name": "matrix_search_images",
+            "description": "Image web search with relevance-prompt filter. One task per query."
+          },
+          {
+            "name": "matrix_reverse_image_search",
+            "description": "Reverse image search by URL. Pass ONLY image_url. Do NOT pass output_file."
+          },
+          {
+            "name": "matrix_gen_videos",
+            "description": "Generate video files from text or images (≤5/call). Polls up to 20min. CDN URL in output_url. Do NOT pass output_file/output_file_list. REQUIRED: use 'requests' array. Example: {\"requests\": [{\"prompt\": \"A cat playing\"}]}"
+          },
+          {
+            "name": "matrix_batch_text_to_video",
+            "description": "Parallel-list wrapper for matrix_gen_videos (text-to-video). Do NOT pass output_file_list. duration/resolution pair: 1080P requires duration=6; duration=10 requires 768P."
+          },
+          {
+            "name": "matrix_batch_image_to_video",
+            "description": "Parallel-list wrapper for image-to-video. image_list required; other lists are per-index overrides. Do NOT pass output_file_list. duration/resolution pair: 1080P requires duration=6; duration=10 requires 768P."
+          },
+          {
+            "name": "matrix_get_voice_list",
+            "description": "List available TTS voices (voice_id + voice_name). Call before using matrix_synthesize_speech or matrix_batch_text_to_audio."
+          },
+          {
+            "name": "matrix_batch_text_to_audio",
+            "description": "Batch TTS — convert text to spoken audio (≤10/call). For voiceover, narration, dialogue. For music/song generation use matrix_batch_text_to_music instead. MP3 CDN URL in success_items[].output_url. Do NOT pass output_file/output_file_list."
+          },
+          {
+            "name": "matrix_batch_text_to_music",
+            "description": "Generate songs and music audio files (≤5/call). Lyrics are OPTIONAL — omit for pure instrumental/BGM. Example with lyrics: {\"requests\": [{\"prompt\": \"Pop, sad\", \"lyrics\": \"[Verse]\\nRain falls...\"}]}. Example instrumental: {\"requests\": [{\"prompt\": \"Calm piano BGM\"}]}. CDN URL in success_items[].output_url. Do NOT pass output_file/output_file_list."
+          },
+          {
+            "name": "matrix_synthesize_speech",
+            "description": "Single-shot TTS — convert text to spoken audio. For music/song generation use matrix_batch_text_to_music instead. MP3 CDN URL in response.output_url. Do NOT pass output_file/output_path."
+          },
+          {
+            "name": "matrix_batch_synthesize_speech",
+            "description": "Batch TTS — alias of matrix_batch_text_to_audio. For music/song generation use matrix_batch_text_to_music instead."
+          },
+          {
+            "name": "matrix_audios_understand",
+            "description": "Audio understanding / Q&A (≤10 entries; file/url/base64 + prompt). For free-form analysis: ask about content, mood, speakers, sound events. For pure speech-to-text transcription, use matrix_transcribe_audio instead. REQUIRED: use 'audio_info' array, NOT 'audios'/'audio_list'. For local files, use 'file' with an absolute path. For HTTP(S) audio, use 'url'. For cross-region URLs, upload via matrix_upload_to_cdn first."
+          },
+          {
+            "name": "matrix_videos_understand",
+            "description": "Video understanding / Q&A (≤10 entries; file/url/base64 + prompt). REQUIRED: use 'video_info' array, NOT 'videos'/'video_list'/'tasks'. For local files, use 'file' with an absolute path. For HTTP(S) videos, use 'url'. Do not use file:// URIs. Each item should include 'prompt'."
+          },
+          {
+            "name": "matrix_transcribe_audio",
+            "description": "Speech-to-text transcription of one audio (file/url/base64). Returns the verbatim transcript. For local files, use 'file' with an absolute path. For HTTP(S) audio, use 'url'. For free-form audio analysis (mood, sound events, multi-prompt Q&A) use matrix_audios_understand instead. For cross-region URLs, upload via matrix_upload_to_cdn first."
+          },
+          {
+            "name": "matrix_upload_to_cdn",
+            "description": "Upload file to Matrix CDN (one of file_path/url/data). Returns cdn_url."
+          }
+        ],
+        "syncedAt": 1781819586133
+      }
+    },
+    {
+      "name": "playwright",
+      "transport": "stdio",
+      "authStatus": "not_required",
+      "skillStatus": "missing",
+      "enabled": true,
+      "configured": true,
+      "builtin": true,
+      "description": "Playwright browser automation: navigate, click, fill, screenshot, PDF generation, accessibility snapshots.",
+      "tools": {
+        "count": 21,
+        "items": [
+          {
+            "name": "browser_close",
+            "description": "Close the page"
+          },
+          {
+            "name": "browser_resize",
+            "description": "Resize the browser window"
+          },
+          {
+            "name": "browser_console_messages",
+            "description": "Returns all console messages"
+          },
+          {
+            "name": "browser_handle_dialog",
+            "description": "Handle a dialog"
+          },
+          {
+            "name": "browser_evaluate",
+            "description": "Evaluate JavaScript expression on page or element"
+          },
+          {
+            "name": "browser_file_upload",
+            "description": "Upload one or multiple files"
+          },
+          {
+            "name": "browser_fill_form",
+            "description": "Fill multiple form fields"
+          },
+          {
+            "name": "browser_press_key",
+            "description": "Press a key on the keyboard"
+          },
+          {
+            "name": "browser_type",
+            "description": "Type text into editable element"
+          },
+          {
+            "name": "browser_navigate",
+            "description": "Navigate to a URL"
+          },
+          {
+            "name": "browser_navigate_back",
+            "description": "Go back to the previous page in the history"
+          },
+          {
+            "name": "browser_network_requests",
+            "description": "Returns all network requests since loading the page"
+          },
+          {
+            "name": "browser_run_code",
+            "description": "Run Playwright code snippet"
+          },
+          {
+            "name": "browser_take_screenshot",
+            "description": "Take a screenshot of the current page. You can't perform actions based on the screenshot, use browser_snapshot for actions."
+          },
+          {
+            "name": "browser_snapshot",
+            "description": "Capture accessibility snapshot of the current page, this is better than screenshot"
+          },
+          {
+            "name": "browser_click",
+            "description": "Perform click on a web page"
+          },
+          {
+            "name": "browser_drag",
+            "description": "Perform drag and drop between two elements"
+          },
+          {
+            "name": "browser_hover",
+            "description": "Hover over element on page"
+          },
+          {
+            "name": "browser_select_option",
+            "description": "Select an option in a dropdown"
+          },
+          {
+            "name": "browser_tabs",
+            "description": "List, create, close, or select a browser tab."
+          },
+          {
+            "name": "browser_wait_for",
+            "description": "Wait for text to appear or disappear or a specified time to pass"
+          }
+        ],
+        "syncedAt": 1781819586135
+      }
+    },
+    {
+      "name": "trash",
+      "transport": "http",
+      "authStatus": "pending_auth",
+      "skillStatus": "pending_auth",
+      "enabled": true,
+      "configured": true,
+      "builtin": true,
+      "description": "Recoverable file deletion. Use the `trash` tool whenever you need to delete files / directories — it moves them to the OS trash so the user can restore later. ALWAYS prefer `trash` over `rm`; `rm` is irreversible without daemon safety nets. Supported on macOS (Finder Trash), Linux (gio trash / freedesktop), and Windows (Recycle Bin).",
+      "tools": {
+        "count": 1,
+        "items": [
+          {
+            "name": "trash",
+            "description": "Move files or directories to a recoverable trash bin. ALWAYS prefer this over `rm` — `rm` is irreversible without the daemon's safety net. Supported on macOS (Finder Trash), Linux (gio trash / freedesktop spec), and Windows (Recycle Bin). Items can be restored from the OS trash UI on supported platforms."
+          }
+        ],
+        "syncedAt": 1781819586137
+      }
+    }
+  ],
+  "count": 4
+}

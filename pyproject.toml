@@ -1,0 +1,112 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mg-mgx"
+version = "0.1.0"
+description = "MG_MGX - 本地优先 Operator-First 智能体生态"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [
+    { name = "He Zong", email = "hezong@mg.local" },
+]
+keywords = [
+    "agent", "operator", "workflow", "skeleton",
+    "local-first", "offline", "automation", "rag",
+]
+
+# 核心依赖 - 全部本机可用,无云 API
+dependencies = [
+    # 配置
+    "pydantic>=2.5",
+    "pydantic-settings>=2.1",
+    # 终端/UI
+    "rich>=13.7",
+    "typer>=0.12",
+    "textual>=0.60",
+    # 模板
+    "jinja2>=3.1",
+    "markdown>=3.5",
+    "pygments>=2.17",
+    # 数据/数据库
+    "sqlmodel>=0.0.16",
+    "aiosqlite>=0.19",
+    # 浏览器/爬虫
+    "playwright>=1.40",
+    "httpx>=0.25",
+    "curl-cffi>=0.5",
+    "undetected-chromedriver>=3.5",
+    "beautifulsoup4>=4.12",
+    "lxml>=5.0",
+    # OCR/视觉
+    "paddleocr>=2.7",
+    "paddlepaddle>=2.5",
+    "Pillow>=10.0",
+    "opencv-python>=4.8",
+    # 桌面自动化
+    "pyautogui>=0.9",
+    "pynput>=1.7",
+    "pywinauto>=0.6",
+    "pyperclip>=1.8",
+    # 系统/进程
+    "psutil>=5.9",
+    "watchdog>=3.0",
+    # 媒体
+    "ffmpeg-python>=0.2",
+    "pydub>=0.25",
+    # 本地 LLM(可选,需要 LM Studio 已装)
+    "openai>=1.10",
+    # 安全
+    "simpleeval>=0.9",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.4",
+    "pytest-cov>=4.1",
+    "pytest-asyncio>=0.21",
+    "ruff>=0.1",
+    "mypy>=1.7",
+    "pre-commit>=3.5",
+    "ipython>=8.0",
+]
+
+[project.scripts]
+mg = "mg.cli:app"
+
+[project.urls]
+"Homepage" = "https://github.com/he-zong/mg-mgx"
+"Issues" = "https://github.com/he-zong/mg-mgx/issues"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["mg*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-v --tb=short --strict-markers"
+markers = [
+    "unit: 单元测试",
+    "integration: 集成测试",
+    "e2e: 端到端测试(需真环境)",
+    "slow: 慢测试",
+]
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "N", "UP", "B", "A", "C4", "PT", "RUF"]
+ignore = ["E501"]  # line-too-long (formatter 负责)
+
+[tool.ruff.lint.per-file-ignores]
+"tests/*" = ["B", "N"]
+
+[tool.mypy]
+python_version = "3.10"
+strict_optional = true
+warn_unused_ignores = true
+warn_redundant_casts = true

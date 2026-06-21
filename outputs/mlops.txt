@@ -1,0 +1,40 @@
+﻿============================================================
+MG W78 MLOpsLite 演示
+============================================================
+
+[1] 注册 3 个模型版本:
+  mg-agent v1, v2, v3 (1B / 7B / 13B)
+  mg-agent v3 -> production
+  mg-agent v3: production
+  mg-agent v2: staging
+  mg-agent v1: staging
+
+[2] 实验跟踪 (3 runs):
+  run_1: lr=0.001 size=1B
+  run_2: lr=0.002 size=7B
+  run_3: lr=0.003 size=13B
+
+[3] 对比 runs:
+  loss: run_3=0.0173 run_2=0.0136 run_1=0.0126 
+  accuracy: run_3=1.0017 run_2=0.9972 run_1=0.999 
+
+[4] Checkpoint 管理:
+  saved: D:\MG_MGX\outputs\mlops_store\checkpoints\run_3_1781844927.json
+  loaded state: {'weights': [0.1, 0.2, 0.3]}
+
+[5] 数据集版本管理:
+  dataset: mg_dataset_v1
+  rows: 2, hash: b69e19852889d936
+
+[6] Summary:
+  models: 3
+  runs: 3
+
+============================================================
+Summary: MLOpsLite
+  - 模型注册表 (类似 MLflow)
+  - 实验跟踪 (params + metrics + tags)
+  - run 对比 (compare)
+  - Checkpoint 管理 (save/load)
+  - 数据集版本 (DVC 简化)
+============================================================

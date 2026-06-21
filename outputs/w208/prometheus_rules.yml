@@ -1,0 +1,168 @@
+# MG Enterprise Prometheus 告警规则
+# 加载: promtool check rules prometheus_rules.yml
+
+groups:
+  # ============================================================
+  # HTTP 服务告警
+  # ============================================================
+  - name: mg_http_alerts
+    interval: 30s
+    rules:
+      - alert: MGHighErrorRate
+        expr: |
+          sum by (component) (rate(mg_errors_total[5m])) > 0.1
+        for: 2m
+        labels:
+          severity: critical
+          team: platform
+        annotations:
+          summary: "MG error rate too high: {{ $labels.component }}"
+          description: "Error rate {{ $value }} errors/sec for {{ $labels.component }} (5m avg)"
+          runbook: "https://docs.mg-mgx.com/runbooks/high-error-rate"
+
+      - alert: MGHighP99Latency
+        expr: |
+          histogram_quantile(0.99,
+            sum by (le, endpoint) (rate(mg_http_request_duration_seconds_bucket[5m]))
+          ) > 1.0
+        for: 3m
+        labels:
+          severity: warning
+          team: platform
+        annotations:
+          summary: "P99 latency > 1s for {{ $labels.endpoint }}"
+          description: "P99 = {{ $value }}s for endpoint {{ $labels.endpoint }}"
+
+      - alert: MGHighP95Latency
+        expr: |
+          histogram_quantile(0.95,
+            sum by (le, endpoint) (rate(mg_http_request_duration_seconds_bucket[5m]))
+          ) > 0.5
+        for: 5m
+        labels:
+          severity: warning
+        annotations:
+          summary: "P95 latency > 500ms"
+
+      - alert: MGServiceDown
+        expr: up{job="mg-api"} == 0
+        for: 1m
+        labels:
+          severity: critical
+          team: platform
+        annotations:
+          summary: "MG API is DOWN"
+          description: "Pod {{ $labels.instance }} has been down for > 1 minute"
+
+      - alert: MGHighRequestRate
+        expr: |
+          sum(rate(mg_http_requests_total[1m])) > 1000
+        for: 5m
+        labels:
+          severity: info
+          team: platform
+        annotations:
+          summary: "High request rate detected: {{ $value }} RPS"
+
+  # ============================================================
+  # 业务告警
+  # ============================================================
+  - name: mg_business_alerts
+    interval: 60s
+    rules:
+      - alert: MGFormFailureSpike
+        expr: |
+          sum(rate(mg_forms_filled_total{status="failed"}[10m])) > 0.05
+        for: 5m
+        labels:
+          severity: warning
+          team: business
+        annotations:
+          summary: "Form failure rate > 5%"
+          description: "Form failures: {{ $value }} per second"
+
+      - alert: MGWorkflowBacklog
+        expr: |
+          mg_queue_depth{queue_name="form_queue"} > 1000
+        for: 5m
+        labels:
+          severity: warning
+          team: business
+        annotations:
+          summary: "Form queue backlog > 1000"
+
+      - alert: MGActiveSessionsHigh
+        expr: mg_active_sessions > 10000
+        for: 10m
+        labels:
+          severity: info
+          team: capacity
+        annotations:
+          summary: "Active sessions > 10k (capacity planning)"
+
+  # ============================================================
+  # 资源告警
+  # ============================================================
+  - name: mg_resource_alerts
+    interval: 60s
+    rules:
+      - alert: MGHighMemoryUsage
+        expr: |
+          (1 - (node_memory_MemAvailable_bytes / node_memory_MemTotal_bytes)) * 100 > 80
+        for: 5m
+        labels:
+          severity: warning
+        annotations:
+          summary: "Node memory > 80%"
+
+      - alert: MGHighCPUUsage
+        expr: |
+          100 - (avg by (instance) (rate(node_cpu_seconds_total{mode="idle"}[5m])) * 100) > 80
+        for: 5m
+        labels:
+          severity: warning
+        annotations:
+          summary: "Node CPU > 80%"
+
+      - alert: MGDiskSpaceLow
+        expr: |
+          (1 - (node_filesystem_avail_bytes{fstype!="tmpfs"} / node_filesystem_size_bytes{fstype!="tmpfs"})) * 100 > 85
+        for: 5m
+        labels:
+          severity: warning
+        annotations:
+          summary: "Disk > 85% used"
+
+  # ============================================================
+  # 告警自身告警 (元告警)
+  # ============================================================
+  - name: mg_meta_alerts
+    interval: 5m
+    rules:
+      - alert: MGAlertsTooMany
+        expr: sum(mg_alerts_active) > 10
+        for: 5m
+        labels:
+          severity: warning
+          team: ops
+        annotations:
+          summary: "Too many active alerts: {{ $value }}"
+          description: "系统可能进入异常状态, 检查 dashboard"
+
+      - alert: MGEvidenceChainStalled
+        expr: |
+          absent(mg_evidence_chain_length) or mg_evidence_chain_length == 0
+        for: 10m
+        labels:
+          severity: info
+        annotations:
+          summary: "No active evidence chain"
+
+      - alert: MGBlockchainChainStalled
+        expr: |
+          increase(mg_blockchain_blocks_total[1h]) == 0
+        for: 30m
+        labels:
+          severity: warning
+        annotations:
+          summary: "Blockchain chain not growing for 30m"

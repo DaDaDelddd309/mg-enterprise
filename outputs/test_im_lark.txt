@@ -1,0 +1,21 @@
+﻿============================================================
+Lark 飞书 集成测试 (W5 D3)
+============================================================
+  [PASS] test_lark_client_is_configured_false
+  [PASS] test_lark_client_is_configured_true
+  [PASS] test_lark_send_text_not_configured
+  [PASS] test_lark_send_text_success (mocked)
+  [PASS] test_lark_send_text_api_error (230001)
+  [PASS] test_lark_send_interactive (card)
+  [PASS] test_lark_build_text_card (2 elements)
+  [PASS] test_lark_verify_webhook_signature (944f14b21f4b...)
+  [PASS] test_webhook_client_not_configured
+  [PASS] test_webhook_send_text
+  [PASS] test_webhook_send_text_with_secret (sign + timestamp)
+  [PASS] test_webhook_send_interactive
+  [PASS] test_get_lark_client_singleton
+  [PASS] test_webhook_url_verification (challenge=abc123)
+  [PASS] test_webhook_event_received (im.message)
+
+Total: 15/15 tests passed
+[OK] All Lark tests passed

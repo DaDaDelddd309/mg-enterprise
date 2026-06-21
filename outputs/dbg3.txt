@@ -1,0 +1,11 @@
+﻿python.exe :   File "<string>", line 7
+所在位置 行:5 字符: 1
++ & $py -c "
++ ~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (  File "<string>", line 7:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+    f.write('import socket\ndef run(payload):\n    s = socket.socket(socket.AF_INET, socket.SOCK_STREAM)\n    return {"
+ connected\:
+            ^
+SyntaxError: unterminated string literal (detected at line 7)

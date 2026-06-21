@@ -1,0 +1,19 @@
+﻿python.exe : Traceback (most recent call last):
+所在位置 行:7 字符: 1
++ & $py -c "
++ ~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Traceback (most recent call last)::String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  File "<string>", line 6, in <module>
+  File "D:\MG_MGX\tests\test_aegis_cross.py", line 37, in test_scan_bare_except
+    assert any(f["rule_id"] == "AE-001" for f in r.red_findings)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError
+Traceback (most recent call last):
+  File "<string>", line 11, in <module>
+  File "D:\MG_MGX\tests\test_aegis_cross.py", line 54, in test_scan_except_pass
+    assert any(f["rule_id"] == "AE-002" for f in r.red_findings)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError
+---

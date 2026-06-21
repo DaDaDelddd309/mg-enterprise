@@ -1,0 +1,11 @@
+﻿============================================================
+MG W29 #10 Coverage Scan
+============================================================
+  Test files: 83
+  Failed: 0
+  Covered lines: 4377 / 20443
+  Coverage: 21.41%
+  Elapsed: 48332ms
+  Report: D:\MG_MGX\outputs\qa_r3\coverage_report.txt
+  JSON: D:\MG_MGX\outputs\qa_r3\coverage.json
+  [WARN] < 40% internet baseline

@@ -1,0 +1,12 @@
+{
+  "name": "check-disk",
+  "description": "检查磁盘空间: 输出每个盘符的可用空间",
+  "skill_type": "shell",
+  "triggers": ["disk", "space", "磁盘", "空间"],
+  "tags": ["system", "monitoring"],
+  "author": "MG-MGX",
+  "version": "1.0.0",
+  "body": "cmd /c wmic logicaldisk get caption,freespace,size",
+  "input_schema": {},
+  "output_schema": {"drives": "list"}
+}

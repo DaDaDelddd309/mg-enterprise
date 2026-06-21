@@ -1,0 +1,644 @@
+{
+  "plugins": {
+    "audit": {
+      "name": "审计",
+      "n": 75,
+      "examples": [
+        "audit_security",
+        "audit_compliance",
+        "audit_data_quality",
+        "audit_performance",
+        "audit_access",
+        "audit_change",
+        "audit_risk",
+        "audit_code_review",
+        "audit_dependency",
+        "audit_license",
+        "audit_soc2",
+        "audit_iso27001",
+        "audit_gdpr",
+        "audit_hipaa"
+      ]
+    },
+    "report": {
+      "name": "报告",
+      "n": 75,
+      "examples": [
+        "report_audit",
+        "report_finance",
+        "report_sales",
+        "report_hr",
+        "report_marketing",
+        "report_eng",
+        "report_ops",
+        "report_legal",
+        "report_executive",
+        "report_board",
+        "report_investor",
+        "report_annual",
+        "report_quarterly",
+        "report_weekly"
+      ]
+    },
+    "adapter": {
+      "name": "适配器",
+      "n": 80,
+      "examples": [
+        "ocr_adapter",
+        "speech_adapter",
+        "translation_adapter",
+        "vision_adapter",
+        "ocr_baidu",
+        "ocr_aliyun",
+        "ocr_tencent",
+        "tts_azure",
+        "tts_aws",
+        "tts_google",
+        "asr_whisper",
+        "asr_azure"
+      ]
+    },
+    "skill": {
+      "name": "技能",
+      "n": 70,
+      "examples": [
+        "skill_coding",
+        "skill_writing",
+        "skill_research",
+        "skill_data",
+        "skill_design",
+        "skill_pm",
+        "skill_finance",
+        "skill_hr",
+        "skill_legal",
+        "skill_sales",
+        "skill_cs",
+        "skill_eng"
+      ]
+    }
+  },
+  "templates": {
+    "writing": {
+      "name": "写作",
+      "n": 50,
+      "examples": [
+        "novel_outline",
+        "short_story",
+        "essay",
+        "blog_post",
+        "news_article",
+        "press_release",
+        "white_paper",
+        "case_study"
+      ]
+    },
+    "video": {
+      "name": "视频",
+      "n": 50,
+      "examples": [
+        "short_video_script",
+        "long_video_script",
+        "youtube_script",
+        "douyin_script",
+        "tiktok_script",
+        "bilibili_script",
+        "kuaishou_script"
+      ]
+    },
+    "social": {
+      "name": "社交",
+      "n": 50,
+      "examples": [
+        "wechat_article",
+        "weibo_post",
+        "xiaohongshu_note",
+        "douyin_caption",
+        "linkedin_post",
+        "twitter_thread",
+        "reddit_post",
+        "quora_answer"
+      ]
+    },
+    "business": {
+      "name": "商业",
+      "n": 50,
+      "examples": [
+        "business_plan",
+        "marketing_plan",
+        "sales_plan",
+        "operations_plan",
+        "hr_plan",
+        "finance_plan",
+        "tech_plan",
+        "legal_plan"
+      ]
+    },
+    "learning": {
+      "name": "学习",
+      "n": 50,
+      "examples": [
+        "course_outline",
+        "lesson_plan",
+        "study_plan",
+        "quiz",
+        "assignment",
+        "grading_rubric",
+        "course_notes",
+        "summary"
+      ]
+    },
+    "research": {
+      "name": "研究",
+      "n": 50,
+      "examples": [
+        "research_report",
+        "market_analysis",
+        "competitor_analysis",
+        "tech_research",
+        "user_research",
+        "data_analysis",
+        "literature_review"
+      ]
+    },
+    "creative": {
+      "name": "创意",
+      "n": 50,
+      "examples": [
+        "story_outline",
+        "character_design",
+        "worldbuilding",
+        "dialogue",
+        "poem",
+        "song_lyrics",
+        "screenplay",
+        "comic_script"
+      ]
+    },
+    "work": {
+      "name": "工作",
+      "n": 50,
+      "examples": [
+        "meeting_minutes",
+        "weekly_report",
+        "project_proposal",
+        "bug_report",
+        "code_review",
+        "design_doc",
+        "okr",
+        "retro"
+      ]
+    }
+  },
+  "designers": [
+    {
+      "id": "designer_000",
+      "name": "Designer 1",
+      "expertise": "plugin",
+      "rating": 4.5,
+      "works_count": 10,
+      "joined": "2024-01-15",
+      "verified": true
+    },
+    {
+      "id": "designer_001",
+      "name": "Designer 2",
+      "expertise": "template",
+      "rating": 4.6,
+      "works_count": 15,
+      "joined": "2024-02-15",
+      "verified": false
+    },
+    {
+      "id": "designer_002",
+      "name": "Designer 3",
+      "expertise": "workflow",
+      "rating": 4.7,
+      "works_count": 20,
+      "joined": "2024-03-15",
+      "verified": false
+    },
+    {
+      "id": "designer_003",
+      "name": "Designer 4",
+      "expertise": "skeleton",
+      "rating": 4.8,
+      "works_count": 25,
+      "joined": "2024-04-15",
+      "verified": true
+    },
+    {
+      "id": "designer_004",
+      "name": "Designer 5",
+      "expertise": "persona",
+      "rating": 4.9,
+      "works_count": 30,
+      "joined": "2024-05-15",
+      "verified": false
+    },
+    {
+      "id": "designer_005",
+      "name": "Designer 6",
+      "expertise": "plugin",
+      "rating": 4.5,
+      "works_count": 35,
+      "joined": "2024-06-15",
+      "verified": false
+    },
+    {
+      "id": "designer_006",
+      "name": "Designer 7",
+      "expertise": "template",
+      "rating": 4.6,
+      "works_count": 40,
+      "joined": "2024-07-15",
+      "verified": true
+    },
+    {
+      "id": "designer_007",
+      "name": "Designer 8",
+      "expertise": "workflow",
+      "rating": 4.7,
+      "works_count": 45,
+      "joined": "2024-08-15",
+      "verified": false
+    },
+    {
+      "id": "designer_008",
+      "name": "Designer 9",
+      "expertise": "skeleton",
+      "rating": 4.8,
+      "works_count": 50,
+      "joined": "2024-09-15",
+      "verified": false
+    },
+    {
+      "id": "designer_009",
+      "name": "Designer 10",
+      "expertise": "persona",
+      "rating": 4.9,
+      "works_count": 55,
+      "joined": "2024-10-15",
+      "verified": true
+    },
+    {
+      "id": "designer_010",
+      "name": "Designer 11",
+      "expertise": "plugin",
+      "rating": 4.5,
+      "works_count": 60,
+      "joined": "2024-11-15",
+      "verified": false
+    },
+    {
+      "id": "designer_011",
+      "name": "Designer 12",
+      "expertise": "template",
+      "rating": 4.6,
+      "works_count": 65,
+      "joined": "2024-12-15",
+      "verified": false
+    },
+    {
+      "id": "designer_012",
+      "name": "Designer 13",
+      "expertise": "workflow",
+      "rating": 4.7,
+      "works_count": 70,
+      "joined": "2024-01-15",
+      "verified": true
+    },
+    {
+      "id": "designer_013",
+      "name": "Designer 14",
+      "expertise": "skeleton",
+      "rating": 4.8,
+      "works_count": 75,
+      "joined": "2024-02-15",
+      "verified": false
+    },
+    {
+      "id": "designer_014",
+      "name": "Designer 15",
+      "expertise": "persona",
+      "rating": 4.9,
+      "works_count": 80,
+      "joined": "2024-03-15",
+      "verified": false
+    },
+    {
+      "id": "designer_015",
+      "name": "Designer 16",
+      "expertise": "plugin",
+      "rating": 4.5,
+      "works_count": 85,
+      "joined": "2024-04-15",
+      "verified": true
+    },
+    {
+      "id": "designer_016",
+      "name": "Designer 17",
+      "expertise": "template",
+      "rating": 4.6,
+      "works_count": 90,
+      "joined": "2024-05-15",
+      "verified": false
+    },
+    {
+      "id": "designer_017",
+      "name": "Designer 18",
+      "expertise": "workflow",
+      "rating": 4.7,
+      "works_count": 95,
+      "joined": "2024-06-15",
+      "verified": false
+    },
+    {
+      "id": "designer_018",
+      "name": "Designer 19",
+      "expertise": "skeleton",
+      "rating": 4.8,
+      "works_count": 100,
+      "joined": "2024-07-15",
+      "verified": true
+    },
+    {
+      "id": "designer_019",
+      "name": "Designer 20",
+      "expertise": "persona",
+      "rating": 4.9,
+      "works_count": 105,
+      "joined": "2024-08-15",
+      "verified": false
+    },
+    {
+      "id": "designer_020",
+      "name": "Designer 21",
+      "expertise": "plugin",
+      "rating": 4.5,
+      "works_count": 10,
+      "joined": "2024-09-15",
+      "verified": false
+    },
+    {
+      "id": "designer_021",
+      "name": "Designer 22",
+      "expertise": "template",
+      "rating": 4.6,
+      "works_count": 15,
+      "joined": "2024-10-15",
+      "verified": true
+    },
+    {
+      "id": "designer_022",
+      "name": "Designer 23",
+      "expertise": "workflow",
+      "rating": 4.7,
+      "works_count": 20,
+      "joined": "2024-11-15",
+      "verified": false
+    },
+    {
+      "id": "designer_023",
+      "name": "Designer 24",
+      "expertise": "skeleton",
+      "rating": 4.8,
+      "works_count": 25,
+      "joined": "2024-12-15",
+      "verified": false
+    },
+    {
+      "id": "designer_024",
+      "name": "Designer 25",
+      "expertise": "persona",
+      "rating": 4.9,
+      "works_count": 30,
+      "joined": "2024-01-15",
+      "verified": true
+    },
+    {
+      "id": "designer_025",
+      "name": "Designer 26",
+      "expertise": "plugin",
+      "rating": 4.5,
+      "works_count": 35,
+      "joined": "2024-02-15",
+      "verified": false
+    },
+    {
+      "id": "designer_026",
+      "name": "Designer 27",
+      "expertise": "template",
+      "rating": 4.6,
+      "works_count": 40,
+      "joined": "2024-03-15",
+      "verified": false
+    },
+    {
+      "id": "designer_027",
+      "name": "Designer 28",
+      "expertise": "workflow",
+      "rating": 4.7,
+      "works_count": 45,
+      "joined": "2024-04-15",
+      "verified": true
+    },
+    {
+      "id": "designer_028",
+      "name": "Designer 29",
+      "expertise": "skeleton",
+      "rating": 4.8,
+      "works_count": 50,
+      "joined": "2024-05-15",
+      "verified": false
+    },
+    {
+      "id": "designer_029",
+      "name": "Designer 30",
+      "expertise": "persona",
+      "rating": 4.9,
+      "works_count": 55,
+      "joined": "2024-06-15",
+      "verified": false
+    },
+    {
+      "id": "designer_030",
+      "name": "Designer 31",
+      "expertise": "plugin",
+      "rating": 4.5,
+      "works_count": 60,
+      "joined": "2024-07-15",
+      "verified": true
+    },
+    {
+      "id": "designer_031",
+      "name": "Designer 32",
+      "expertise": "template",
+      "rating": 4.6,
+      "works_count": 65,
+      "joined": "2024-08-15",
+      "verified": false
+    },
+    {
+      "id": "designer_032",
+      "name": "Designer 33",
+      "expertise": "workflow",
+      "rating": 4.7,
+      "works_count": 70,
+      "joined": "2024-09-15",
+      "verified": false
+    },
+    {
+      "id": "designer_033",
+      "name": "Designer 34",
+      "expertise": "skeleton",
+      "rating": 4.8,
+      "works_count": 75,
+      "joined": "2024-10-15",
+      "verified": true
+    },
+    {
+      "id": "designer_034",
+      "name": "Designer 35",
+      "expertise": "persona",
+      "rating": 4.9,
+      "works_count": 80,
+      "joined": "2024-11-15",
+      "verified": false
+    },
+    {
+      "id": "designer_035",
+      "name": "Designer 36",
+      "expertise": "plugin",
+      "rating": 4.5,
+      "works_count": 85,
+      "joined": "2024-12-15",
+      "verified": false
+    },
+    {
+      "id": "designer_036",
+      "name": "Designer 37",
+      "expertise": "template",
+      "rating": 4.6,
+      "works_count": 90,
+      "joined": "2024-01-15",
+      "verified": true
+    },
+    {
+      "id": "designer_037",
+      "name": "Designer 38",
+      "expertise": "workflow",
+      "rating": 4.7,
+      "works_count": 95,
+      "joined": "2024-02-15",
+      "verified": false
+    },
+    {
+      "id": "designer_038",
+      "name": "Designer 39",
+      "expertise": "skeleton",
+      "rating": 4.8,
+      "works_count": 100,
+      "joined": "2024-03-15",
+      "verified": false
+    },
+    {
+      "id": "designer_039",
+      "name": "Designer 40",
+      "expertise": "persona",
+      "rating": 4.9,
+      "works_count": 105,
+      "joined": "2024-04-15",
+      "verified": true
+    },
+    {
+      "id": "designer_040",
+      "name": "Designer 41",
+      "expertise": "plugin",
+      "rating": 4.5,
+      "works_count": 10,
+      "joined": "2024-05-15",
+      "verified": false
+    },
+    {
+      "id": "designer_041",
+      "name": "Designer 42",
+      "expertise": "template",
+      "rating": 4.6,
+      "works_count": 15,
+      "joined": "2024-06-15",
+      "verified": false
+    },
+    {
+      "id": "designer_042",
+      "name": "Designer 43",
+      "expertise": "workflow",
+      "rating": 4.7,
+      "works_count": 20,
+      "joined": "2024-07-15",
+      "verified": true
+    },
+    {
+      "id": "designer_043",
+      "name": "Designer 44",
+      "expertise": "skeleton",
+      "rating": 4.8,
+      "works_count": 25,
+      "joined": "2024-08-15",
+      "verified": false
+    },
+    {
+      "id": "designer_044",
+      "name": "Designer 45",
+      "expertise": "persona",
+      "rating": 4.9,
+      "works_count": 30,
+      "joined": "2024-09-15",
+      "verified": false
+    },
+    {
+      "id": "designer_045",
+      "name": "Designer 46",
+      "expertise": "plugin",
+      "rating": 4.5,
+      "works_count": 35,
+      "joined": "2024-10-15",
+      "verified": true
+    },
+    {
+      "id": "designer_046",
+      "name": "Designer 47",
+      "expertise": "template",
+      "rating": 4.6,
+      "works_count": 40,
+      "joined": "2024-11-15",
+      "verified": false
+    },
+    {
+      "id": "designer_047",
+      "name": "Designer 48",
+      "expertise": "workflow",
+      "rating": 4.7,
+      "works_count": 45,
+      "joined": "2024-12-15",
+      "verified": false
+    },
+    {
+      "id": "designer_048",
+      "name": "Designer 49",
+      "expertise": "skeleton",
+      "rating": 4.8,
+      "works_count": 50,
+      "joined": "2024-01-15",
+      "verified": true
+    },
+    {
+      "id": "designer_049",
+      "name": "Designer 50",
+      "expertise": "persona",
+      "rating": 4.9,
+      "works_count": 55,
+      "joined": "2024-02-15",
+      "verified": false
+    }
+  ]
+}

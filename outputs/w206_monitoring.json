@@ -1,0 +1,48 @@
+{
+  "ts": "2026-06-21T11:47:44.176386+00:00",
+  "pre_startup": {
+    "overall_ok": false,
+    "n_warnings": 1,
+    "n_deps_ok": 14,
+    "n_deps_missing": 1,
+    "python_version": "3.12.3",
+    "memory_available_gb": 5.71
+  },
+  "startup": {
+    "n_stages": 5,
+    "total_ms": 794.46
+  },
+  "runtime": {
+    "n_samples": 14,
+    "duration_seconds": 10.59,
+    "interval_seconds": 0.5,
+    "cpu": {
+      "min": 0.0,
+      "max": 38.4,
+      "avg": 32.57
+    },
+    "memory_mb": {
+      "min": 109.78,
+      "max": 117.14,
+      "avg": 114.05
+    },
+    "threads": {
+      "min": 26,
+      "max": 26,
+      "avg": 26.0
+    },
+    "handles": {
+      "min": 2,
+      "max": 2,
+      "avg": 2.0
+    }
+  },
+  "shutdown": {
+    "n_callbacks": 5,
+    "n_stages": 6
+  },
+  "crash": {
+    "installed": true,
+    "n_crash_files": 6
+  }
+}

@@ -1,0 +1,10 @@
+﻿python.exe : usage: ci_gate.py [-h] [--skip-aegis] [--skip-cross] [--skip-tianji]
+所在位置 行:7 字符: 1
++ & $py scripts\ci_gate.py --skip-aegis --skip-cross --skip-tianji --sk ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (usage: ci_gate....[--skip-tianji]:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+                  [--skip-tests] [--skip-llm-review] [--skip-bandit]
+                  [--skip-trivy] [--skip-autofix] [--min-score MIN_SCORE]
+ci_gate.py: error: unrecognized arguments: --skip-cross-scan

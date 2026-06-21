@@ -1,0 +1,210 @@
+﻿python.exe : test_errors (__main__.TestCore.test_errors) ... ok
+所在位置 行:8 字符: 5
++     & $py tests\$f 2>&1 | Out-File -Encoding utf8 D:\MG_MGX\outputs\$ ...
++     ~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (test_errors (__..._errors) ... ok:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+test_settings (__main__.TestCore.test_settings) ... ok
+test_captcha_solver (__main__.TestDetective.test_captcha_solver) ... ok
+test_fingerprint_manager (__main__.TestDetective.test_fingerprint_manager) ... ok
+test_virtual_signal (__main__.TestDetective.test_virtual_signal) ... ok
+test_safe_char_ascii (__main__.TestEncoding.test_safe_char_ascii) ... ok
+test_safe_char_emoji (__main__.TestEncoding.test_safe_char_emoji) ... ok
+test_safe_print (__main__.TestEncoding.test_safe_print) ... ok
+test_safe_repr_dict (__main__.TestEncoding.test_safe_repr_dict) ... ok
+test_safe_repr_nested (__main__.TestEncoding.test_safe_repr_nested) ... ok
+test_safe_str_mixed (__main__.TestEncoding.test_safe_str_mixed) ... ok
+test_parse_translate (__main__.TestIntentParser.test_parse_translate) ... ok
+test_parse_weather (__main__.TestIntentParser.test_parse_weather) ... ok
+test_registry (__main__.TestOperators.test_registry) ... ok
+test_batched (__main__.TestPerformance.test_batched) ... ok
+test_memoize_ttl (__main__.TestPerformance.test_memoize_ttl) ... ok
+test_parallel_map (__main__.TestPerformance.test_parallel_map) ... ok
+test_pipeline (__main__.TestPerformance.test_pipeline) ... ok
+test_profile_timer (__main__.TestPerformance.test_profile_timer) ... ok
+test_ttlcache_basic (__main__.TestPerformance.test_ttlcache_basic) ... ok
+test_ttlcache_lru_eviction (__main__.TestPerformance.test_ttlcache_lru_eviction) ... ok
+test_ttlcache_stats (__main__.TestPerformance.test_ttlcache_stats) ... ok
+test_ttlcache_ttl (__main__.TestPerformance.test_ttlcache_ttl) ... ok
+test_registry (__main__.TestPersona.test_registry) ... [06/19/26 03:24:31] INFO     Registered persona: warm_senior (暖男
+学长)        
+                    INFO     Registered persona: pro_guide (专业导游)          
+                    INFO     Registered persona: tech_geek (技术宅)            
+ok
+test_renderers_exist (__main__.TestRenderers.test_renderers_exist) ... ok
+test_engine_create (__main__.TestSkeletons.test_engine_create) ...                     INFO     Registered skeleton: no
+vel_outline                
+                             (NovelOutlineSkeleton)                            
+                    INFO     Registered skeleton: short_video_script           
+                             (ShortVideoScriptSkeleton)                        
+                    INFO     Registered skeleton: social_media_post            
+                             (SocialMediaPostSkeleton)                         
+                    INFO     Registered skeleton: wechat_article               
+                             (WechatArticleSkeleton)                           
+                    INFO     Registered skeleton: marketing_copy               
+                             (MarketingCopySkeleton)                           
+                    INFO     Registered skeleton: email (EmailSkeleton)        
+                    INFO     Registered skeleton: resume (ResumeSkeleton)      
+                    INFO     Registered skeleton: speech (SpeechSkeleton)      
+[06/19/26 03:24:32] INFO     Registered skeleton: announcement                 
+                             (AnnouncementSkeleton)                            
+                    INFO     Registered skeleton: study_plan                   
+                             (StudyPlanSkeleton)                               
+                    INFO     Registered skeleton: book_summary                 
+                             (BookSummarySkeleton)                             
+                    INFO     Registered skeleton: course_notes                 
+                             (CourseNotesSkeleton)                             
+                    INFO     Registered skeleton: language_learning            
+                             (LanguageLearningSkeleton)                        
+                    INFO     Registered skeleton: skill_practice               
+                             (SkillSkeleton)                                   
+                    INFO     Registered skeleton: review_session               
+                             (ReviewSessionSkeleton)                           
+                    INFO     Registered skeleton: concept_card                 
+                             (ConceptCardSkeleton)                             
+                    INFO     Registered skeleton: quick_note                   
+                             (QuickNoteSkeleton)                               
+                    INFO     Registered skeleton: travel_plan_3days            
+                             (TravelPlan3DaysSkeleton)                         
+                    INFO     Registered skeleton: foodie_map                   
+                             (FoodieMapSkeleton)                               
+                    INFO     Registered skeleton: city_guide                   
+                             (CityGuideSkeleton)                               
+                    INFO     Registered skeleton: evening_summary              
+                             (EveningSummarySkeleton)                          
+                    INFO     Registered skeleton: shopping_list                
+                             (ShoppingListSkeleton)                            
+                    INFO     Registered skeleton: gift_recommendation          
+                             (GiftRecommendationSkeleton)                      
+                    INFO     Registered skeleton: health_log                   
+                             (HealthLogSkeleton)                               
+                    INFO     Registered skeleton: diary (DiarySkeleton)        
+                    INFO     Registered skeleton: okr (OKRSkeleton)            
+                    INFO     Registered skeleton: project_proposal             
+                             (ProjectProposalSkeleton)                         
+                    INFO     Registered skeleton: weekly_report                
+                             (WeeklyReportSkeleton)                            
+                    INFO     Registered skeleton: meeting_minutes              
+                             (MeetingMinutesSkeleton)                          
+                    INFO     Registered skeleton: code_review                  
+                             (CodeReviewSkeleton)                              
+                    INFO     Registered skeleton: bug_analysis                 
+                             (BugAnalysisSkeleton)                             
+                    INFO     Registered skeleton: tech_research                
+                             (TechResearchSkeleton)                            
+                    INFO     Registered skeleton: ppt_outline                  
+                             (PPTOutlineSkeleton)                              
+ok
+test_llm_streamer_mock (__main__.TestStream.test_llm_streamer_mock) ... ok
+test_progress_state (__main__.TestStream.test_progress_state) ... ok
+test_stream_writer (__main__.TestStream.test_stream_writer) ... ok
+test_list_recent (__main__.TestTaskManager.test_list_recent) ... ok
+test_categories_attr (__main__.TestWorkflows.test_categories_attr) ...                     INFO     Registered workflow
+: bilibili_video               
+                             (BilibiliVideoWorkflow) v1.0.0                    
+                    INFO     Registered workflow: douban (DoubanWorkflow)      
+                             v1.0.0                                            
+                    INFO     Registered workflow: douyin (DouyinWorkflow)      
+                             v1.0.0                                            
+                    INFO     Registered workflow: douyin_hot                   
+                             (DouyinHotWorkflow) v1.0.0                        
+                    INFO     Registered workflow: wechat_article               
+                             (WechatArticleWorkflow) v1.0.0                    
+                    INFO     Registered workflow: wechat_mp_list               
+                             (WechatMpListWorkflow) v1.0.0                     
+                    INFO     Registered workflow: weibo_hot (WeiboHotWorkflow) 
+                             v1.0.0                                            
+                    INFO     Registered workflow: xiaohongshu                  
+                             (XiaohongshuWorkflow) v1.0.0                      
+                    INFO     Registered workflow: youtube_subtitle             
+                             (YouTubeSubtitleWorkflow) v1.0.0                  
+                    INFO     Registered workflow: zhihu (ZhihuWorkflow) v1.0.0 
+                    INFO     Registered workflow: csv_merge (CSVMergeWorkflow) 
+                             v1.0.0                                            
+                    INFO     Registered workflow: csv_stats (CSVStatsWorkflow) 
+                             v1.0.0                                            
+                    INFO     Registered workflow: data_viz (DataVizWorkflow)   
+                             v1.0.0                                            
+                    INFO     Registered workflow: disk_analyzer                
+                             (DiskAnalyzerWorkflow) v1.0.0                     
+                    INFO     Registered workflow: duplicate_finder             
+                             (DuplicateFinderWorkflow) v1.0.0                  
+                    INFO     Registered workflow: excel_process                
+                             (ExcelProcessWorkflow) v1.0.0                     
+                    INFO     Registered workflow: json_to_table                
+                             (JSONToTableWorkflow) v1.0.0                      
+                    INFO     Registered workflow: large_file_scanner           
+                             (LargeFileScannerWorkflow) v1.0.0                 
+                    INFO     Registered workflow: log_analyzer                 
+                             (LogAnalyzerWorkflow) v1.0.0                      
+                    INFO     Registered workflow: sqlite_query                 
+                             (SQLiteQueryWorkflow) v1.0.0                      
+                    INFO     Registered workflow: exchange_rate                
+                             (ExchangeRateWorkflow) v1.0.0                     
+                    INFO     Registered workflow: express_query                
+                             (ExpressQueryWorkflow) v1.0.0                     
+                    INFO     Registered workflow: flight_query                 
+                             (FlightQueryWorkflow) v1.0.0                      
+                    INFO     Registered workflow: github_repo                  
+                             (GitHubRepoWorkflow) v1.0.0                       
+                    INFO     Registered workflow: ip_whois (IPWhoisWorkflow)   
+                             v1.0.0                                            
+                    INFO     Registered workflow: news_query                   
+                             (NewsQueryWorkflow) v1.0.0                        
+                    INFO     Registered workflow: stock_query                  
+                             (StockQueryWorkflow) v1.0.0                       
+                    INFO     Registered workflow: weather_query                
+                             (WeatherQueryWorkflow) v1.0.0                     
+                    INFO     Registered workflow: audio_transcribe             
+                             (AudioTranscribeWorkflow) v1.0.0                  
+                    INFO     Registered workflow: image_ocr (ImageOCRWorkflow) 
+                             v1.0.0                                            
+                    INFO     Registered workflow: image_unwatermark            
+                             (ImageUnwatermarkWorkflow) v1.0.0                 
+                    INFO     Registered workflow: pdf_merge (PDFMergeWorkflow) 
+                             v1.0.0                                            
+                    INFO     Registered workflow: pdf_extract                  
+                             (PDFExtractWorkflow) v1.0.0                       
+                    INFO     Registered workflow: ppt_generate                 
+                             (PPTGenerateWorkflow) v1.0.0                      
+                    INFO     Registered workflow: text_to_speech               
+                             (TextToSpeechWorkflow) v1.0.0                     
+                    INFO     Registered workflow: video_to_audio               
+                             (VideoToAudioWorkflow) v1.0.0                     
+                    INFO     Registered workflow: video_trim                   
+                             (VideoTrimWorkflow) v1.0.0                        
+                    INFO     Registered workflow: watermark (WatermarkWorkflow)
+                             v1.0.0                                            
+                    INFO     Registered workflow: backup (BackupWorkflow)      
+                             v1.0.0                                            
+                    INFO     Registered workflow: batch_rename                 
+                             (BatchRenameWorkflow) v1.0.0                      
+                    INFO     Registered workflow: cron (CronWorkflow) v1.0.0   
+                    INFO     Registered workflow: file_organize                
+                             (FileOrganizeWorkflow) v1.0.0                     
+                    INFO     Registered workflow: desktop_organize             
+                             (DesktopOrganizeWorkflow) v1.0.0                  
+                    INFO     Registered workflow: email_monitor                
+                             (EmailMonitorWorkflow) v1.0.0                     
+                    INFO     Registered workflow: form_fill (FormFillWorkflow) 
+                             v1.0.0                                            
+                    INFO     Registered workflow: image_compress               
+                             (ImageCompressWorkflow) v1.0.0                    
+                    INFO     Registered workflow: login (LoginWorkflow) v1.0.0 
+                    INFO     Registered workflow: screenshot_translate         
+                             (ScreenshotTranslateWorkflow) v1.0.0              
+                    INFO     Registered workflow: screen_record_ocr            
+                             (ScreenRecordOCRWorkflow) v1.0.0                  
+                    INFO     Registered workflow: web_screenshot               
+                             (WebScreenshotWorkflow) v1.0.0                    
+ok
+test_registry (__main__.TestWorkflows.test_registry) ... ok
+
+----------------------------------------------------------------------
+Ran 32 tests in 0.997s
+
+OK
+test 中文 ?
+test 😃
+hello world

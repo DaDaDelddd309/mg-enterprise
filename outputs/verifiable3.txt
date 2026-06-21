@@ -1,0 +1,30 @@
+﻿============================================================
+MG W63 Verifiable Compute 演示
+============================================================
+
+[1] 跑 5 step workflow:
+  workflow: WorkflowCtx(id=wf_demo_001, steps=5)
+
+[2] Workflow Receipt:
+  steps: 5
+  success: 5
+  merkle_root: 54c4b870ba9b2c64...
+
+[3] Verify workflow (重算 hash chain):
+  verified: True
+  step_count: 5
+  computed_merkle_root: 54c4b870ba9b2c64...
+
+[4] 跑一个会失败的 workflow, 看 error triage:
+  ok: False
+  summary: {'total_steps': 2, 'success': 1, 'failed': 1, 'skipped': 0}
+  root_cause: step_2 - process
+  error: TimeoutError: Connection timeout after 30s
+  suggestion: 考虑: 增加 timeout, 或重试, 或异步
+
+============================================================
+Summary: Verifiable Compute 真实现
+  - 5 step 跑完生 Merkle root
+  - 验证 hash chain (重算)
+  - 错误 triage 自动定位 + 修复建议
+============================================================

@@ -1,0 +1,8 @@
+{
+  "name": "pydantic",
+  "version": "2.13.4",
+  "summary": "Data validation using Python type hints",
+  "home_page": null,
+  "license": null,
+  "python_requires": ">=3.9"
+}

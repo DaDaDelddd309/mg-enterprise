@@ -1,0 +1,179 @@
+{
+  "ts": 1781854202.4429832,
+  "n_total": 28,
+  "n_ok": 23,
+  "results": [
+    {
+      "method": "exists",
+      "ok": true,
+      "result_type": "OperatorResult",
+      "op": "FileOperator"
+    },
+    {
+      "method": "read_text",
+      "ok": true,
+      "result_type": "OperatorResult",
+      "op": "FileOperator"
+    },
+    {
+      "method": "size",
+      "ok": true,
+      "result_type": "OperatorResult",
+      "op": "FileOperator"
+    },
+    {
+      "method": "hash",
+      "ok": true,
+      "result_type": "OperatorResult",
+      "op": "FileOperator"
+    },
+    {
+      "method": "list_dir",
+      "ok": true,
+      "result_type": "OperatorResult",
+      "op": "FileOperator"
+    },
+    {
+      "method": "search",
+      "ok": true,
+      "result_type": "OperatorResult",
+      "op": "FileOperator"
+    },
+    {
+      "method": "write_text",
+      "ok": true,
+      "result_type": "OperatorResult",
+      "op": "FileOperator"
+    },
+    {
+      "method": "append_text",
+      "ok": true,
+      "result_type": "OperatorResult",
+      "op": "FileOperator"
+    },
+    {
+      "method": "run_cmd",
+      "ok": true,
+      "result_type": "OperatorResult",
+      "op": "ShellOperator"
+    },
+    {
+      "method": "run_cmd",
+      "ok": true,
+      "result_type": "OperatorResult",
+      "op": "ShellOperator"
+    },
+    {
+      "method": "run_powershell",
+      "ok": true,
+      "result_type": "OperatorResult",
+      "op": "ShellOperator"
+    },
+    {
+      "method": "list",
+      "ok": true,
+      "result_type": "OperatorResult",
+      "op": "ProcessOperator"
+    },
+    {
+      "method": "find",
+      "ok": true,
+      "result_type": "OperatorResult",
+      "op": "ProcessOperator"
+    },
+    {
+      "method": "is_running",
+      "ok": false,
+      "error_type": "TypeError",
+      "error": "'<' not supported between instances of 'str' and 'int'",
+      "op": "ProcessOperator"
+    },
+    {
+      "method": "children",
+      "ok": true,
+      "result_type": "OperatorResult",
+      "op": "ProcessOperator"
+    },
+    {
+      "method": "get_screen_size",
+      "ok": true,
+      "result_type": "Size",
+      "op": "ScreenOperator"
+    },
+    {
+      "method": "screenshot",
+      "ok": true,
+      "result_type": "WindowsPath",
+      "op": "ScreenOperator"
+    },
+    {
+      "method": "get_position",
+      "ok": true,
+      "result_type": "OperatorResult",
+      "op": "MouseOperator"
+    },
+    {
+      "method": "size",
+      "ok": true,
+      "result_type": "OperatorResult",
+      "op": "MouseOperator"
+    },
+    {
+      "method": "list_windows",
+      "ok": true,
+      "result_type": "OperatorResult",
+      "op": "WindowOperator"
+    },
+    {
+      "method": "get_active",
+      "ok": true,
+      "result_type": "OperatorResult",
+      "op": "WindowOperator"
+    },
+    {
+      "method": "get_voice_list",
+      "ok": true,
+      "result_type": "OperatorResult",
+      "op": "AudioOperator"
+    },
+    {
+      "method": "info",
+      "ok": true,
+      "result_type": "OperatorResult",
+      "op": "AudioOperator"
+    },
+    {
+      "method": "convert",
+      "ok": false,
+      "error_type": "TypeError",
+      "error": "AudioOperator.convert() got an unexpected keyword argument 'output'",
+      "op": "AudioOperator"
+    },
+    {
+      "method": "search",
+      "ok": false,
+      "error_type": "OperatorError",
+      "error": "[WORKFLOW_PARAMS_INVALID(3002)] Invalid category: {'max_results': 1} (expected: ",
+      "op": "WebSearchOperator"
+    },
+    {
+      "method": "status",
+      "ok": false,
+      "error_type": "OperatorError",
+      "error": "[OPERATOR_EXECUTION_FAILED(2002)] Not a git repo: D:\\MG_MGX",
+      "op": "GitOperator"
+    },
+    {
+      "method": "list_tasks",
+      "ok": true,
+      "result_type": "OperatorResult",
+      "op": "CronOperator"
+    },
+    {
+      "method": "list_history",
+      "ok": false,
+      "error": "no method list_history",
+      "op": "UndoOperator"
+    }
+  ]
+}

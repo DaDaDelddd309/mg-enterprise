@@ -1,0 +1,13 @@
+﻿python.exe : Traceback (most recent call last):
+所在位置 行:7 字符: 1
++ & $py tests\test_w62_e2e.py 2>&1 | Out-File -Encoding utf8 D:\MG_MGX\ ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Traceback (most recent call last)::String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  File "D:\MG_MGX\tests\test_w62_e2e.py", line 12, in <module>
+    from _real_enterprise_env import real_env, REAL, DATA
+  File "D:\MG_MGX\tests\_real_enterprise_env.py", line 272
+    type(cls))):
+              ^
+SyntaxError: unmatched ')'

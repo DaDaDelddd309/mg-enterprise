@@ -1,0 +1,215 @@
+{
+  "ts": "2026-06-21T13:27:04.744261+00:00",
+  "n_drills": 6,
+  "drills": [
+    {
+      "crash_type": "oom",
+      "crash_description": "内存耗尽",
+      "recovery_success": true,
+      "recovery_duration_ms": 1331.27,
+      "memory_diff_mb": 0.0,
+      "recovery_steps": [
+        {
+          "step": "detect",
+          "ok": true,
+          "duration_ms": 51.0
+        },
+        {
+          "step": "isolate",
+          "ok": true,
+          "duration_ms": 50.98
+        },
+        {
+          "step": "restart",
+          "ok": true,
+          "duration_ms": 100.9
+        },
+        {
+          "step": "verify",
+          "ok": true,
+          "duration_ms": 1108.2
+        },
+        {
+          "step": "notify",
+          "ok": true,
+          "duration_ms": 20.19
+        }
+      ]
+    },
+    {
+      "crash_type": "io_error",
+      "crash_description": "磁盘 I/O 错误",
+      "recovery_success": true,
+      "recovery_duration_ms": 1331.0,
+      "memory_diff_mb": 0.26,
+      "recovery_steps": [
+        {
+          "step": "detect",
+          "ok": true,
+          "duration_ms": 51.09
+        },
+        {
+          "step": "isolate",
+          "ok": true,
+          "duration_ms": 50.18
+        },
+        {
+          "step": "restart",
+          "ok": true,
+          "duration_ms": 100.32
+        },
+        {
+          "step": "verify",
+          "ok": true,
+          "duration_ms": 1108.23
+        },
+        {
+          "step": "notify",
+          "ok": true,
+          "duration_ms": 21.18
+        }
+      ]
+    },
+    {
+      "crash_type": "timeout",
+      "crash_description": "外部服务超时",
+      "recovery_success": true,
+      "recovery_duration_ms": 1338.79,
+      "memory_diff_mb": 0.01,
+      "recovery_steps": [
+        {
+          "step": "detect",
+          "ok": true,
+          "duration_ms": 51.02
+        },
+        {
+          "step": "isolate",
+          "ok": true,
+          "duration_ms": 50.97
+        },
+        {
+          "step": "restart",
+          "ok": true,
+          "duration_ms": 100.25
+        },
+        {
+          "step": "verify",
+          "ok": true,
+          "duration_ms": 1115.55
+        },
+        {
+          "step": "notify",
+          "ok": true,
+          "duration_ms": 21.0
+        }
+      ]
+    },
+    {
+      "crash_type": "db_lost",
+      "crash_description": "数据库连接丢失",
+      "recovery_success": true,
+      "recovery_duration_ms": 1339.2,
+      "memory_diff_mb": 0.38,
+      "recovery_steps": [
+        {
+          "step": "detect",
+          "ok": true,
+          "duration_ms": 51.38
+        },
+        {
+          "step": "isolate",
+          "ok": true,
+          "duration_ms": 50.19
+        },
+        {
+          "step": "restart",
+          "ok": true,
+          "duration_ms": 100.11
+        },
+        {
+          "step": "verify",
+          "ok": true,
+          "duration_ms": 1116.52
+        },
+        {
+          "step": "notify",
+          "ok": true,
+          "duration_ms": 21.0
+        }
+      ]
+    },
+    {
+      "crash_type": "config_corrupt",
+      "crash_description": "配置文件损坏",
+      "recovery_success": true,
+      "recovery_duration_ms": 1338.95,
+      "memory_diff_mb": 0.01,
+      "recovery_steps": [
+        {
+          "step": "detect",
+          "ok": true,
+          "duration_ms": 51.64
+        },
+        {
+          "step": "isolate",
+          "ok": true,
+          "duration_ms": 50.91
+        },
+        {
+          "step": "restart",
+          "ok": true,
+          "duration_ms": 100.65
+        },
+        {
+          "step": "verify",
+          "ok": true,
+          "duration_ms": 1114.75
+        },
+        {
+          "step": "notify",
+          "ok": true,
+          "duration_ms": 21.0
+        }
+      ]
+    },
+    {
+      "crash_type": "cascading",
+      "crash_description": "下游服务全部不可达",
+      "recovery_success": true,
+      "recovery_duration_ms": 1329.3500000000001,
+      "memory_diff_mb": 0.01,
+      "recovery_steps": [
+        {
+          "step": "detect",
+          "ok": true,
+          "duration_ms": 51.24
+        },
+        {
+          "step": "isolate",
+          "ok": true,
+          "duration_ms": 50.36
+        },
+        {
+          "step": "restart",
+          "ok": true,
+          "duration_ms": 100.96
+        },
+        {
+          "step": "verify",
+          "ok": true,
+          "duration_ms": 1106.45
+        },
+        {
+          "step": "notify",
+          "ok": true,
+          "duration_ms": 20.34
+        }
+      ]
+    }
+  ],
+  "stats": {
+    "n_total": 6,
+    "n_success": 6,
+    "avg_recovery_ms": 1334.76
+  }
+}

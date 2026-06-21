@@ -1,0 +1,8 @@
+{
+  "name": "anthropic",
+  "version": "0.111.0",
+  "summary": "The official Python library for the anthropic API",
+  "home_page": null,
+  "license": "MIT",
+  "python_requires": ">=3.9"
+}
