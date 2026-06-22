@@ -11,6 +11,7 @@ import time
 import subprocess
 from pathlib import Path
 from typing import Optional
+import re
 
 try:
     import typer
@@ -291,6 +292,113 @@ def version():
     if r.returncode == 0:
         for line in r.stdout.strip().split("\n"):
             console.print(f"  {line}")
+
+
+@app.command()
+def github(
+    action: str = typer.Argument("help", help="setup / push / status / help"),
+    token: str = typer.Option("", "--token", "-t", help="GitHub PAT (setup 用)"),
+    user: str = typer.Option("DaDaDelddd309", "--user", "-u", help="GitHub 用户名"),
+    repo: str = typer.Option("mg-enterprise", "--repo", "-r", help="GitHub repo 名称"),
+):
+    """
+    GitHub 推送 (W212/W234)
+
+    用法:
+        mgx github help            # 详细说明
+        mgx github setup -t <TOKEN> # 配置 token (粘贴 PAT)
+        mgx github status          # 看是否已配置
+        mgx github push            # 真推送 (需先 setup)
+    """
+    _banner()
+    bat = MG_ROOT / "scripts" / "push_to_github.bat"
+
+    if action == "help":
+        console.print("""
+[bold]GitHub 推送指南[/bold]
+
+1. 拿 PAT (5 分钟):
+   浏览器: https://github.com/settings/tokens/new
+   - Note: MG Mavis push
+   - Expiration: 90 days
+   - Scopes 勾: ☑ repo ☑ workflow ☑ write:packages
+   - Generate token → 复制 ghp_xxxxx...
+
+2. 配 token (一次性):
+   [cyan]mgx github setup -t ghp_xxxxx[/cyan]
+
+3. 真推送:
+   [cyan]mgx github push[/cyan]
+
+4. 看进度:
+   浏览器: https://github.com/{user}/{repo}/actions
+
+5. 拉 Docker 镜像 (Actions 跑完后):
+   [cyan]docker pull ghcr.io/{user}/{repo}:1.0.0[/cyan]
+""")
+        return
+
+    if action == "status":
+        if not bat.exists():
+            console.print(f"[red]脚本不存在: {bat}[/red]")
+            return
+        content = bat.read_text(encoding="utf-8")
+        if "REPLACE_WITH_YOUR_TOKEN" in content:
+            console.print("[yellow]⚠ Token 未配置[/yellow]")
+            console.print(f"  跑: mgx github setup -t <TOKEN>")
+        else:
+            # 提取 token preview
+            import re
+            m = re.search(r"GITHUB_TOKEN=(\S+)", content)
+            if m:
+                tok = m.group(1)
+                masked = tok[:8] + "..." + tok[-4:] if len(tok) > 12 else "***"
+                console.print(f"[green]✓ Token 已配置: {masked}[/green]")
+            console.print(f"  脚本: {bat}")
+            console.print(f"  跑: mgx github push")
+        return
+
+    if action == "setup":
+        if not token:
+            console.print("[red]需要 --token 参数[/red]")
+            console.print("用法: mgx github setup -t ghp_xxxxx")
+            raise typer.Exit(1)
+        if not (token.startswith("ghp_") or token.startswith("github_pat_")):
+            console.print(f"[red]Token 格式错: 应该 ghp_... 开头[/red]")
+            raise typer.Exit(1)
+
+        # 写脚本
+        content = bat.read_text(encoding="utf-8")
+        content = re.sub(r"set GITHUB_USER=\S+", f"set GITHUB_USER={user}", content)
+        content = re.sub(r"set GITHUB_REPO=\S+", f"set GITHUB_REPO={repo}", content)
+        content = re.sub(r"set GITHUB_TOKEN=\S+", f"set GITHUB_TOKEN={token}", content)
+        bat.write_text(content, encoding="utf-8")
+
+        console.print(f"[green]✓ Token 已写入 {bat}[/green]")
+        console.print(f"  User: {user}")
+        console.print(f"  Repo: {repo}")
+        console.print(f"  Token: {token[:8]}...{token[-4:]}")
+        console.print()
+        console.print("下一步: [cyan]mgx github push[/cyan]")
+        return
+
+    if action == "push":
+        if not bat.exists():
+            console.print(f"[red]脚本不存在: {bat}[/red]")
+            return
+        # 调 .bat
+        console.print(f"[cyan]推送 D:\\MG_MGX 到 GitHub...[/cyan]")
+        r = subprocess.run(["cmd", "/c", str(bat)], cwd=str(MG_ROOT))
+        if r.returncode == 0:
+            console.print("[green]✓ 推送完成[/green]")
+            console.print(f"  https://github.com/{user}/{repo}")
+            console.print(f"  https://github.com/{user}/{repo}/actions")
+        else:
+            console.print(f"[red]推送失败 (exit {r.returncode})[/red]")
+        return
+
+    console.print(f"[red]未知 action: {action}[/red]")
+    console.print("用法: mgx github {help|status|setup -t TOKEN|push}")
 
 
 if __name__ == "__main__":
