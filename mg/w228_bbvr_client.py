@@ -85,6 +85,7 @@ class BBVRClient:
         "qwen2.5-7b": "qwen2.5-coder-7b-instruct",
         "qwen3.5-9b": "qwen/qwen3.5-9b",
         "deepseek-7b": "oreal-deepseek-r1-distill-qwen-7b",
+        "gemma-2-2b": "gemma-2-2b-it",
     }
 
     def __init__(self, config: Optional[BBVRConfig] = None):
@@ -264,7 +265,7 @@ class BBVRClient:
         }
 
     def score_customer_risk(self, customer: Dict[str, Any]) -> Dict[str, Any]:
-        """用大模型评分客户风险 (集成 W224 业务)"""
+        """用大模型评分客户风险 (集成 W224 业务, 默认 gemma-2-2b 中文轻量)"""
         prompt = f"""分析这个客户的风险等级 (0-100 分, 越高越危险):
 
 客户名: {customer.get('name', 'N/A')}
@@ -275,9 +276,9 @@ MRR: ¥{customer.get('mrr', 0):,}
 
 请只输出一个数字 0-100, 简短理由 (10 字内)."""
         result = self.chat(
-            model="deepseek-7b",  # 用推理强的
+            model="gemma-2-2b",  # 轻量中文, 2.6 tok/sec 真出内容
             messages=[{"role": "user", "content": prompt}],
-            max_tokens=20,
+            max_tokens=80,
             temperature=0.3,
         )
         return {
