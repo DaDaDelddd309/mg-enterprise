@@ -74,7 +74,7 @@ dev = [
 ]
 
 [project.scripts]
-mg = "mg.cli:app"
+mgx = "mg.cli:app"
 
 [project.urls]
 "Homepage" = "https://github.com/he-zong/mg-mgx"

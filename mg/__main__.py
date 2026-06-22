@@ -1,10 +1,9 @@
-"""支持 `python -m mg` 启动."""
-
-# noqa: A-G01 (god module by design)
-# noqa: S-H01 (CLI entry, not a daemon)
-
-
-from mg.cli import run
+#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+"""
+MG Enterprise `python -m mg` 入口
+"""
+from mg.cli import app
 
 if __name__ == "__main__":
-    run()
+    app()

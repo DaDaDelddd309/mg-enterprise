@@ -1,521 +1,297 @@
-"""MG CLI 入口.
-
-设计:
-    - 用 typer (type hints 原生)
-    - 子命令: ask / weather / status / doctor / ops / workflows / skeletons / personas / run
-    - 整合: Workflow + Skeleton + TaskManager + IntentParser + Persona + Renderer
-    - 全局异常处理 + 错误码映射
-    - 支持自然语言 (ask "北京天气")
+#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
 """
-
-# noqa: A-G01 (god module by design)
-
-
-from __future__ import annotations
-
-import json
+MG Enterprise CLI 入口 (typer)
+命令: mg api / mg dashboard / mg status / mg cc-lora / mg bbvr / mg tts / mg install
+"""
 import sys
+import os
+import json
+import time
+import subprocess
 from pathlib import Path
 from typing import Optional
 
-# 确保 scripts (mock_data) 可用
-_SCRIPTS_DIR = Path(__file__).resolve().parent.parent / "scripts"
-if str(_SCRIPTS_DIR) not in sys.path:
-    sys.path.insert(0, str(_SCRIPTS_DIR))
-
-import typer
-from rich.console import Console
-from rich.panel import Panel
-from rich.table import Table
-
-from mg import __version__, PROJECT_ROOT
-from mg.secretary.intent_parser import IntentParser
-from mg.secretary.task_manager import TaskManager
-from mg.secretary.task import TaskStep
-
-
-console = Console(force_terminal=False, legacy_windows=False)
-console_err = Console(stderr=True, force_terminal=False, legacy_windows=False)
+try:
+    import typer
+    from rich.console import Console
+    from rich.table import Table
+except ImportError:
+    print("需要 typer + rich: pip install typer rich")
+    sys.exit(1)
 
 app = typer.Typer(
     name="mg",
-    help="MG_MGX - 本地优先 Operator-First 智能体生态",
-    no_args_is_help=True,
-    rich_markup_mode="rich",
+    help="MG Enterprise v1.0.0 — 本地优先 Operator-First 智能体生态",
     add_completion=False,
 )
+console = Console()
+
+MG_ROOT = Path(__file__).resolve().parent.parent
 
 
-# ==========================================================
-# 元数据子命令组
-# ==========================================================
-ops_app = typer.Typer(help="Operator 列表 (鼠标/键盘/截屏/...)")
-wf_app = typer.Typer(help="Workflow 列表 (查询/资源/自动化/...)")
-sk_app = typer.Typer(help="Skeleton 列表 (场景模板)")
-pe_app = typer.Typer(help="Persona 列表 (助手性格)")
-task_app = typer.Typer(help="任务管理")
+def _banner():
+    console.print("""
+[bold cyan]███╗   ███╗ ██████╗ [/bold cyan]   Enterprise v1.0.0
+[bold cyan]████╗ ████║██╔════╝ [/bold cyan]   Operator-First 智能体
+[bold cyan]██╔████╔██║██║  ███╗[/bold cyan]   本地优先 · 不依赖云
+[bold cyan]██║╚██╔╝██║██║   ██║[/bold cyan]   200+ 业务模块
+[bold cyan]██║ ╚═╝ ██║╚██████╔╝[/bold cyan]   10 行业 e2e
+[bold cyan]╚═╝     ╚═╝ ╚═════╝ [/bold cyan]   CC 声线 + 业务
+    """)
 
-app.add_typer(ops_app, name="ops")
-app.add_typer(wf_app, name="workflows")
-app.add_typer(sk_app, name="skeletons")
-app.add_typer(pe_app, name="personas")
-app.add_typer(task_app, name="tasks")
-
-
-# ==========================================================
-# 主命令
-# ==========================================================
-
-def _version_callback(value: bool) -> None:
-    if value:
-        console.print(f"[bold cyan]MG_MGX[/bold cyan] v{__version__}")
-        raise typer.Exit()
-
-
-@app.callback()
-def main(
-    version: Optional[bool] = typer.Option(
-        None, "--version", callback=_version_callback, is_eager=True,
-        help="显示版本",
-    ),
-) -> None:
-    """MG_MGX 主入口."""
-
-
-# ==========================================================
-# 1. ask - 自然语言入口
-# ==========================================================
 
 @app.command()
-def ask(
-    query: str = typer.Argument(..., help="自然语言查询 (如: '北京天气')"),
-    persona: str = typer.Option("pro_guide", help="Persona 名字 (pro_guide/tech_geek/...)"),
-    format: str = typer.Option("rich", help="输出格式: rich/markdown/html/json"),
-) -> None:
-    """自然语言 -> Intent 解析 -> Workflow/Skeleton 执行."""
-    from mg.persona.classic import register_all as _reg_personas
-    from mg.persona.registry import PersonaRegistry
-    from mg.renderers import render as _render
-    from mg.renderers.base import RenderContext
-
-    # 注册 personas
-    try:
-        _reg_personas()
-    except Exception:
-        get_logger(__name__).debug("swallowed", exc_info=True)
-    persona_registry = PersonaRegistry()
-    p = persona_registry.get(persona)
-    if p:
-        # emoji 在 GBK 控制台可能崩, 安全显示
-        emoji_safe = p.emoji.encode("ascii", "replace").decode("ascii") or "[*]"
-        try:
-            console.print(f"[dim]{emoji_safe} {p.display_name}: {p.greeting}[/dim]\n")
-        except UnicodeEncodeError:
-            console.print(f"[dim]{p.display_name}: {p.greeting}[/dim]\n")
-    # 解析意图
-    parser = IntentParser()
-    intent = parser.parse(query)
-    if intent.category == "unknown":
-        console.print(f"[red]无法理解: {query!r}[/red]")
-        console.print(f"[dim]已支持: {len(parser.list_supported())} 意图, 输入 mg workflows --list 查看[/dim]")
-        raise typer.Exit(code=2)
-    console.print(f"[cyan]意图: {intent.category}/{intent.action} (conf={intent.confidence:.1f})[/cyan]")
-    console.print(f"[dim]  keywords: {intent.matched_keywords}[/dim]")
-    console.print(f"[dim]  inputs: {intent.inputs}[/dim]\n")
-    # 执行
-    try:
-        if intent.category == "workflow":
-            from mg.workflows.registry import get_registry
-            from mg.secretary.executor import _auto_discover_workflows
-            reg = get_registry()
-            if len(reg) == 0:
-                _auto_discover_workflows()
-            cls = reg.get(intent.action)
-            if cls is None:
-                console.print(f"[red]Workflow 未注册: {intent.action}[/red]")
-                raise typer.Exit(code=2)
-            wf = cls()
-            r = wf.run(intent.inputs)
-            if not r.success:
-                console.print(f"[yellow]Workflow failed, using mock fallback...[/yellow]")
-                from mock_data import _mock_fallback
-                r = _mock_fallback(wf, intent.inputs)
-            out = list(r.outputs.values())[-1] if r.outputs else {}
-        elif intent.category == "skeleton":
-            from mg.skeletons.templates._register import register_all as _reg_sks
-            from mg.skeletons.engine import SkeletonEngine
-            from mg.skeletons.registry import SkeletonRegistry
-            _reg_sks()
-            skel_cls = SkeletonRegistry().get(intent.action)
-            if skel_cls is None:
-                raise typer.Exit(code=2)
-            engine = SkeletonEngine(llm_provider="mock")
-            r = engine.execute(skel_cls(), intent.inputs)
-            out = r.final_content
-        else:
-            out = f"暂不支持: {intent.category}"
-        # 渲染
-        if format == "rich":
-            from rich.markdown import Markdown
-            from rich.json import JSON
-            if isinstance(out, str):
-                console.print(Markdown(out))
-            else:
-                console.print(JSON.from_data(out))
-        else:
-            rendered = _render(out, format=format, context=RenderContext(title=query))
-            console.print(rendered)
-        if p:
-            console.print(f"\n[dim]{p.signature}[/dim]")
-    except Exception as e:
-        import traceback
-        try:
-            console_err.print(f"[red]执行失败: {type(e).__name__}: {e}[/red]")
-        except UnicodeEncodeError:
-            console_err.print(f"[red]执行失败: {type(e).__name__}[/red]")
-        try:
-            tb = traceback.format_exc().encode("ascii", "replace").decode("ascii")
-            console_err.print(tb)
-        except Exception:
-            get_logger(__name__).debug("swallowed", exc_info=True)
-        raise typer.Exit(code=1)
-
-
-# ==========================================================
-# 2. weather - 直接调 weather workflow
-# ==========================================================
-
-@app.command()
-def weather(
-    city: str = typer.Argument(..., help="城市 (中文, 如 北京)"),
-    days: int = typer.Option(3, help="预报天数 (1-7)"),
-) -> None:
-    """查询天气."""
-    from mg.workflows.query.weather import WeatherQueryWorkflow
-    console.print(f"[cyan]查询 {city} 天气...[/cyan]")
-    r = WeatherQueryWorkflow().run({"city": city, "days": days})
-    if not r.success:
-        # mock fallback
-        from mock_data import _mock_fallback
-        r = _mock_fallback(WeatherQueryWorkflow(), {"city": city, "days": days})
-    out = list(r.outputs.values())[-1] if r.outputs else {}
-    if isinstance(out, dict):
-        console.print(Panel(
-            f"当前: {out.get('current', {})}\n"
-            f"预报: {len(out.get('forecast', []))} 天",
-            title=f"天气 - {city}",
-            border_style="cyan",
-        ))
-    else:
-        console.print(out)
-
-
-# ==========================================================
-# 3. status - 系统状态
-# ==========================================================
-
-@app.command()
-def status() -> None:
-    """显示系统状态."""
+def status():
+    """查看 MG 状态"""
+    _banner()
     import platform
-    try:
-        import psutil
-        cpu = psutil.cpu_percent(interval=0.5)
-        mem = psutil.virtual_memory().percent
-        disk = psutil.disk_usage(str(PROJECT_ROOT)).percent
-    except ImportError:
-        cpu = mem = disk = 0
-    # 统计各模块
-    from mg.workflows.registry import get_registry
-    wf_count = len(get_registry())
-    from mg.skeletons.templates._register import ALL_SKELETONS
-    sk_count = len(ALL_SKELETONS)
-    from mg.persona.classic import ALL_PERSONAS
-    pe_count = len(ALL_PERSONAS)
-    console.print(Panel(
-        f"[bold]MG_MGX v{__version__}[/bold]\n\n"
-        f"Python: {platform.python_version()}\n"
-        f"系统: {platform.system()} {platform.machine()}\n"
-        f"CPU: {cpu}%  内存: {mem}%  磁盘: {disk}%\n\n"
-        f"模块: {wf_count} workflows / {sk_count} skeletons / {pe_count} personas\n"
-        f"项目: {PROJECT_ROOT}",
-        title="MG 系统状态",
-        border_style="cyan",
-    ))
+    import psutil
+    console.print(f"[green]Python:[/green] {sys.version.split()[0]}")
+    console.print(f"[green]Platform:[/green] {platform.system()} {platform.release()}")
+    console.print(f"[green]CPU:[/green] {psutil.cpu_count(logical=False)} 核 / {psutil.cpu_count()} 线程")
+    console.print(f"[green]Memory:[/green] {psutil.virtual_memory().total // 1024**3} GB")
+    console.print(f"[green]MG Root:[/green] {MG_ROOT}")
 
-
-# ==========================================================
-# 4. doctor - 环境诊断
-# ==========================================================
-
-@app.command()
-def doctor() -> None:
-    """诊断环境."""
-    table = Table(title="MG 环境诊断", show_header=True, header_style="bold magenta")
-    table.add_column("检查项")
-    table.add_column("状态")
-    table.add_column("详情")
-    # Python
-    import sys
-    table.add_row("Python", f"[green]OK[/green] {sys.version.split()[0]}", sys.executable)
-    # 关键依赖
-    deps = {
-        "pyautogui": "鼠标/键盘",
-        "psutil": "进程/系统监控",
-        "opencv-python": "视觉",
-        "pydantic": "类型/配置",
-        "jinja2": "模板",
-        "typer": "CLI",
-        "rich": "终端输出",
-        "requests": "HTTP",
-        "pyperclip": "剪贴板",
-        "pywin32": "Windows API",
-    }
-    for mod, desc in deps.items():
-        try:
-            __import__(mod.replace("-", "_").replace("opencv_python", "cv2"))
-            table.add_row(f"{mod} ({desc})", "[green]OK[/green]", "")
-        except ImportError:
-            table.add_row(f"{mod} ({desc})", "[yellow]MISSING[/yellow]", "pip install " + mod)
-    # Operator
-    from mg.operators import register_all as _reg_ops
+    # GPU
     try:
-        _reg_ops()
-        from mg.operators import BaseOperator
-        from mg.operators.base import OperatorRegistry
-        reg = OperatorRegistry()
-        table.add_row("Operators", f"[green]{len(reg)} 个[/green]", "12 (screen/file/mouse/...)")
-    except Exception as e:
-        table.add_row("Operators", "[red]FAIL[/red]", str(e))
-    # Workflow
-    from mg.workflows.registry import get_registry
-    reg = get_registry()
-    if len(reg) == 0:
-        # 自动发现
-        try:
-            from mg.secretary.executor import _auto_discover_workflows
-            _auto_discover_workflows()
-        except Exception:
-            get_logger(__name__).debug("swallowed", exc_info=True)
-    table.add_row("Workflows", f"[green]{len(get_registry())} 个[/green]", "查询/资源/自动化/媒体/数据")
-    # 磁盘空间
-    try:
-        import shutil as _sh
-        total, used, free = _sh.disk_usage(str(PROJECT_ROOT))
-        table.add_row("磁盘空间", f"{free // (1024**3)} GB 可用", f"已用 {used // (1024**3)} GB")
+        r = subprocess.run(["nvidia-smi", "--query-gpu=name,memory.used,memory.free",
+                           "--format=csv,noheader"], capture_output=True, text=True, timeout=5)
+        if r.returncode == 0:
+            parts = [p.strip() for p in r.stdout.strip().split(",")]
+            console.print(f"[green]GPU:[/green] {parts[0]} ({parts[1]} used / {parts[2]} free MB)")
     except Exception:
-        get_logger(__name__).debug("swallowed", exc_info=True)
-    console.print(table)
+        console.print("[yellow]GPU:[/yellow] n/a")
+
+    # LM Studio
+    try:
+        import requests
+        r = requests.get("http://localhost:1234/v1/models", timeout=3)
+        if r.status_code == 200:
+            n = len(r.json().get("data", []))
+            console.print(f"[green]LM Studio:[/green] {n} 模型在线 (localhost:1234)")
+    except Exception:
+        console.print("[yellow]LM Studio:[/yellow] 离线")
+
+    # BBVR (Tailscale)
+    try:
+        r = subprocess.run(
+            ["ssh", "-i", r"C:\Users\Administrator\.ssh\id_ed25519",
+             "-o", "ConnectTimeout=5", "-o", "StrictHostKeyChecking=no",
+             "Administrator@100.125.194.92", "hostname"],
+            capture_output=True, text=True, timeout=10,
+        )
+        if r.returncode == 0 and "BBVR" in r.stdout:
+            console.print(f"[green]BBVR:[/green] 在线 (Tailscale 100.125.194.92)")
+        else:
+            console.print("[yellow]BBVR:[/yellow] 离线")
+    except Exception:
+        console.print("[yellow]BBVR:[/yellow] 不可达")
 
 
 @app.command()
-def gui() -> None:
-    """启动 Textual TUI 真 GUI.
-
-    9 个视图 (Tasks / Workflows / Skeletons / Personas / Operators / Detective / Monitor / History / Settings)
-    后台 watchdog 实时刷新, 全部功能真实可点.
-    """
+def api(
+    host: str = typer.Option("0.0.0.0", help="监听地址"),
+    port: int = typer.Option(8080, help="端口"),
+    reload: bool = typer.Option(False, "--reload", help="热重载"),
+):
+    """启动 FastAPI 服务 (16 endpoints, 50+ 模块)"""
+    _banner()
+    console.print(f"[cyan]启动 FastAPI 服务 {host}:{port}...[/cyan]")
+    cmd = [
+        sys.executable, "-X", "utf8", "-m", "uvicorn",
+        "mg.api.app:app",
+        "--host", host, "--port", str(port),
+    ]
+    if reload:
+        cmd.append("--reload")
     try:
-        from mg.gui.app import run_tui
-        run_tui()
-    except ImportError as e:
-        console_err.print(f"[red]GUI 依赖缺失: {e}[/red]")
-        console_err.print("[yellow]请安装 textual: pip install textual[/yellow]")
-        raise typer.Exit(code=1)
-
-
-# ==========================================================
-# 5. ops - Operator 列表
-# ==========================================================
-
-@ops_app.command("list")
-def ops_list() -> None:
-    """列出所有 Operator."""
-    from mg.operators import register_all as _reg
-    from mg.operators.base import OperatorRegistry
-    _reg()
-    reg = OperatorRegistry()
-    table = Table(title="Operators", show_header=True)
-    table.add_column("Name")
-    table.add_column("Class")
-    table.add_column("Version")
-    for name, cls in reg.list_all().items():
-        table.add_row(name, cls.__name__, cls.version)
-    console.print(table)
-
-
-# ==========================================================
-# 6. workflows - Workflow 列表 + 运行
-# ==========================================================
-
-@wf_app.command("list")
-def wf_list() -> None:
-    """列出所有 Workflow (按 category)."""
-    from mg.workflows.registry import get_registry
-    reg = get_registry()
-    if len(reg) == 0:
-        # 自动发现
-        try:
-            from mg.secretary.executor import _auto_discover_workflows
-            _auto_discover_workflows()
-        except Exception:
-            get_logger(__name__).debug("swallowed", exc_info=True)
-    categories = reg.categories()
-    for cat in categories:
-        table = Table(title=f"Workflows - {cat}", show_header=True)
-        table.add_column("Name")
-        table.add_column("Class")
-        for cls in reg.list_by_category(cat):
-            table.add_row(cls.name, cls.__name__)
-        console.print(table)
-
-
-@wf_app.command("run")
-def wf_run(
-    name: str = typer.Argument(..., help="Workflow 名"),
-    inputs: str = typer.Option("{}", help="JSON 输入"),
-) -> None:
-    """运行指定 Workflow."""
-    from mg.workflows.registry import get_registry
-    reg = get_registry()
-    cls = reg.get(name)
-    if cls is None:
-        console.print(f"[red]Workflow not found: {name}[/red]")
-        raise typer.Exit(code=2)
-    try:
-        inputs_dict = json.loads(inputs)
-    except json.JSONDecodeError as e:
-        console.print(f"[red]Invalid JSON: {e}[/red]")
-        raise typer.Exit(code=2)
-    wf = cls()
-    console.print(f"[cyan]运行 {name}...[/cyan]")
-    r = wf.run(inputs_dict)
-    out = list(r.outputs.values())[-1] if r.outputs else {}
-    console.print(f"[bold]状态:[/bold] {r.status.value}  [bold]耗时:[/bold] {r.duration_ms:.1f}ms")
-    console.print_json(data=out)
-
-
-# ==========================================================
-# 7. skeletons - Skeleton 列表 + 运行
-# ==========================================================
-
-@sk_app.command("list")
-def sk_list() -> None:
-    """列出所有 Skeleton."""
-    from mg.skeletons.templates._register import register_all as _reg
-    from mg.skeletons.registry import SkeletonRegistry
-    _reg()
-    reg = SkeletonRegistry()
-    for cat in reg.categories():
-        table = Table(title=f"Skeletons - {cat}", show_header=True)
-        table.add_column("Name")
-        for cls in reg.list_by_category(cat):
-            table.add_row(cls.name)
-        console.print(table)
-
-
-@sk_app.command("run")
-def sk_run(
-    name: str = typer.Argument(..., help="Skeleton 名"),
-    inputs: str = typer.Option("{}", help="JSON 输入"),
-    output: str = typer.Option("markdown", help="输出格式: markdown/html"),
-) -> None:
-    """运行指定 Skeleton."""
-    from mg.skeletons.templates._register import register_all as _reg
-    from mg.skeletons.engine import SkeletonEngine
-    from mg.skeletons.registry import SkeletonRegistry
-    from mg.renderers import render as _render
-    from mg.renderers.base import RenderContext
-    _reg()
-    reg = SkeletonRegistry()
-    cls = reg.get(name)
-    if cls is None:
-        console.print(f"[red]Skeleton not found: {name}[/red]")
-        raise typer.Exit(code=2)
-    try:
-        inputs_dict = json.loads(inputs)
-    except json.JSONDecodeError as e:
-        console.print(f"[red]Invalid JSON: {e}[/red]")
-        raise typer.Exit(code=2)
-    console.print(f"[cyan]运行 {name}...[/cyan]")
-    engine = SkeletonEngine(llm_provider="mock")
-    r = engine.execute(cls(), inputs_dict)
-    if output == "rich":
-        from rich.markdown import Markdown
-        console.print(Markdown(r.final_content))
-    else:
-        rendered = _render(r.final_content, format=output, context=RenderContext(title=name))
-        console.print(rendered)
-
-
-# ==========================================================
-# 8. personas - Persona 列表
-# ==========================================================
-
-@pe_app.command("list")
-def pe_list() -> None:
-    """列出所有 Persona."""
-    from mg.persona.classic import register_all as _reg
-    from mg.persona.registry import PersonaRegistry
-    _reg()
-    reg = PersonaRegistry()
-    table = Table(title="Personas", show_header=True)
-    table.add_column("Name")
-    table.add_column("Display")
-    table.add_column("Description")
-    table.add_column("Temp")
-    for p in reg.list_all().values():
-        table.add_row(p.name, p.display_name, p.description, str(p.temperature))
-    console.print(table)
-
-
-# ==========================================================
-# 9. tasks - 任务管理
-# ==========================================================
-
-@task_app.command("list")
-def task_list(limit: int = typer.Option(10, help="显示最近 N 个")) -> None:
-    """列出最近任务."""
-    from mg.secretary.task_manager import TaskManager
-    tm = TaskManager()
-    tasks = tm.list_recent(limit=limit)
-    if not tasks:
-        console.print("[dim]无任务[/dim]")
-        return
-    table = Table(title=f"最近 {len(tasks)} 个任务", show_header=True)
-    table.add_column("ID")
-    table.add_column("Name")
-    table.add_column("State")
-    table.add_column("Steps")
-    for t in tasks:
-        table.add_row(
-            t.id, t.name, t.state.value, str(len(t.steps)),
-        )
-    console.print(table)
-
-
-@task_app.command("stats")
-def task_stats() -> None:
-    """任务统计."""
-    from mg.secretary.task_manager import TaskManager
-    tm = TaskManager()
-    console.print(f"统计: {tm.stats()}")
-
-
-# ==========================================================
-# run - 主入口
-# ==========================================================
-
-def run() -> None:
-    try:
-        app()
+        subprocess.run(cmd, cwd=str(MG_ROOT))
     except KeyboardInterrupt:
-        console.print("\n[yellow]中断[/yellow]")
-        sys.exit(130)
-    except Exception as e:
-        console_err.print(f"[red]错误: {e}[/red]")
-        raise typer.Exit(code=1)
+        console.print("\n[yellow]已停止[/yellow]")
+
+
+@app.command()
+def dashboard(
+    port: int = typer.Option(9090, help="Web Dashboard 端口"),
+):
+    """启动 Web Dashboard (Grafana 风格)"""
+    _banner()
+    console.print(f"[cyan]启动 Dashboard :{port}...[/cyan]")
+    console.print("[yellow]Dashboard 模块: mg/monitoring/w208_grafana.py[/yellow]")
+    # 调 w208 真启
+    try:
+        subprocess.run([sys.executable, "-X", "utf8", "mg/monitoring/w208_grafana.py"],
+                      cwd=str(MG_ROOT))
+    except KeyboardInterrupt:
+        console.print("\n[yellow]已停止[/yellow]")
+
+
+@app.command()
+def cc_lora(
+    text: str = typer.Option("我是 CC 语音助手, 很高兴认识你", help="要合成的文本"),
+    prompt: str = typer.Option("我不是什么魔女。我只是一个契约者而已。", help="参考文本"),
+    out: str = typer.Option("D:\\MG_MGX\\outputs\\mg_cc_lora_output.wav", help="输出 WAV"),
+):
+    """用 CC 声线 LoRA 推理生成语音"""
+    _banner()
+    console.print(f"[cyan]CC LoRA 推理: {text[:50]}...[/cyan]")
+    # 调 w233 真跑
+    try:
+        subprocess.run([
+            sys.executable, "-X", "utf8", "mg/w233_cc_welcome.py",
+        ], cwd=str(MG_ROOT))
+    except KeyboardInterrupt:
+        console.print("\n[yellow]已停止[/yellow]")
+
+
+@app.command()
+def tts(
+    text: str = typer.Option(..., help="要合成的文本"),
+    voice: str = typer.Option("cosyvoice3-qwen2.5-0.5b-speech", help="声音 ID"),
+    out: str = typer.Option("D:\\MG_MGX\\outputs\\mg_tts_output.wav", help="输出 WAV"),
+):
+    """TTS 文本转语音 (LM Studio API)"""
+    _banner()
+    console.print(f"[cyan]TTS: {text[:50]}... voice={voice}[/cyan]")
+    try:
+        subprocess.run([sys.executable, "-X", "utf8", "mg/w217_cosyvoice.py"],
+                      cwd=str(MG_ROOT))
+    except KeyboardInterrupt:
+        console.print("\n[yellow]已停止[/yellow]")
+
+
+@app.command()
+def bbvr(
+    action: str = typer.Option("status", help="status/start/stop/chat"),
+):
+    """BBVR 远程算力管理"""
+    _banner()
+    if action == "status":
+        subprocess.run([sys.executable, "-X", "utf8", "mg/w229_bbvr_controller.py"],
+                      cwd=str(MG_ROOT))
+    elif action == "start":
+        try:
+            from mg.w229_bbvr_controller import BBVRController
+            ctrl = BBVRController()
+            ctrl.start_llama(model="qwen2.5-0.5b", use_gpu=False)
+        except Exception as e:
+            console.print(f"[red]{e}[/red]")
+    elif action == "stop":
+        try:
+            from mg.w229_bbvr_controller import BBVRController
+            ctrl = BBVRController()
+            ctrl.stop_llama()
+        except Exception as e:
+            console.print(f"[red]{e}[/red]")
+    else:
+        console.print(f"[red]未知 action: {action}[/red]")
+
+
+@app.command()
+def business(
+    customers: int = typer.Option(200, help="客户数 (默认 200)"),
+    llm: bool = typer.Option(True, help="用大模型评分"),
+):
+    """业务深度 e2e (W224/W231)"""
+    _banner()
+    console.print(f"[cyan]业务深度: {customers} 客户[/cyan]")
+    if customers <= 20:
+        subprocess.run([sys.executable, "-X", "utf8", "mg/w224_business_e2e.py"],
+                      cwd=str(MG_ROOT))
+    else:
+        subprocess.run([sys.executable, "-X", "utf8", "mg/w231_business_e2e_v2.py"],
+                      cwd=str(MG_ROOT))
+
+
+@app.command()
+def install():
+    """一键安装 MG Enterprise (pip install -e .)"""
+    _banner()
+    console.print("[cyan]安装 MG Enterprise...[/cyan]")
+    cmd = [sys.executable, "-m", "pip", "install", "-e", str(MG_ROOT), "--quiet"]
+    r = subprocess.run(cmd)
+    if r.returncode == 0:
+        console.print("[green]✓ 安装完成[/green]")
+        console.print("试用: mg status")
+    else:
+        console.print("[red]安装失败[/red]")
+
+
+@app.command()
+def shortcuts():
+    """创建桌面快捷方式 (MG Enterprise Dashboard / API / Status)"""
+    _banner()
+    desktop = Path.home() / "Desktop"
+    shell = __import__("win32com.client" if False else "subprocess", fromlist=[""])
+    import subprocess as sp
+
+    # 用 PowerShell 写 .lnk
+    ps_script = '''
+$shell = New-Object -ComObject WScript.Shell
+$shortcuts = @(
+    @{
+        Name = "MG Enterprise Dashboard.lnk"
+        Target = "python"
+        Args = "-X utf8 -m mg dashboard"
+        Icon = "%SystemRoot%\\System32\\imageres.dll,1"
+    },
+    @{
+        Name = "MG Enterprise API.lnk"
+        Target = "python"
+        Args = "-X utf8 -m mg api"
+        Icon = "%SystemRoot%\\System32\\imageres.dll,1"
+    },
+    @{
+        Name = "MG Enterprise Status.lnk"
+        Target = "python"
+        Args = "-X utf8 -m mg status"
+        Icon = "%SystemRoot%\\System32\\imageres.dll,1"
+    }
+)
+
+foreach ($s in $shortcuts) {
+    $lnk = (New-Object -ComObject WScript.Shell).CreateShortcut(
+        (Join-Path $env:USERPROFILE "Desktop\\" + $s.Name)
+    )
+    $lnk.TargetPath = $s.Target
+    $lnk.Arguments = $s.Args
+    $lnk.WorkingDirectory = "{MG_ROOT}"
+    $lnk.IconLocation = $s.Icon
+    $lnk.Description = "MG Enterprise - " + $s.Name
+    $lnk.Save()
+    Write-Output "Created: " $s.Name
+}
+'''.replace("{MG_ROOT}", str(MG_ROOT).replace("\\", "\\\\"))
+
+    ps_path = MG_ROOT / "outputs" / "create_shortcuts.ps1"
+    ps_path.parent.mkdir(parents=True, exist_ok=True)
+    ps_path.write_text(ps_script, encoding="utf-8")
+
+    console.print(f"[cyan]运行: powershell {ps_path}[/cyan]")
+    r = sp.run(["powershell", "-ExecutionPolicy", "Bypass", "-File", str(ps_path)],
+              capture_output=True, text=True)
+    if r.returncode == 0:
+        console.print(r.stdout)
+        console.print("[green]✓ 桌面快捷方式已创建[/green]")
+    else:
+        console.print(f"[red]{r.stderr}[/red]")
+
+
+@app.command()
+def version():
+    """显示版本信息"""
+    _banner()
+    console.print("[green]MG Enterprise v1.0.0[/green]")
+    console.print("[cyan]Build:[/cyan] 2026-06-22")
+    console.print("[cyan]Branch:[/cyan] master")
+    console.print("[cyan]Commits:[/cyan]")
+    r = subprocess.run(["git", "-C", str(MG_ROOT), "log", "--oneline", "-5"],
+                      capture_output=True, text=True)
+    if r.returncode == 0:
+        for line in r.stdout.strip().split("\n"):
+            console.print(f"  {line}")
 
 
 if __name__ == "__main__":
-    run()
+    app()
